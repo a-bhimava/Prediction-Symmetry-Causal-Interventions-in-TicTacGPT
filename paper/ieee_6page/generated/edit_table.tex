@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering
+\caption{Final-partition edit outcomes, board-balanced, mean $\pm$ sample SD across seeds. The partition contains 968 nonterminal boards, including 528 with an immediate win. Random entries first average 20 tuned controls within each seed. Win and invalid are percentages; KL is in nats.}
+\label{tab:edits}
+\begingroup\setlength{\tabcolsep}{3pt}\begin{tabular}{@{}lrr@{\hspace{8pt}}r@{}}
+\toprule
+Policy & Win (\%) & Invalid (\%) & KL \\
+\midrule
+Unedited & \mbox{21.01 $\pm$ 0.89} & \mbox{0.00 $\pm$ 0.00} & \mbox{0.0045 $\pm$ 0.0003} \\
+Targeted & \mbox{95.99 $\pm$ 1.93} & \mbox{0.00 $\pm$ 0.00} & \mbox{0.2894 $\pm$ 0.0116} \\
+Matched random & \mbox{21.80 $\pm$ 1.44} & \mbox{0.01 $\pm$ 0.02} & \mbox{0.0131 $\pm$ 0.0111} \\
+Output scaling & \mbox{18.88 $\pm$ 3.83} & \mbox{19.63 $\pm$ 34.00} & \mbox{0.3511 $\pm$ 0.6007} \\
+Rule-informed & \mbox{100.00 $\pm$ 0.00} & \mbox{0.00 $\pm$ 0.00} & $\infty$ \\
+\bottomrule
+\end{tabular}\endgroup
+\end{table}

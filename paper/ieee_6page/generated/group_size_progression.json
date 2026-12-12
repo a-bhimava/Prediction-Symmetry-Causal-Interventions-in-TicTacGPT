@@ -1,0 +1,159 @@
+{
+  "partition": "development",
+  "records": [
+    {
+      "seed": 0,
+      "groups": [
+        {
+          "components": [
+            30
+          ],
+          "kind": "targeted",
+          "metrics": {
+            "invalid_rate": 0.0,
+            "kl": 0.03159002789002167,
+            "win_rate": 0.25221518987341773
+          },
+          "scale": -1.0
+        },
+        {
+          "components": [
+            30,
+            138,
+            323,
+            92
+          ],
+          "kind": "targeted",
+          "metrics": {
+            "invalid_rate": 0.0,
+            "kl": 0.09688400614471712,
+            "win_rate": 0.5155414908579465
+          },
+          "scale": -1.0
+        },
+        {
+          "components": [
+            30,
+            138,
+            323,
+            92,
+            4,
+            415,
+            254,
+            106
+          ],
+          "kind": "targeted",
+          "metrics": {
+            "invalid_rate": 0.0,
+            "kl": 0.25628286434733955,
+            "win_rate": 0.9775492264416316
+          },
+          "scale": -1.0
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "groups": [
+        {
+          "components": [
+            466
+          ],
+          "kind": "targeted",
+          "metrics": {
+            "invalid_rate": 0.0,
+            "kl": 0.033932093754069644,
+            "win_rate": 0.24393459915611815
+          },
+          "scale": -1.0
+        },
+        {
+          "components": [
+            466,
+            372,
+            422,
+            351
+          ],
+          "kind": "targeted",
+          "metrics": {
+            "invalid_rate": 0.0,
+            "kl": 0.10393948109316338,
+            "win_rate": 0.5045534458509141
+          },
+          "scale": -1.0
+        },
+        {
+          "components": [
+            466,
+            372,
+            422,
+            351,
+            105,
+            355,
+            151,
+            49
+          ],
+          "kind": "targeted",
+          "metrics": {
+            "invalid_rate": 0.0,
+            "kl": 0.2725885044918939,
+            "win_rate": 0.9927742616033755
+          },
+          "scale": -1.0
+        }
+      ]
+    },
+    {
+      "seed": 2,
+      "groups": [
+        {
+          "components": [
+            423
+          ],
+          "kind": "targeted",
+          "metrics": {
+            "invalid_rate": 0.0,
+            "kl": 0.034194139884981434,
+            "win_rate": 0.23030942334739804
+          },
+          "scale": -1.0
+        },
+        {
+          "components": [
+            423,
+            362,
+            307,
+            150
+          ],
+          "kind": "targeted",
+          "metrics": {
+            "invalid_rate": 0.0,
+            "kl": 0.09598046100365731,
+            "win_rate": 0.4815576652601969
+          },
+          "scale": -1.0
+        },
+        {
+          "components": [
+            423,
+            362,
+            307,
+            150,
+            491,
+            289,
+            269,
+            417
+          ],
+          "kind": "targeted",
+          "metrics": {
+            "invalid_rate": 0.0,
+            "kl": 0.2666167708850969,
+            "win_rate": 0.9730836849507736
+          },
+          "scale": -1.0
+        }
+      ]
+    }
+  ],
+  "scope": "Frozen development search; descriptive within-size optima, not new final tests."
+}

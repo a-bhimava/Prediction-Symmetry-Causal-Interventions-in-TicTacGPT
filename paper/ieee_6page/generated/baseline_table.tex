@@ -1,0 +1,15 @@
+\begin{table*}[t]
+\centering
+\caption{Exhaustive baseline behavior after 40,000 updates per seed. Board-balanced metrics over all legal histories; Win uses immediate-win boards, Term. uses terminal boards, and other metrics use nonterminal boards. Percentages are marked (\%). SD is across three models.}
+\label{tab:baseline}
+\begingroup\setlength{\tabcolsep}{3pt}\begin{tabular}{lrrrrrrr}
+\toprule
+Seed & KL (nats) & Top-1 (\%) & EqTV & Win (\%) & Invalid (\%) & Opt. mass (\%) & Term. (\%) \\
+\midrule
+0 & 0.00445 & 94.05 & 0.032 & 16.98 & 0.00 & 53.75 & 100.00 \\
+1 & 0.00420 & 95.31 & 0.027 & 17.51 & 0.00 & 53.75 & 100.00 \\
+2 & 0.00463 & 94.66 & 0.029 & 16.30 & 0.00 & 53.36 & 100.00 \\
+Mean $\pm$ SD & \mbox{0.00443 $\pm$ 0.00021} & \mbox{94.67 $\pm$ 0.63} & \mbox{0.030 $\pm$ 0.003} & \mbox{16.93 $\pm$ 0.60} & \mbox{0.00 $\pm$ 0.00} & \mbox{53.62 $\pm$ 0.23} & \mbox{100.00 $\pm$ 0.00} \\
+\bottomrule
+\end{tabular}\endgroup
+\end{table*}

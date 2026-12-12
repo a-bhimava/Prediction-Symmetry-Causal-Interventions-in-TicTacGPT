@@ -1,0 +1,17 @@
+\begin{table*}[t]
+\centering
+\caption{Exact global gameplay. W/D/L are percentages from the empty board against a uniformly random legal opponent. The last columns average exact best-response values over all nonterminal histories, balancing boards equally; values are from the model's role. From-start best-response values are $-1$ in both roles for every row.}
+\label{tab:gameplay}
+\begingroup\setlength{\tabcolsep}{3pt}\begin{tabular}{llrrrr}
+\toprule
+Seed & Policy & As X: W / D / L (\%) & As O: W / D / L (\%) & Mean $V_X^{\rm BR}$ & Mean $V_O^{\rm BR}$ \\
+\midrule
+0 & Unedited & 46.88 / 29.43 / 23.70 & 30.48 / 39.68 / 29.84 & -0.630 & -0.703 \\
+0 & Targeted & 95.83 / 0.78 / 3.39 & 60.21 / 5.61 / 34.18 & 0.077 & -0.527 \\
+1 & Unedited & 47.40 / 30.21 / 22.40 & 26.24 / 41.48 / 32.28 & -0.627 & -0.684 \\
+1 & Targeted & 97.92 / 0.26 / 1.82 & 76.19 / 6.98 / 16.83 & 0.085 & -0.467 \\
+2 & Unedited & 48.44 / 27.34 / 24.22 & 29.84 / 35.66 / 34.50 & -0.627 & -0.719 \\
+2 & Targeted & 96.09 / 0.52 / 3.39 & 64.23 / 8.36 / 27.41 & 0.073 & -0.520 \\
+\bottomrule
+\end{tabular}\endgroup
+\end{table*}

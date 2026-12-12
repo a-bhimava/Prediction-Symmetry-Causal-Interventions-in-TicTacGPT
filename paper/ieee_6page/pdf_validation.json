@@ -1,0 +1,152 @@
+{
+  "passed": true,
+  "pdf_sha256": "7a54bca38429c33120d70cebb8ad269a13c8d3130d381cb0e17d947874078bee",
+  "pages": [
+    {
+      "page": 1,
+      "characters": 4672,
+      "text_bounds_points": [
+        48.96388999999999,
+        52.24495691200002,
+        563.04655632,
+        718.4370328799996
+      ]
+    },
+    {
+      "page": 2,
+      "characters": 4315,
+      "text_bounds_points": [
+        48.96388000000002,
+        50.71097215999998,
+        563.0460806400002,
+        718.4370128799997
+      ]
+    },
+    {
+      "page": 3,
+      "characters": 4207,
+      "text_bounds_points": [
+        48.96388999999999,
+        50.940112880000015,
+        563.0460806400002,
+        718.4370328799996
+      ]
+    },
+    {
+      "page": 4,
+      "characters": 4181,
+      "text_bounds_points": [
+        48.963889999999964,
+        52.50026230399999,
+        563.0461006400001,
+        718.4370228799994
+      ]
+    },
+    {
+      "page": 5,
+      "characters": 4409,
+      "text_bounds_points": [
+        48.96389,
+        50.940142879999485,
+        563.04611064,
+        718.4370328799995
+      ]
+    },
+    {
+      "page": 6,
+      "characters": 5151,
+      "text_bounds_points": [
+        48.96387999999999,
+        52.50026230399999,
+        563.0444785440001,
+        718.4370328799995
+      ]
+    }
+  ],
+  "page_count": 6,
+  "paper_size": "US Letter",
+  "fonts": [
+    {
+      "name": "/IHAIZV+NimbusRomNo9L-Regu",
+      "embedded": true
+    },
+    {
+      "name": "/BZIVMZ+NimbusRomNo9L-MediItal",
+      "embedded": true
+    },
+    {
+      "name": "/IXFAWU+NimbusRomNo9L-Medi",
+      "embedded": true
+    },
+    {
+      "name": "/TQTHRL+CMSY9",
+      "embedded": true
+    },
+    {
+      "name": "/YEUUOC+NimbusRomNo9L-ReguItal",
+      "embedded": true
+    },
+    {
+      "name": "/AKHCZK+CMMI10",
+      "embedded": true
+    },
+    {
+      "name": "/VDVGTR+CMR10",
+      "embedded": true
+    },
+    {
+      "name": "/CAFSZL+CMR7",
+      "embedded": true
+    },
+    {
+      "name": "/DDIEWW+CMMI7",
+      "embedded": true
+    },
+    {
+      "name": "/FKPJSN+CMSY10",
+      "embedded": true
+    },
+    {
+      "name": "/PVTTLK+CMEX10",
+      "embedded": true
+    },
+    {
+      "name": "/JAGKKY+CMSY7",
+      "embedded": true
+    },
+    {
+      "name": "/NOMARO+MSBM10",
+      "embedded": true
+    },
+    {
+      "name": "/KPXLOM+CMMI5",
+      "embedded": true
+    },
+    {
+      "name": "/UTACNV+CMSY8",
+      "embedded": true
+    },
+    {
+      "name": "/FZDNHS+CMMI8",
+      "embedded": true
+    },
+    {
+      "name": "/DZGKAF+CMR8",
+      "embedded": true
+    },
+    {
+      "name": "/GJMHKB+CMR6",
+      "embedded": true
+    },
+    {
+      "name": "/NITCSQ+CMMI6",
+      "embedded": true
+    },
+    {
+      "name": "/UBBQTN+NimbusMonL-Regu",
+      "embedded": true
+    }
+  ],
+  "visual_review_required": true,
+  "scope": "Mechanical PDF checks only; visual inspection must match this hash."
+}

@@ -1,0 +1,32 @@
+{
+  "checks": [
+    "Title, author block, two columns, and letter-paper layout",
+    "All four tables fit and are readable",
+    "All three vector figures and legends are readable",
+    "Equations, references, and cross-references render correctly",
+    "No clipped text, overlaps, missing glyphs, or unresolved placeholders",
+    "Revised title and prior-paper citation [3] in text and bibliography",
+    "Reviewer fixes, 14 citations, group-size progression, and AI acknowledgment inspected",
+    "Zhang and Wang attribution-patching citation [10] and six-page layout inspected"
+  ],
+  "page_count": 6,
+  "pages_reviewed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "passed": true,
+  "pdf_sha256": "7a54bca38429c33120d70cebb8ad269a13c8d3130d381cb0e17d947874078bee",
+  "rendered_pages": {
+    "1": "b15c750a4a5efada1845cc1242954d47b145db7d1160990671ebe052408f9e51",
+    "2": "6ac609789ccac0ddee195b47df38e6adf0503ea7b8833b6a7c9ee54cc235ffdb",
+    "3": "7587488708dd7a1a9b162ddd4c93b344ec98736c37997ff1d7e5bc8fca059305",
+    "4": "a6acd33357aed90764f7b273241b770867ba452dec931b6451346fdf4a2afd32",
+    "5": "c66d9d5c495cdf3907bc1e73e9ab8f822fc91d3dd1ba9a53e7382b326ed71382",
+    "6": "ac6503d7ba6002d8e27993e337f4b48402914b20ed7107e02bd025f0e1a74796"
+  },
+  "reviewed_at": "2026-12-12T14:01:37.041779+00:00"
+}

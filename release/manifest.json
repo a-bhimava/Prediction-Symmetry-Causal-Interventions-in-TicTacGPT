@@ -1,0 +1,26 @@
+{
+  "created_at": "2026-12-12T14:01:37.041779+00:00",
+  "scope": "Local paper, editable source, compact code and checkpoints; full raw runs remain in project directory",
+  "files": {
+    "fair_copy.pdf": {
+      "sha256": "7a54bca38429c33120d70cebb8ad269a13c8d3130d381cb0e17d947874078bee",
+      "bytes": 136667
+    },
+    "editable_source.zip": {
+      "sha256": "39449e8b2197f893274d9ff5085a7eb28def30514f64fd274148bdf1ac08db25",
+      "bytes": 236734
+    },
+    "research_code_and_checkpoints.zip": {
+      "sha256": "51878e799b7879747c56cfc0ea1c44143fb56103b644cc37c348737807774d7c",
+      "bytes": 11563577
+    }
+  },
+  "pdf_pages": 6,
+  "prior_paper_reference": 7,
+  "citation_count": 15,
+  "raw_checks": 81,
+  "code_archive_file_count": 170,
+  "all_pages_visually_reviewed": true,
+  "no_external_upload": true,
+  "related_work_added": "Zhang and Wang, arXiv:2606.09899v2, reference [10]"
+}

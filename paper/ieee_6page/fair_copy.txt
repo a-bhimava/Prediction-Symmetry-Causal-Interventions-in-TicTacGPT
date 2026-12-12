@@ -1,0 +1,722 @@
+Prediction, Symmetry, and Causal Interventions in a
+Tic-Tac-Toe Transformer
+Aditya Teja Bhimavarapu
+Independent Researcher
+adityatejabh@gmail.com
+
+Abstract—Predictive accuracy, symmetry, and strategic performance need not coincide in a game-playing transformer. We
+reconstruct a one-layer, 204,301-parameter TicTacGPT trained
+on uniformly sampled complete legal games and evaluate these
+properties through exact enumeration, exhaustive history evaluation, and controlled interventions across three training seeds.
+The continuation-frequency target is equivariant under board
+symmetries, yet lowest-index argmax achieves only 67.12% action
+agreement. Across 2,358 boards offering an immediate win,
+75.66% exclude every winning action from the target’s argmax
+set. We distinguish board-balanced from history-weighted evaluation and test post-normalization multilayer perceptron components using legal matched pairs. Development-selected edits
+are compared with magnitude-matched random groups, output
+scaling, and a rule-informed heuristic. Bidirectional patches
+follow the predicted directions in all three seeds. Reversing
+eight selected output vectors per model improves final-partition
+immediate-win selection by 74.98 ± 1.09 percentage points (mean
+± sample standard deviation). Average gameplay improves, but
+predictive Kullback–Leibler divergence increases in every seed,
+and exact best-response play still defeats every edited model in
+both roles. These results separate distributional fidelity, decision
+symmetry, and the strategic consequences of causal interventions.
+Index Terms—mechanistic interpretability, transformers, activation patching, equivariance, Tic-Tac-Toe
+
+I. I NTRODUCTION
+Next-token prediction learns a dataset’s conditional distribution, which need not be an optimal decision policy. A game
+predictor may assign little probability to an available win. TicTac-Toe permits exact comparison: its tree is finite, legality is
+explicit, and optimal play is independently calculable.
+We study these distinctions in a reconstructed one-layer
+TicTacGPT. Exact reference policies establish what the training distribution predicts; symmetry tests distinguish distributional behavior from deterministic action selection; and
+controlled interventions assess the influence of selected internal components. Immediate-win selection provides a concrete
+intervention target, while exact gameplay measures reveal
+consequences beyond that local objective.
+We ask three questions. First, how faithfully do learned
+predictions reproduce the continuation target, and how does
+evaluation weighting affect that assessment? Second, how
+much apparent symmetry failure arises solely from deterministic tie-breaking? Third, do controlled component interventions
+support immediate-win suppression, and can small edits improve win selection without compromising other outcomes?
+Exhaustive prediction metrics, exact symmetry calculations,
+
+and held-out intervention evaluation provide distinct evidence
+for these questions.
+We contribute an exact audit, exhaustive evaluation of three
+trained models, and controlled interventions with strategic
+outcomes. Our claims concern one architecture and one game.
+II. BACKGROUND AND E XACT R EFERENCE P OLICIES
+A. Related work
+Transformers support autoregressive prediction [1]; softmax linear units (SoLU) target neuron interpretability [2].
+Transformer-circuit analysis decomposes computations into
+interacting pathways [3]. Othello-GPT exhibits interventionsensitive board representations [4], including linear playerrelative encodings [5]. Chess models also encode board state
+and skill-related variables that can guide interventions [6].
+Here the smaller game permits exact continuation counts,
+exhaustive history evaluation, and separate predictive and
+strategic comparisons.
+This study follows Bhimavarapu’s descriptive circuit analysis of TicTacGPT [7]. It extends that work with an independently checked exact audit, three-seed exhaustive evaluation,
+matched causal interventions, and development-selected edits
+with final-partition controls. No original implementation or
+checkpoint is available: this is a documented reconstruction,
+and differences from earlier reported performance cannot
+establish a direct replication failure. Source entries labeled as
+working values are not reused as observations.
+Patching guidance [8] and systematic comparisons [9]
+show why donors and metrics matter. Zhang and Wang [10]
+diagnose errors in gradient-based attribution patching; our
+component scores instead use explicit activation replacement.
+Optimal ablation makes the replacement baseline an explicit
+choice [11]. Causal abstraction tests correspondence to highlevel variables [12], while distributed alignment search permits
+representations beyond neuron axes [13]. MIB separates circuit
+from causal-variable localization [14]. Our interventions establish conditional influence, not a complete causal abstraction or
+a benchmark of those methods.
+B. Boards, histories, and continuation targets
+Let h = (m1 , . . . , mt ) be a legal move history and s(h)
+its board. A board records occupancy, whereas a history also
+records move order. Different histories may reach the same
+board. X starts, players alternate, and a trajectory ends immediately after a winning line or a full board. For a nonterminal
+
+board s, let L(s) be its legal actions and C(s, m) the number
+of complete suffix games after action m. Uniform sampling
+of complete games induces
+C(s(h), m)
+.
+a∈L(s(h)) C(s(h), a)
+(1)
+This equality is a property of the exact target. It is not
+assumed for the learned model, whose positional and attention
+computations can preserve history dependence.
+The uniform-legal policy assigns 1/|L(s)| to legal moves.
+The minimax reference assigns equal mass to all valuepreserving actions, including ties, without a shortest-win preference. Neither requires another neural model. Deterministic
+ties use the lowest output token ID.
+An immediate win has continuation count one; the converse
+is false. A minimax-optimal action need not be the earliest win.
+Thus immediate-win rate, continuation accuracy, and minimax
+agreement measure different properties.
+Pcont (m | h) = Pcont (m | s(h)) = P
+
+C. An exact symmetry test
+Let G = D4 contain the eight rotations and reflections.
+A symmetry maps every square in a history and permutes the
+corresponding move-output coordinates, leaving special tokens
+fixed. The distributional metric is
+
+
+1
+EqTV(p) = Eh,g
+p(· | gh) − gp(· | h) 1 .
+(2)
+2
+For the exact target, the stronger integer statement
+C(gs, gm) = C(s, m) holds. The continuation distribution is
+therefore equivariant before any floating-point comparison.
+Hard argmax introduces a separate operation. If several
+actions share the maximum, choosing the smallest token
+ID can fail to commute with a rotation or reflection. We
+report action agreement separately on boards with tied and
+unique exact maxima. A low hard-agreement score on tied
+boards is insufficient evidence that the probability distribution
+has learned asymmetric behavior. Conversely, using separate
+neurons for rotated patterns does not by itself rule out an
+equivariant internal representation.
+III. R ECONSTRUCTION AND E VALUATION P ROTOCOL
+A. Model, data, and optimization
+The architecture contains one pre-LayerNorm transformer
+layer, residual width 128, two attention heads of width 64,
+and a 512-feature MLP. Token and position embeddings are
+learned; input and output embeddings are untied. The vocabulary contains beginning token 0, square tokens 1–9, and
+X/O/draw result tokens 10–12. Context capacity is 11 tokens,
+and dropout is zero. With conventional projection biases and
+four affine normalizations, the model has 204,301 parameters.
+
+Writing E(h) for token-plus-position embeddings, the computation is
+h1 = E(h) + Attn(LN1 (E(h))),
+a = Win LN2 (h1 ) + bin ,
+z = LNint (a ⊙ softmax(a)),
+h2 = h1 + Wout z + bout ,
+ℓ = WU LNf (h2 ) + bU .
+
+(3)
+(4)
+(5)
+(6)
+(7)
+
+All LayerNorm operations normalize features independently
+at each position with ϵ = 10−5 . The SoLU softmax spans
+MLP features; attention softmax spans permitted keys. Future
+attention scores are set to negative infinity. Right padding has
+an explicit validity mask and ignored targets; it contributes
+neither loss nor future information.
+Each seed receives 40,000 AdamW [15] updates at learning
+rate 3 × 10−4 , with (β1 , β2 ) = (0.9, 0.999), optimizer ϵ =
+10−8 , and effective batch size 512 complete games sampled
+uniformly with replacement. Weight decay is 0.1 except for biases and embeddings; LayerNorm scales are decayed. We use
+no scheduler, clipping, or checkpoint selection. Weights are
+initialized from N (0, 0.022 ), biases to zero, and normalization
+scales to one. These underspecified choices are documented
+reconstruction decisions.
+Loss sums valid next-token cross-entropies across the entire
+effective batch and divides by its total valid-token count.
+Gradient accumulation therefore preserves the objective when
+game lengths differ. All 255,168 complete games are in
+training support. Evaluation is exhaustive over legal histories
+and does not measure unseen-board training generalization.
+B. Partitions, estimands, and deployed behavior
+All 765 canonical board symmetry classes are shuffled
+with independent split seed 271828 and assigned to discovery, development, and final intervention partitions in counts
+459/153/153. Every history and symmetric board remains
+in its class’s partition. These partitions protect intervention
+selection; they do not remove final boards from base-model
+training. Component selection and edit tuning are frozen across
+all seeds before final or global neural summaries are exposed.
+For a history-level quantity f (h), the board-balanced estimand is
+1 X 1 X
+f board =
+f (h),
+(8)
+|S|
+|Hs |
+s∈S
+
+h∈Hs
+
+where Hs is the set of legal histories reaching s. We also report
+uniform weighting over histories, which emphasizes boards
+reachable in many orders. The two estimands answer different
+questions and are not pooled.
+The primary deployed policy selects the largest logit over
+all 13 tokens. Occupied-square actions and beginning/result
+tokens at nonterminal boards are failures, rather than being
+silently masked. A legal-mask diagnostic is labeled separately. We measure DKL (Pcont ∥p) using stable log-softmax,
+tie-aware continuation top-1 accuracy, raw minimax-optimal
+mass, minimax action agreement, immediate-win selection,
+
+occupied and premature-special mass, invalid selected actions, and terminal-result accuracy. Symmetry and withinboard history dispersion are evaluated without selecting one
+representative history.
+Exact best-response recursion retains history and evaluates
+both player roles; illegal selections lose. Random-opponent
+outcomes are integrated over the game tree. Exhaustive enumeration removes domain-sampling error, while three models
+remain only three training replications.
+
+TABLE I
+I NDEPENDENT EXACT ENUMERATION .
+Quantity
+
+Count
+
+Complete legal games
+255,168
+X / O wins
+131,184 / 77,904
+Draws
+46,080
+Reachable / nonterminal boards
+5,478 / 4,520
+All / nonterminal histories
+549,946 / 294,778
+Board / nonterminal orbits
+765 / 627
+
+C. Causal matching and controlled edits
+For a board with winning set W , a donor board must
+be nonterminal, have no immediate winning action, match
+ply and player, leave every square in W legal, and lie in
+the same partition. Donors minimize occupancy-mask difference, board Hamming distance, minimax-value difference,
+and finally lexicographic board order. A second matched nowin board provides a position control. Histories are mapped
+by preserving common same-player squares and consistently
+reassigning changed squares; legality is rechecked. Up to
+eight histories per source board are sampled with a fixed
+seed. Unmatched cases and remaining strategic confounds are
+recorded.
+The primary intervention replaces components of z after
+internal SoLU LayerNorm at the final valid position. Its target
+contrast is
+X
+X
+(9)
+e ℓj .
+MW (ℓ) = log
+eℓm − log
+m∈W
+
+j/
+∈W
+
+For suppression, replacing target activations with their no-win
+donor values should increase this contrast; reverse replacement
+should decrease preference for the corresponding squares.
+Discovery ranks all 512 components separately per seed by
+the board-balanced mean of half the forward-minus-reverse
+change. Positive scores form nested groups of up to 1, 4, and 8
+components. No positive candidate produces an empty identity
+group.
+We test bidirectional replacement, zero ablation, same-ply
+resampling, disjoint magnitude-matched component controls,
+and matched no-win positions. Disjoint controls are not asserted to be functionally unrelated. All effects recompute the
+residual contribution and final LayerNorm; an unembeddingweight product alone is not treated as the full causal logit
+effect.
+The edit scales selected MLP output vectors by α ∈
+{−1, 0, 0.5, 1, 1.5}, with α = 1 unchanged. The maximum
+targeted search contains 15 settings. Development selection
+maximizes board-balanced immediate-win rate, then prefers
+lower invalid-action rate, lower continuation KL, smaller
+groups, and scales closest to identity. Twenty output-normmatched random banks receive the same group/scale budget.
+A 15-setting output baseline rescales centered move logits
+while preserving special-token logits. A separate rule-informed
+heuristic conditions on the exact winning set when nonempty.
+Its oracle access is explicit, and its continuation KL may be
+infinite.
+
+67.12%
+
+All nonterminal
+45.64%
+
+Tied maximum
+
+100.00%
+
+Unique maximum
+0
+
+20
+
+40
+
+60
+
+80
+
+100
+
+Argmax symmetry agreement (%)
+Fig. 1. Exact continuation target under lowest-index argmax. Distributional
+EqTV is zero in every stratum; the action-agreement deficit occurs on tied
+maxima. Boards are uniformly weighted.
+
+IV. R ESULTS
+A. Exact audit and target-policy behavior
+Independent memoized board recursion and exhaustive history traversal agree on the counts in Table I. The history
+traversal uses separately implemented terminal checks. This
+distinguishes a reproduced exact calculation from an unverified source-table entry. The target is perfectly distributionally equivariant, yet deterministic argmax agrees under only
+24,271/36,160 board/transformation comparisons. Agreement
+is 9,983/21,872 on tied-maximal boards and 14,288/14,288
+on unique-maximal boards (Fig. 1). This accounts for substantial hard-decision asymmetry without a distributional defect.
+Among 2,358 immediate-win boards, 1,784 exclude every
+winning move from the continuation argmax set. The audit
+also identifies 968 nonwinning moves with continuation count
+one, so count inversion is not an immediate-win detector. From
+the empty board, the continuation counts are 25,872 for the
+center, 27,732 for each corner, and 29,592 for each edge.
+Maximizing suffix volume therefore has a concrete preference
+structure that should not be called minimax reasoning.
+The exact lowest-index continuation policy selects an immediate win on 17.39% of eligible boards and preserves
+minimax value on 55.71% of nonterminal boards. Its fromstart worst-case value is −1 in both player roles. The uniformover-minimax-actions reference preserves optimal value by
+construction. These exact policies establish different predictive
+and strategic reference points, not upper bounds on arbitrary
+neural edits.
+
+TABLE II
+E XHAUSTIVE BASELINE BEHAVIOR AFTER 40,000 UPDATES PER SEED . B OARD - BALANCED METRICS OVER ALL LEGAL HISTORIES ; W IN USES
+IMMEDIATE - WIN BOARDS , T ERM . USES TERMINAL BOARDS , AND OTHER METRICS USE NONTERMINAL BOARDS . P ERCENTAGES ARE MARKED (%). SD
+IS ACROSS THREE MODELS .
+Seed
+
+KL (nats)
+
+Top-1 (%)
+
+EqTV
+
+Win (%)
+
+Invalid (%) Opt. mass (%)
+
+0
+0.00445
+94.05
+0.032
+16.98
+0.00
+1
+0.00420
+95.31
+0.027
+17.51
+0.00
+2
+0.00463
+94.66
+0.029
+16.30
+0.00
+Mean ± SD 0.00443 ± 0.00021 94.67 ± 0.63 0.030 ± 0.003 16.93 ± 0.60 0.00 ± 0.00
+
+Table II reports all three independently trained models. Board-balanced continuation KL is 0.00443 ± 0.00021;
+tie-aware top-1 accuracy is 94.67 ± 0.63%. Distributional
+EqTV is 0.030 ± 0.003, while hard action symmetry agreement is 66.95 ± 3.36%. These measure distinct deviations from the exact reference. Raw occupied-square and
+premature-special probability masses are 0.1782 ± 0.0040%
+and 0.0015 ± 0.0007%, respectively. No raw selected actions are invalid; legal masking leaves immediate-win choices
+unchanged. Weighting changes the apparent task: historyweighted immediate-win selection is 63.53 ± 1.11%, compared with 16.93 ± 0.60% under board balancing. Historyweighted KL is 0.00262 ± 0.00018. Mean within-board TV
+from the board’s average distribution is 0.005 ± 0.001; the
+fraction of histories differing from each board’s modal action
+is 4.48 ± 0.91%, averaged equally over nonterminal boards.
+Thus equal boards need not induce identical learned predictions. High continuation top-1 accuracy is evaluated against
+all tied target maxima, while KL retains the full probability
+distribution, including invalid mass. Consequently, neither
+a low KL nor a high target accuracy alone establishes a
+strategically desirable policy. The raw-action and legal-mask
+measurements provide distinct views of this issue rather than
+substituting one deployment rule for another.
+C. Causal effects and edit tradeoffs
+Rule-only matching covers 500 of 528 final-partition winning boards, with 3,712 history pairs. The developmentselected group sizes are 8, 8, 8 for seeds 0, 1, and 2. Forward
+replacement changes the winning-set contrast by 1.107, 1.160,
+1.154 nats; reverse changes are -0.805, -0.848, -0.852 (Fig. 2).
+Mean absolute matched-position effects are 0.097, 0.096,
+0.093; mean absolute disjoint-component effects are 0.034,
+0.080, 0.031. Absolute effects avoid treating cancellation in
+signed controls as selectivity. Zero ablation changes the target
+contrast by 1.052, 1.114, 1.099, and same-ply resampling by
+0.893, 0.941, 0.930. Forward replacement changes winningset probability mass by 0.144, 0.148, 0.148; summed absolute probability changes on other tokens are 0.156, 0.159,
+0.160. Directional averages alone do not establish selective
+suppression; the controls and remaining matching confounds
+constrain that interpretation. The predicted bidirectional signs
+occur in all three seeds; the mean target effect exceeds both
+absolute control summaries in all three seeds. This supports
+
+Mean contrast change (nats)
+
+B. Three-seed neural behavior
+1.0
+
+Term. (%)
+
+53.75
+100.00
+53.75
+100.00
+53.36
+100.00
+53.62 ± 0.23 100.00 ± 0.00
+
+Seed 0
+
+Seed 1
+
+Seed 2
+
+Reverse
+
+Position
+
+Disjoint
+
+0.5
+
+0.0
+
+−0.5
+
+Target
+
+Fig. 2. Final-partition causal effects for each seed’s development-selected
+group: target replacement, reverse replacement, matched no-win position
+control, and disjoint-component replacement. Signed logit-contrast changes
+are board-balanced over matched pairs. Labels identify conditions, not independent training replications.
+
+TABLE III
+F INAL - PARTITION EDIT OUTCOMES , BOARD - BALANCED , MEAN ± SAMPLE
+SD ACROSS SEEDS . T HE PARTITION CONTAINS 968 NONTERMINAL
+BOARDS , INCLUDING 528 WITH AN IMMEDIATE WIN . R ANDOM ENTRIES
+FIRST AVERAGE 20 TUNED CONTROLS WITHIN EACH SEED . W IN AND
+INVALID ARE PERCENTAGES ; KL IS IN NATS .
+Policy
+
+Win (%)
+
+Invalid (%)
+
+KL
+
+Unedited
+21.01 ± 0.89
+0.00 ± 0.00 0.0045 ± 0.0003
+Targeted
+95.99 ± 1.93
+0.00 ± 0.00 0.2894 ± 0.0116
+Matched random 21.80 ± 1.44
+0.01 ± 0.02 0.0131 ± 0.0111
+Output scaling
+18.88 ± 3.83 19.63 ± 34.00 0.3511 ± 0.6007
+Rule-informed
+100.00 ± 0.00
+0.00 ± 0.00
+∞
+
+selective causal influence on immediate-win suppression under
+the tested matching and intervention protocol. It does not
+establish a uniquely necessary or complete circuit, nor a
+counterfactual changing only one strategic property. For the
+compact comparison, the plotted group is the one selected
+by the prespecified development editing objective. It is not
+chosen for the largest final causal effect; results for every
+candidate group are retained in the research artifacts. Table III
+evaluates frozen choices on the final intervention partition.
+Selected scales are −1.0, −1.0, −1.0. Targeted immediatewin changes are 74.27, 76.23, 74.44 percentage points for
+seeds 0, 1, and 2, exceeding 20, 20, 20 of the 20 matchedrandom controls, respectively. These counts are descriptive,
+
+TABLE IV
+D EVELOPMENT IMMEDIATE - WIN SELECTION (%) BY GROUP SIZE . E ACH
+SIZE SELECTS AMONG FIVE SCALES ; ALL NINE OPTIMA USE α = −1.
+T HESE TUNING RESULTS ARE NOT FINAL - PARTITION ESTIMATES .
+k Seed 0 Seed 1 Seed 2
+1
+4
+8
+
+25.22
+51.55
+97.75
+
+24.39
+50.46
+99.28
+
+23.03
+48.16
+97.31
+
+Immediate-win change (pp)
+
+80
+60
+Matched random
+Targeted
+Output
+
+40
+20
+
+heuristic. Better average outcomes and continued worst-case
+vulnerability can coexist. From-start best-response values for
+the unedited policy are -1, -1, -1 as X and -1, -1, -1 as O. After
+targeted editing they are -1, -1, -1 and -1, -1, -1, respectively.
+For a concrete residual failure in seed 0, row-major square
+tokens 1–2–3–4–7–6–8 lead the edited policy to choose token
+9 although the winning set is {5}. The example is the lowestindex failing final history, not a hand-picked favorable case.
+The rule-informed heuristic is an explicit decision rule using
+game labels. It supplies a useful intervention reference but
+is not information-matched to weight editing. Removing actions with positive continuation-target probability can produce
+infinite KL; those values are retained rather than clipped.
+Similarly, a gain on arbitrary winning positions can coexist
+with a loss against a best response from the empty board.
+V. D ISCUSSION AND L IMITATIONS
+A. What normalization permits us to infer
+The SoLU vector before internal P
+LayerNorm can be written
+ai
+u/Z, with ui = ai eai and Z =
+i e . Since Z > 0, its
+normalized, pre-affine form is
+
+0
+Seed 0
+
+Seed 1
+
+Seed 2
+
+p
+Fig. 3. Change in final-partition immediate-win selection relative to each
+unedited seed. Individual matched-random searches are shown separately from
+targeted edits and the output-level baseline. Positive changes are targeted
+gains, not evidence of overall strategic improvement.
+
+not independent hypothesis tests. Output-level changes are
+0.00, 0.00, -6.39 points. Targeted changes in invalid selection, optimal-action probability mass, and terminal accuracy
+average 0.00 ± 0.00, 14.88 ± 0.43, and 0.00 ± 0.00 points.
+Continuation KL changes by 0.285 ± 0.012 nats. Figure 3
+shows the within-seed control variation. The output baseline
+selects scales 1.0, 1.0, 0.0, with final invalid-action rates
+of 0.00, 0.00, 58.88%. The selection objective prioritizes
+immediate-win choice; legality only breaks ties. Its poor thirdseed transfer illustrates that limitation.
+D. Global gameplay and remaining failures
+The adversarial guarantee does not summarize every strategic outcome. Table V separates exact random-opponent play
+from board-balanced arbitrary-position values. As X, targeted win probability against a random opponent changes
+from 47.57 ± 0.80% to 96.61 ± 1.14%; as O it changes
+from 28.85 ± 2.28% to 66.88 ± 8.31%. These probabilities
+integrate all opponent branches and have no Monte Carlo
+error. Mean arbitrary-position best-response value changes
+from -0.628 ± 0.002 to 0.079 ± 0.006 as X, and from
+-0.702 ± 0.018 to -0.504 ± 0.032 as O. These averages include histories on either player’s turn and are not guarantees
+for an individual board. The win/draw/loss decomposition also
+matters: seed 0’s O-role loss probability rises from 29.84%
+to 34.18%, even as its win probability rises. Draws become
+less frequent. The edit therefore changes the entire policy,
+rather than merely applying the rule-informed immediate-win
+
+u − µ(u)
+Var(u) + ϵZ 2
+
+.
+
+(10)
+
+With zero stabilizer the common denominator cancels. With
+nonzero stabilizer, changing a preactivation affects both u and
+its moments as well as the denominator term. This rules out an
+explanation based solely on softmax-denominator competition.
+Our post-normalization interventions test a specified downstream representation; they do not establish that the same effect
+would arise from an equally sized pre-normalization change.
+B. Scope of the causal and strategic conclusions
+Matched boards can change multiple strategic properties,
+even when ply, player, and occupancy are closely matched.
+The saved differences make these confounds inspectable but
+do not eliminate them. Zero ablation can move activations
+away from their usual distribution; replacement, resampling,
+and disjoint controls address different aspects of that concern.
+A large signed mean may also hide heterogeneous effects.
+We therefore examine absolute control effects and cross-seed
+variation alongside directional averages.
+The preset k ∈ {1, 4, 8} search bounds edits to at most
+1.56% of 512 output vectors and limits each targeted/random
+search to 15 settings. This is a compact-edit constraint, not an
+estimate of circuit size. All seeds select the ceiling; Table IV
+exposes that dependence. Larger groups might improve performance, so eight is neither minimal nor globally optimal. The
+earlier report of 16 anti-win neurons [7] concerns a different
+model and identification procedure, not a validated size bound
+for these reconstructions. We retain the frozen search rather
+than tune its cap on final results.
+All boards were in base-training support. Final-partition outcomes test the portability of intervention selection across board
+symmetry classes, not unseen-board learning. Three seeds
+permit a limited estimate of training variability; thousands of
+
+TABLE V
+E XACT GLOBAL GAMEPLAY. W/D/L ARE PERCENTAGES FROM THE EMPTY BOARD AGAINST A UNIFORMLY RANDOM LEGAL OPPONENT. T HE LAST
+COLUMNS AVERAGE EXACT BEST- RESPONSE VALUES OVER ALL NONTERMINAL HISTORIES , BALANCING BOARDS EQUALLY; VALUES ARE FROM THE
+MODEL’ S ROLE . F ROM - START BEST- RESPONSE VALUES ARE −1 IN BOTH ROLES FOR EVERY ROW.
+Seed Policy
+0
+0
+1
+1
+2
+2
+
+BR Mean V BR
+As X: W / D / L (%) As O: W / D / L (%) Mean VX
+O
+
+Unedited 46.88 / 29.43 / 23.70 30.48 / 39.68 / 29.84
+Targeted
+95.83 / 0.78 / 3.39 60.21 / 5.61 / 34.18
+Unedited 47.40 / 30.21 / 22.40 26.24 / 41.48 / 32.28
+Targeted
+97.92 / 0.26 / 1.82 76.19 / 6.98 / 16.83
+Unedited 48.44 / 27.34 / 24.22 29.84 / 35.66 / 34.50
+Targeted
+96.09 / 0.52 / 3.39 64.23 / 8.36 / 27.41
+
+evaluated boards do not increase the number of independent
+models. No confidence interval based on treating boards as
+independent training replications is used.
+C. Reproducibility and practical execution
+The resumable runner exposes audit, training, evaluation,
+causal, edit, and report commands. Atomic checkpoints retain
+optimizer and random states, update count, and provenance.
+Tests cover game rules, symmetry, masking, accumulation,
+identity edits, resume, and CPU/MPS agreement.
+In the pinned environment, reproduce the pipeline with
+python -m tictacgpt run-all \
+--config configs/main.yaml --resume
+The local research package retains selection histories, perhistory arrays, and checkpoint hashes; the paper tables are
+regenerated from those measurements. A public repository and
+archival DOI can be added after deposition.
+Experiments use native Python 3.11.18 and PyTorch 2.15.0
+on an 8-GB Apple M1. A warmed five-minute benchmark
+selected one-thread CPU at approximately 0.041 seconds per
+update, versus 0.068 on MPS. CPU uses strict deterministic
+algorithms; cross-hardware bitwise identity is not claimed. A
+separate 1,000-update pilot validates execution and is excluded
+from primary results.
+VI. C ONCLUSION
+Prediction, symmetry, and causal interventions provide complementary views of this Tic-Tac-Toe transformer. Exact enumeration separates continuation frequencies from strategic
+choice and isolates a tie-breaking artifact in hard symmetry
+scores. Exhaustive history evaluation measures learned fidelity
+without assuming board-state independence. Controlled replacement follows the predicted bidirectional signs in all three
+models. Reversing eight selected output vectors per model
+improves immediate-win selection by 74.98 ± 1.09 percentage points on final-partition boards. The gain comes with
+higher continuation KL and no improvement in the from-start
+best-response guarantee. Random-opponent wins and average
+arbitrary-position values nevertheless improve, so unchanged
+worst-case losses should not be read as an absence of strategic
+benefit. Selective influence in these controlled tests does not
+establish a complete strategic circuit. Together, these findings
+show why prediction quality, symmetry of selected actions,
+and strategic performance require separate evaluation.
+
+-0.630
+0.077
+-0.627
+0.085
+-0.627
+0.073
+
+-0.703
+-0.527
+-0.684
+-0.467
+-0.719
+-0.520
+
+ACKNOWLEDGMENT
+OpenAI Codex assisted with software implementation, numerical verification, and manuscript drafting. The author remains responsible for the research claims and submitted text.
+R EFERENCES
+[1] A. Vaswani et al., “Attention is all you need,” 2017, arXiv:1706.03762.
+[2] N. Elhage et al., “Softmax linear units,” Transformer Circuits Thread,
+2022. [Online]. Available: https://transformer-circuits.pub/2022/solu/
+[3] ——, “A mathematical framework for transformer circuits,” Transformer
+Circuits Thread, 2021. [Online]. Available: https://transformer-circuits.
+pub/2021/framework/index.html
+[4] K. Li, A. K. Hopkins, D. Bau, F. Viégas, H. Pfister, and
+M. Wattenberg, “Emergent world representations: Exploring a sequence
+model trained on a synthetic task,” in International Conference
+on Learning Representations, 2023. [Online]. Available: https:
+//arxiv.org/abs/2210.13382
+[5] N. Nanda, A. Lee, and M. Wattenberg, “Emergent linear representations
+in world models of self-supervised sequence models,” in BlackboxNLP,
+2023, pp. 16–30.
+[6] A. Karvonen, “Emergent world models and latent variable estimation in
+chess-playing language models,” in Conference on Language Modeling,
+2024. [Online]. Available: https://arxiv.org/abs/2403.15498
+[7] A. T. Bhimavarapu, “Mechanistic interpretability of small-scale language
+models: Unveiling decision-making in structured games,” International
+Journal of Artificial Intelligence and Agent Systems, vol. 1, no. 3, pp.
+1–14, 2026.
+[8] S. Heimersheim and N. Nanda, “How to use and interpret activation
+patching,” 2024, arXiv:2404.15255.
+[9] F. Zhang and N. Nanda, “Towards best practices of activation
+patching in language models: Metrics and methods,” in International
+Conference on Learning Representations, 2024. [Online]. Available:
+https://arxiv.org/abs/2309.16042
+[10] L. Zhang and J. Wang, “When attribution patching lies: Diagnosis and
+a second-order correction,” 2026, arXiv:2606.09899, v2.
+[11] M. Li and L. Janson, “Optimal ablation for interpretability,” 2024,
+arXiv:2409.09951.
+[12] A. Geiger, H. Lu, T. Icard, and C. Potts, “Causal abstractions of neural
+networks,” in Advances in Neural Information Processing Systems,
+vol. 34, 2021.
+[13] A. Geiger, Z. Wu, C. Potts, T. Icard, and N. Goodman, “Finding
+alignments between interpretable causal variables and distributed neural
+representations,” in Conference on Causal Learning and Reasoning, ser.
+Proceedings of Machine Learning Research, vol. 236, 2024, pp. 160–
+187.
+[14] A. Mueller et al., “MIB: A mechanistic interpretability benchmark,”
+in International Conference on Machine Learning, ser. Proceedings of
+Machine Learning Research, vol. 267, 2025, pp. 45 069–45 108.
+[15] I. Loshchilov and F. Hutter, “Decoupled weight decay regularization,” in
+International Conference on Learning Representations, 2019. [Online].
+Available: https://arxiv.org/abs/1711.05101
+
