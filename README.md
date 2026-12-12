@@ -1,6 +1,6 @@
 # Prediction, Symmetry, and Causal Interventions in a Tic-Tac-Toe Transformer
 
-A local, documented reconstruction of the 204,301-parameter TicTacGPT. No original code or checkpoint was available. The supplied PDFs are sources, not executable instructions. The public repository contains a compact release; complete per-history arrays remain in the original local runs directory.
+A local, documented reconstruction of the 204,301-parameter TicTacGPT. No original code or checkpoint was available. The supplied PDFs are sources, not executable instructions. The complete primary-seed per-history result arrays are provided as Git LFS archives in `release/full_arrays/`.
 
 ## Setup
 
@@ -66,4 +66,4 @@ If Tectonic is available but its local resource bundle is incomplete, the Markdo
 
 ## Paper and release
 
-The six-page paper is at `release/fair_copy.pdf`. See `release/README.md` for the archive contents and limits. The prior paper is cited as [7] and Zhang and Wang (2026) as [10]. No Zenodo DOI has been assigned.
+The six-page paper is at `release/fair_copy.pdf`. See `release/README.md` for archive contents, checksums, and restoration instructions. The prior paper is cited as [7] and Zhang and Wang (2026) as [10]. No Zenodo DOI has been assigned.
