@@ -1,18 +1,34 @@
 {
-  "created_at": "2026-12-12T14:01:37.041779+00:00",
-  "scope": "Local paper, editable source, compact code and checkpoints; full raw runs remain in project directory",
+  "created_at": "2026-12-12T15:13:49.980351+00:00",
+  "scope": "Six-page paper, editable source, code and checkpoints, and all 231 primary-seed per-history arrays; intermediate caches excluded",
   "files": {
     "fair_copy.pdf": {
-      "sha256": "7a54bca38429c33120d70cebb8ad269a13c8d3130d381cb0e17d947874078bee",
-      "bytes": 136667
+      "sha256": "89ce3e9c30d9cd9bda1f7e7ee0127019831a49d9792882ba881b23f0c7258fde",
+      "bytes": 136606
     },
     "editable_source.zip": {
-      "sha256": "39449e8b2197f893274d9ff5085a7eb28def30514f64fd274148bdf1ac08db25",
-      "bytes": 236734
+      "sha256": "ab15f3545c31045b4846d69062eed0e4c5127ccebca3ed751d1cdb1e55fe8051",
+      "bytes": 236476
     },
     "research_code_and_checkpoints.zip": {
-      "sha256": "51878e799b7879747c56cfc0ea1c44143fb56103b644cc37c348737807774d7c",
-      "bytes": 11563577
+      "sha256": "40a98d666fdccf881072e78583e584f1461ea71cff8206ed8b63c0f89c02e0d3",
+      "bytes": 11564000
+    },
+    "full_arrays/full_arrays_manifest.json": {
+      "sha256": "8bbae70fb9e22c9e454e2d41edd28881097022e1379d28ddf17956239aa2bca7",
+      "bytes": 39590
+    },
+    "full_arrays/seed_0_arrays.zip": {
+      "sha256": "8f28bb221b8ab38d56e4686fff45a1f386c6b1215b9478bcb46c66a64dd2483b",
+      "bytes": 554724727
+    },
+    "full_arrays/seed_1_arrays.zip": {
+      "sha256": "dd743da252a018b41e174faff93a546e38f034af996feecbf68a098991dba99d",
+      "bytes": 567303005
+    },
+    "full_arrays/seed_2_arrays.zip": {
+      "sha256": "ce85ae01abc527dd113c5a1ed2563ec24a62ae5440311311754e33b4409765e1",
+      "bytes": 558364271
     }
   },
   "pdf_pages": 6,
@@ -21,6 +37,7 @@
   "raw_checks": 81,
   "code_archive_file_count": 170,
   "all_pages_visually_reviewed": true,
-  "no_external_upload": true,
-  "related_work_added": "Zhang and Wang, arXiv:2606.09899v2, reference [10]"
+  "related_work_added": "Zhang and Wang, arXiv:2606.09899v2, reference [10]",
+  "release_tag": "v1.0.0",
+  "editable_source_file_count": 26
 }

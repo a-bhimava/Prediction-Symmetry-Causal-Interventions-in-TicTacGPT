@@ -1,13 +1,12 @@
 {
   "checks": [
     "Title, author block, two columns, and letter-paper layout",
-    "All four tables fit and are readable",
+    "All five tables fit and are readable",
     "All three vector figures and legends are readable",
     "Equations, references, and cross-references render correctly",
     "No clipped text, overlaps, missing glyphs, or unresolved placeholders",
-    "Revised title and prior-paper citation [3] in text and bibliography",
-    "Reviewer fixes, 14 citations, group-size progression, and AI acknowledgment inspected",
-    "Zhang and Wang attribution-patching citation [10] and six-page layout inspected"
+    "Prior-paper citation [7] and 15 references inspected",
+    "Related-work phrasing and six-page layout inspected"
   ],
   "page_count": 6,
   "pages_reviewed": [
@@ -19,14 +18,14 @@
     6
   ],
   "passed": true,
-  "pdf_sha256": "7a54bca38429c33120d70cebb8ad269a13c8d3130d381cb0e17d947874078bee",
+  "pdf_sha256": "89ce3e9c30d9cd9bda1f7e7ee0127019831a49d9792882ba881b23f0c7258fde",
   "rendered_pages": {
-    "1": "b15c750a4a5efada1845cc1242954d47b145db7d1160990671ebe052408f9e51",
-    "2": "6ac609789ccac0ddee195b47df38e6adf0503ea7b8833b6a7c9ee54cc235ffdb",
-    "3": "7587488708dd7a1a9b162ddd4c93b344ec98736c37997ff1d7e5bc8fca059305",
-    "4": "a6acd33357aed90764f7b273241b770867ba452dec931b6451346fdf4a2afd32",
-    "5": "c66d9d5c495cdf3907bc1e73e9ab8f822fc91d3dd1ba9a53e7382b326ed71382",
-    "6": "ac6503d7ba6002d8e27993e337f4b48402914b20ed7107e02bd025f0e1a74796"
+    "1": "73bb7eb1a62cf88cf790055d88b81f29aa062fcbed4ee6a6f85bf1fff59b1d6f",
+    "2": "d2be2dbdc69fb85581ae1c195cca9f0ca6616e08847306ba76626b60637d9ef9",
+    "3": "09f6f2a223ebed85e2746b2360220ce8c7b5f9e4ae985a5b5e2f7ca65ed1c3bd",
+    "4": "0d295abff729eff8a8fde521444c140f64cf403ab6247f9870cd4da665d31a03",
+    "5": "fe31942012671d04a59b96bbb9cdbd3d19760ac0fcbde32755c4a1ec2baca419",
+    "6": "59a3bec7c906436687618e6e059dffe9613eebead4b7e57e5bc27d60f1f7f818"
   },
-  "reviewed_at": "2026-12-12T14:01:37.041779+00:00"
+  "reviewed_at": "2026-12-12T15:11:18.810069+00:00"
 }

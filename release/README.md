@@ -8,7 +8,7 @@ dependencies, frozen configuration, unit tests, exact-domain data, the three
 40,000-update final checkpoints, selection records, summary results, and paper
 verification metadata. The 231 primary-seed per-history result arrays and small
 builder metadata are in `full_arrays/seed_{0,1,2}_arrays.zip`. These ZIP files
-are tracked with Git LFS and are also attached to GitHub Release `v1.0.0`.
+are tracked with Git LFS and are also attached to GitHub releases.
 `full_arrays/full_arrays_manifest.json` records SHA-256 checksums for each
 archive and its contents. The 5.2 GB of intermediate activation and pilot caches
 are excluded. The paper's evidence builder needs the arrays; the saved LaTeX
@@ -25,5 +25,6 @@ and blueprint PDFs and the third-party IEEEtran files retain their own licenses;
 the former are excluded from the release. The paper cites the earlier paper as
 reference [7] and Zhang and Wang's attribution-patching study as reference [10].
 
-The manuscript does not assert a GitHub repository or Zenodo DOI. Add verified
-links after making those deposits, then rebuild and visually inspect the PDF.
+The manuscript predates the GitHub release and does not assert a repository or
+Zenodo DOI. Add a verified DOI after Zenodo assigns one, then rebuild and visually
+inspect the PDF before using that revised copy for submission.

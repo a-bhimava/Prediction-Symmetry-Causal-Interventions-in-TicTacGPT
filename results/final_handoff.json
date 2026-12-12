@@ -1,14 +1,14 @@
 {
   "artifacts": {
-    "docs/FINAL_HANDOFF.md": "9cbbd85232c4299e05c71109608ffd5e780a4aae315a80d9de86f9de9321db39",
-    "paper/ieee_6page/editable_source.zip": "39449e8b2197f893274d9ff5085a7eb28def30514f64fd274148bdf1ac08db25",
-    "paper/ieee_6page/fair_copy.pdf": "7a54bca38429c33120d70cebb8ad269a13c8d3130d381cb0e17d947874078bee",
-    "paper/ieee_6page/fair_copy.tex": "7af420c7c721be7ec248007a3fb9132cbdc081d50a2d90b6b9d51fc35cc2a0ec",
-    "paper/ieee_6page/fair_copy.txt": "a07ef79ddbe0a8b3ac5cbeb4c9d46e37ffc661f9282676ea987728354eaf91fe",
-    "paper/ieee_6page/generated/fair_copy_validation.json": "6c4fa1b6542039ff330101ce9473b012e42cc8b2bf3aa393aa4246330c853c49",
-    "paper/ieee_6page/pdf_validation.json": "0cc5f9b7ce62bb7bd0a887f7a04dfbe62ff8c4d416d6a48228526f78ed1d4638",
-    "paper/ieee_6page/visual_review.json": "32483c5c0a7dca30eda7cb4591ae2b3b6163bdcb55d97349047b8fd87be7958c",
-    "paper/manuscript.md": "106806c4cb70de577486fb5896bc9309aae6d7c39810ea84a6db1af1d742a583"
+    "docs/FINAL_HANDOFF.md": "35171c569a6a0c3478056c5c077de846c216bb686412fefaafb86be67ae061d1",
+    "paper/ieee_6page/editable_source.zip": "ab15f3545c31045b4846d69062eed0e4c5127ccebca3ed751d1cdb1e55fe8051",
+    "paper/ieee_6page/fair_copy.pdf": "89ce3e9c30d9cd9bda1f7e7ee0127019831a49d9792882ba881b23f0c7258fde",
+    "paper/ieee_6page/fair_copy.tex": "09e0e3870d629a2a813d2f395bf0b57ff2bc8d3876be21bc4172fee9c3ccba0e",
+    "paper/ieee_6page/fair_copy.txt": "e73b93df8e26be0df4aede694f8f302ac3b5327fcd428ceb33bf554dfaa06488",
+    "paper/ieee_6page/generated/fair_copy_validation.json": "7760e7136d0228a9d75e53334c4a69758b967fc45c54c4c4bae389c57ba41a33",
+    "paper/ieee_6page/pdf_validation.json": "78b19e7bab7dd4c3b4c43ccc2bb5d025c3cb3d1568caa384d35e53688b0c57ac",
+    "paper/ieee_6page/visual_review.json": "6845926ed5ca67d734806a651f8f818ec3f28eb7ac3d22e649dbc4f029737835",
+    "paper/manuscript.md": "dd3363c6959c3b8e5302e944070e880113b7df97baa3aa5c591474a932a5a7e8"
   },
   "checkpoint_hashes": {
     "runs/seed_0/final.pt": "2adbe56f08c39f46fbc3271808390a1634850d42bbd67bb9bab9954f88ddc224",
@@ -29,11 +29,11 @@
   "raw_verification_records": 81,
   "research_complete": true,
   "resume_verified": true,
-  "source_hash": "b61b629977bce9ee4ab0ad556dcf7f85c5ebdfab5e235974bfdfef0bd37e15e8",
+  "source_hash": "478176f4308604153792f33f1d5f20f247586f4d0d523ecfbe2c6a1017c77e91",
   "tests_passed": 19,
   "unresolved_blockers": [],
   "updates_per_seed": 40000,
-  "paper_revised_at": "2026-12-12T14:01:37.041779+00:00",
+  "paper_revised_at": "2026-12-12T15:13:49.417393+00:00",
   "paper_title": "Prediction, Symmetry, and Causal Interventions in a Tic-Tac-Toe Transformer",
   "prior_paper_reference_number": 7,
   "release_manifest": "release/manifest.json",

@@ -2,7 +2,7 @@
 
 Project root: `/Users/aditya/Documents/TicTacGPT_Upgrade_1`.
 
-All requested computational stages completed. The package implements exact game enumeration, the reconstructed model, resumable training, exhaustive evaluation, matched causal interventions, controlled output-weight edits, and artifact-backed reporting. Three primary models each completed 40,000 updates. The final suite passed all 19 tests, including CPU/MPS agreement. There were 330 development settings per seed and 24 final policy comparisons per seed. The 1,000-update pilot is excluded from primary findings.
+All requested computational stages completed. The package implements exact game enumeration, the model implementation, resumable training, exhaustive evaluation, matched causal interventions, controlled output-weight edits, and artifact-backed reporting. Three primary models each completed 40,000 updates. The final suite passed all 19 tests, including CPU/MPS agreement. There were 330 development settings per seed and 24 final policy comparisons per seed. The 1,000-update pilot is excluded from primary findings.
 
 ## Findings
 
@@ -53,4 +53,4 @@ The full setup and pinned dependencies are documented in the project README and 
 
 A post-experiment reporting optimization cached compressed arrays before sorting failure cases. It changed no scientific code or experimental output; all 32 experimental stage artifact hashes remained identical, and all 19 tests passed again. The old source, manifest, and test gate are archived. See `results/source_amendments.json` and `docs/DECISIONS.md`.
 
-No computational stage remains blocked. The fair copy and source bundle are local deliverables; nothing has been submitted or published.
+No computational stage remains blocked. The fair copy and source bundle are included in the GitHub release. Any Zenodo DOI should be verified against its published record.

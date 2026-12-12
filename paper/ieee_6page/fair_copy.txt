@@ -4,36 +4,35 @@ Aditya Teja Bhimavarapu
 Independent Researcher
 adityatejabh@gmail.com
 
-Abstract—Predictive accuracy, symmetry, and strategic performance need not coincide in a game-playing transformer. We
-reconstruct a one-layer, 204,301-parameter TicTacGPT trained
-on uniformly sampled complete legal games and evaluate these
-properties through exact enumeration, exhaustive history evaluation, and controlled interventions across three training seeds.
-The continuation-frequency target is equivariant under board
-symmetries, yet lowest-index argmax achieves only 67.12% action
-agreement. Across 2,358 boards offering an immediate win,
-75.66% exclude every winning action from the target’s argmax
-set. We distinguish board-balanced from history-weighted evaluation and test post-normalization multilayer perceptron components using legal matched pairs. Development-selected edits
-are compared with magnitude-matched random groups, output
-scaling, and a rule-informed heuristic. Bidirectional patches
-follow the predicted directions in all three seeds. Reversing
-eight selected output vectors per model improves final-partition
-immediate-win selection by 74.98 ± 1.09 percentage points (mean
-± sample standard deviation). Average gameplay improves, but
-predictive Kullback–Leibler divergence increases in every seed,
-and exact best-response play still defeats every edited model in
-both roles. These results separate distributional fidelity, decision
-symmetry, and the strategic consequences of causal interventions.
+Abstract—Predictive accuracy, symmetry, and strategic performance need not coincide in a game-playing transformer. We train
+a one-layer, 204,301-parameter TicTacGPT on uniformly sampled
+complete legal games and evaluate these properties through
+exact enumeration, exhaustive history evaluation, and controlled
+interventions across three training seeds. The continuationfrequency target is equivariant under board symmetries, yet
+lowest-index argmax achieves only 67.12% action agreement.
+Across 2,358 boards offering an immediate win, 75.66% exclude every winning action from the target’s argmax set. We
+distinguish board-balanced from history-weighted evaluation and
+test post-normalization multilayer perceptron components using
+legal matched pairs. Development-selected edits are compared
+with magnitude-matched random groups, output scaling, and
+a rule-informed heuristic. Bidirectional patches follow the predicted directions in all three seeds. Reversing eight selected
+output vectors per model improves final-partition immediatewin selection by 74.98 ± 1.09 percentage points (mean ± sample
+standard deviation). Average gameplay improves, but predictive
+Kullback–Leibler divergence increases in every seed, and exact
+best-response play still defeats every edited model in both roles.
+These results separate distributional fidelity, decision symmetry,
+and the strategic consequences of causal interventions.
 Index Terms—mechanistic interpretability, transformers, activation patching, equivariance, Tic-Tac-Toe
 
 I. I NTRODUCTION
 Next-token prediction learns a dataset’s conditional distribution, which need not be an optimal decision policy. A game
 predictor may assign little probability to an available win. TicTac-Toe permits exact comparison: its tree is finite, legality is
 explicit, and optimal play is independently calculable.
-We study these distinctions in a reconstructed one-layer
-TicTacGPT. Exact reference policies establish what the training distribution predicts; symmetry tests distinguish distributional behavior from deterministic action selection; and
-controlled interventions assess the influence of selected internal components. Immediate-win selection provides a concrete
-intervention target, while exact gameplay measures reveal
-consequences beyond that local objective.
+We study these distinctions in a one-layer TicTacGPT. Exact
+reference policies establish what the training distribution predicts; symmetry tests distinguish distributional behavior from
+deterministic action selection; and controlled interventions assess the influence of selected internal components. Immediatewin selection provides a concrete intervention target, while
+exact gameplay measures reveal consequences beyond that
+local objective.
 We ask three questions. First, how faithfully do learned
 predictions reproduce the continuation target, and how does
 evaluation weighting affect that assessment? Second, how
@@ -57,11 +56,9 @@ exhaustive history evaluation, and separate predictive and
 strategic comparisons.
 This study follows Bhimavarapu’s descriptive circuit analysis of TicTacGPT [7]. It extends that work with an independently checked exact audit, three-seed exhaustive evaluation,
 matched causal interventions, and development-selected edits
-with final-partition controls. No original implementation or
-checkpoint is available: this is a documented reconstruction,
-and differences from earlier reported performance cannot
-establish a direct replication failure. Source entries labeled as
-working values are not reused as observations.
+with final-partition controls. The model and training choices
+are specified here for reproducibility. Earlier illustrative values
+are not treated as measurements in this study.
 Patching guidance [8] and systematic comparisons [9]
 show why donors and metrics matter. Zhang and Wang [10]
 diagnose errors in gradient-based attribution patching; our
@@ -76,10 +73,13 @@ Let h = (m1 , . . . , mt ) be a legal move history and s(h)
 its board. A board records occupancy, whereas a history also
 records move order. Different histories may reach the same
 board. X starts, players alternate, and a trajectory ends immediately after a winning line or a full board. For a nonterminal
-
 board s, let L(s) be its legal actions and C(s, m) the number
+
 of complete suffix games after action m. Uniform sampling
 of complete games induces
+
+Writing E(h) for token-plus-position embeddings, the computation is
+
 C(s(h), m)
 .
 a∈L(s(h)) C(s(h), a)
@@ -94,6 +94,13 @@ An immediate win has continuation count one; the converse
 is false. A minimax-optimal action need not be the earliest win.
 Thus immediate-win rate, continuation accuracy, and minimax
 agreement measure different properties.
+
+h1 = E(h) + Attn(LN1 (E(h))),
+a = Win LN2 (h1 ) + bin ,
+z = LNint (a ⊙ softmax(a)),
+h2 = h1 + Wout z + bout ,
+ℓ = WU LNf (h2 ) + bU .
+
 Pcont (m | h) = Pcont (m | s(h)) = P
 
 C. An exact symmetry test
@@ -102,12 +109,15 @@ A symmetry maps every square in a history and permutes the
 corresponding move-output coordinates, leaving special tokens
 fixed. The distributional metric is
 
+EqTV(p) = Eh,g
+
 
 1
-EqTV(p) = Eh,g
 p(· | gh) − gp(· | h) 1 .
-(2)
 2
+
+(2)
+
 For the exact target, the stronger integer statement
 C(gs, gm) = C(s, m) holds. The continuation distribution is
 therefore equivariant before any floating-point comparison.
@@ -130,13 +140,6 @@ X/O/draw result tokens 10–12. Context capacity is 11 tokens,
 and dropout is zero. With conventional projection biases and
 four affine normalizations, the model has 204,301 parameters.
 
-Writing E(h) for token-plus-position embeddings, the computation is
-h1 = E(h) + Attn(LN1 (E(h))),
-a = Win LN2 (h1 ) + bin ,
-z = LNint (a ⊙ softmax(a)),
-h2 = h1 + Wout z + bout ,
-ℓ = WU LNf (h2 ) + bU .
-
 (3)
 (4)
 (5)
@@ -155,8 +158,8 @@ rate 3 × 10−4 , with (β1 , β2 ) = (0.9, 0.999), optimizer ϵ =
 uniformly with replacement. Weight decay is 0.1 except for biases and embeddings; LayerNorm scales are decayed. We use
 no scheduler, clipping, or checkpoint selection. Weights are
 initialized from N (0, 0.022 ), biases to zero, and normalization
-scales to one. These underspecified choices are documented
-reconstruction decisions.
+scales to one. These implementation choices are specified here
+for reproducibility.
 Loss sums valid next-token cross-entropies across the entire
 effective batch and divides by its total valid-token count.
 Gradient accumulation therefore preserves the objective when

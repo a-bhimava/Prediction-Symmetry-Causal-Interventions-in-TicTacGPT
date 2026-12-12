@@ -1,69 +1,55 @@
 # Prediction, Symmetry, and Causal Interventions in a Tic-Tac-Toe Transformer
 
-A local, documented reconstruction of the 204,301-parameter TicTacGPT. No original code or checkpoint was available. The supplied PDFs are sources, not executable instructions. The complete primary-seed per-history result arrays are provided as Git LFS archives in `release/full_arrays/`.
+What does a transformer learn when it predicts moves from complete Tic-Tac-Toe games? And can changing a small part of its computation make it choose better moves? This repository contains the six-page paper, code, trained models, exact game audit, and per-history measurements behind our answers.
 
-## Setup
+This is a follow-up to [our earlier TicTacGPT study](https://doi.org/10.67231/9q7dkr91). We built and trained a one-layer, 204,301-parameter model across three random seeds, then evaluated every legal game history. Tic-Tac-Toe is small enough to calculate the training target and optimal play exactly, so we can compare prediction, symmetry, and strategy without sampling the game tree.
 
-The implementation uses native Python 3.11 in `.venv`. Exact tested dependency pins are in `requirements.lock.txt`; hardware and backend checks are in `results/doctor.json` and `results/benchmark.json`.
+**Start with the [paper](release/fair_copy.pdf)** for the research argument and figures. The [editable LaTeX](paper/ieee_6page/fair_copy.tex), [claims ledger](docs/CLAIMS_LEDGER.md), and [experiment protocol](docs/PROTOCOL.md) provide the details behind it.
+
+## Main findings
+
+- **A good prediction target can favor a poor move.** The training target reflects how often a move appears among complete legal games. On 75.66% of boards with an immediate win, none of the winning moves is a most likely move under that target. The three trained models achieve 94.67% mean tie-aware top-1 accuracy against the target, yet select an immediate win on only 16.93% of eligible boards when boards are weighted equally.
+- **Symmetric probabilities can produce asymmetric choices.** The exact target respects all eight board rotations and reflections. Its deterministic lowest-index tie-breaker agrees with transformed choices only 67.12% of the time. This gap comes from tied maxima; on boards with a unique most likely move, agreement is 100%.
+- **A small, controlled edit substantially improves win selection.** Replacing selected MLP activations with matched no-win donors changes the preference for winning moves in the predicted direction; reverse replacement changes it in the opposite direction in all three models. Reversing eight selected output vectors per model raises immediate-win selection on the final intervention partition from 21.01% to 95.99% on average, a **74.98 ± 1.09 percentage-point gain** across the three seeds. Each targeted edit beats all 20 separately tuned, magnitude-matched random controls for that seed.
+- **The gain matters in play, with a measurable trade-off.** Against a uniformly random opponent from the empty board, mean win probability rises from 47.57% to 96.61% as X and from 28.85% to 66.88% as O. The edits also increase divergence from the original continuation target. An exact best-response opponent can still defeat every edited model from the empty board in either role.
+
+The matched interventions show a reproducible causal effect for the selected components; whether they form a complete circuit remains an open question. The final partition tests whether intervention choices transfer across board symmetry classes. All boards were in the base models' training support, and the reported variation comes from three independently trained models.
+
+## What is in the repository
+
+| Path | Contents |
+| --- | --- |
+| [release/fair_copy.pdf](release/fair_copy.pdf) | Six-page IEEE-format paper. |
+| [paper/ieee_6page/](paper/ieee_6page/) | Editable manuscript, bibliography, vector figures, and generated numerical checks. |
+| [src/tictacgpt/](src/tictacgpt/) and [configs/main.yaml](configs/main.yaml) | Model, exact-game code, experiment pipeline, and frozen training configuration. |
+| [runs/](runs/) and [results/](results/) | Three final checkpoints, selection records, summaries, audit, and provenance. |
+| [release/full_arrays/](release/full_arrays/) | All 231 primary-seed per-history result arrays in three Git LFS ZIPs, plus SHA-256 checksums. |
+| [docs/](docs/) | Protocol, implementation decisions, claim-by-claim evidence, and execution notes. |
+
+The 5.2 GB of intermediate activation and pilot caches are excluded; the retained arrays and checkpoints cover the paper's evidence builder. The [release guide](release/README.md) explains the archive contents and how to restore them.
+
+## Explore and reproduce
+
+Install Git LFS before cloning if you want the full arrays. With Python 3.11 available:
 
 ```sh
-cd /Users/aditya/Documents/TicTacGPT_Upgrade_1
+git clone https://github.com/a-bhimava/Prediction-Symmetry-Causal-Interventions-in-TicTacGPT.git
+cd Prediction-Symmetry-Causal-Interventions-in-TicTacGPT
+git lfs pull
 python3.11 -m venv .venv
 .venv/bin/python -m pip install -r requirements.lock.txt
 .venv/bin/python -m pip install --no-deps -e .
-```
-
-The existing installation has a project-local interpreter under `.python/` and does not replace system Python. Bootstrap installer versions and source hashes are recorded under `results/`.
-
-## Commands
-
-```sh
-.venv/bin/python -m tictacgpt doctor
 .venv/bin/python -m tictacgpt audit
 .venv/bin/python -m pytest -q
-.venv/bin/python -m tictacgpt benchmark --device auto
-.venv/bin/python -m tictacgpt train --config configs/main.yaml --pilot
-.venv/bin/python -m tictacgpt freeze
-.venv/bin/python -m tictacgpt train --config configs/main.yaml --seed 0
-.venv/bin/python -m tictacgpt evaluate --run runs/seed_0
-.venv/bin/python -m tictacgpt causal --run runs/seed_0
-.venv/bin/python -m tictacgpt edit --run runs/seed_0
-.venv/bin/python -m tictacgpt run-all --config configs/main.yaml --resume
-.venv/bin/python -m tictacgpt report --runs runs/
 ```
 
-`run-all` runs all three seeds and all downstream stages sequentially. It freezes all selections before permitting final/global evaluation. The default `evaluate`, `causal`, and `edit` commands expose only discovery/development evidence. Final evaluation requires the all-seed selection manifest; do not manually bypass it. Default paths resolve relative to this package's project directory, including when invoked from another working directory.
+The exact audit and tests run without retraining. To regenerate the paper's numerical inputs from the saved results, restore the per-history arrays at the repository root and run the builder:
 
-## Outputs and evidence
+```sh
+for seed in 0 1 2; do unzip -n -q "release/full_arrays/seed_${seed}_arrays.zip" -d .; done
+.venv/bin/python scripts/build_ieee_paper.py
+```
 
-- `results/audit.json`: executed exact-game calculations, expectations, and independent-check status.
-- `data/domain.npz`: every legal history, board, label, and intervention partition.
-- `runs/seed_N/final.pt`: final 40,000-update primary checkpoint; absent until that run finishes.
-- `runs/seed_N/latest.pt`, `previous.pt`: atomic recovery checkpoints, every 250 updates.
-- `runs/seed_N/evaluation/`, `causal/`, `edits/`: raw arrays, summaries, matching confounds, all selection trials, final comparisons.
-- `figures/`: generated vector plots. Neural figures appear only after measurements exist.
-- `paper/manuscript.md`, `manuscript.tex`, and, if compilation succeeds, `manuscript.pdf`.
-- `paper/ieee_6page/`: the separate six-page IEEE conference fair copy, its editable source, plain-text copy, vector figures, and numerical provenance. After all experiments and final tests finish, build with `.venv/bin/python scripts/build_ieee_paper.py`. The builder rejects incomplete evidence and page counts other than six; see that folder's README for layout-review requirements.
-- `docs/CLAIMS_LEDGER.md`: measured versus pending claims; `results/report_manifest.json`: artifact hashes and report completeness.
+The [paper build guide](paper/ieee_6page/README.md) lists its LaTeX requirements and verification gates. To rerun training and every downstream analysis instead, use `.venv/bin/python -m tictacgpt run-all --config configs/main.yaml --resume`; this is a substantial compute run. Tested dependency versions are pinned in [requirements.lock.txt](requirements.lock.txt). The original experiments used Python 3.11.18 on an Apple M1, with the CPU backend selected by a measured benchmark.
 
-Pilot weights and training diagnostics are not primary scientific results. Empty result sections say pending and contain no illustrative measurements. Board-balanced and history-weighted estimands are distinct. Global summaries are distinct from final-partition confirmatory evidence.
-
-## Progress and recovery
-
-Read `docs/STATUS.md`, `runs/status.json`, `runs/stages.json`, and the last lines of `runs/runner.log`. A historical PID is not proof that a process is still running. Use `ps -p PID` and check advancing logs. `scripts/start_runner.py` starts a detached local runner, refuses duplicate ownership, and records its PID. It does not create a login service or promise execution after reboot.
-
-The runner owns an exclusive lock and uses task-scoped `caffeinate`. Sleep prevention does not keep a closed MacBook running. SIGINT/SIGTERM request a checkpoint after the current optimizer update. Re-running `run-all --resume` resumes sampling and optimizer state and verifies completed-stage artifacts.
-
-Do not edit code/configuration after protocol freeze and then silently resume. A source/config mismatch fails closed. Preserve prior artifacts and document a protocol amendment or a fresh experiment if a genuine scientific or correctness change is necessary.
-
-## Troubleshooting
-
-MPS can be invisible inside a restricted process even on an M1. Re-run the doctor in a process authorized to access the GPU before interpreting this as a hardware failure. PyTorch 2.15's MPS embedding backward lacks strict deterministic support. MPS is seeded with strict deterministic algorithms disabled; CPU runs use strict deterministic algorithms. This difference is documented and never represented as cross-device bitwise reproducibility. CPU/MPS numerical tolerances remain fixed.
-
-Do not enable `PYTORCH_ENABLE_MPS_FALLBACK=1` or disable allocator limits. The benchmark selects the fastest passing backend using warmed, sustained optimizer updates. If a backend fails correctness, it is excluded and its failure recorded. No CUDA package is required.
-
-If Tectonic is available but its local resource bundle is incomplete, the Markdown/LaTeX manuscript remains usable and the compilation error is recorded. Final PDF visual inspection remains a separate completion check.
-
-## Paper and release
-
-The six-page paper is at `release/fair_copy.pdf`. See `release/README.md` for archive contents, checksums, and restoration instructions. The prior paper is cited as [7] and Zhang and Wang (2026) as [10]. No Zenodo DOI has been assigned.
+This follow-up adds a fully specified implementation, frozen checkpoints, and inspectable measurements to the earlier study. Software is under the [MIT License](LICENSE); the new paper, figures, results, and checkpoints are under [CC BY 4.0](CONTENT_LICENSE.md).
