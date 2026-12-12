@@ -1,0 +1,22 @@
+{
+  "checkpoint_sha256": "f231bb2941addc9b5903a2eac282dde8eca644864cac0338fc3583427ee8f29e",
+  "created_at": "2026-12-11T05:27:17.329238+00:00",
+  "dataset": {
+    "board_count": 5478,
+    "class_counts": [
+      459,
+      153,
+      153
+    ],
+    "created_at": "2026-12-10T20:39:16.587965+00:00",
+    "history_count": 549946,
+    "partition_hash": "0f55dbe27640125efca7e68f11c790a3fc78e52db0dd87a1d472dfa80d849668",
+    "partition_seed": 271828,
+    "sha256": "895a9371e4bfe812382d9f796280f6273cc0ed189a11292031cb1a42759e4a85"
+  },
+  "partitions": [
+    0,
+    1,
+    2
+  ]
+}

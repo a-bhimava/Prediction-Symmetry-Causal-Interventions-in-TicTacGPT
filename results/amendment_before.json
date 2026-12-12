@@ -1,0 +1,12 @@
+{
+  "reason": "Fix generated LaTeX escaping and enforce exact output-baseline identity before intervention selection; no model, loss, optimizer, data, budget or backend change.",
+  "recorded_at": "2026-12-10T23:05:57.337295+00:00",
+  "source_hash": "d67aa5e7959ed3b37e92b65455745eb853051ac99650cef5b1160e79df0ec271",
+  "unchanged_training_files": {
+    "configs/main.yaml": "25c84a6285db3c1bfc762a4fd0c150b04d14b240d2bab340a1a0b4eb93c8c1c2",
+    "src/tictacgpt/data.py": "4f0ddeb56eeca788039e5510ec8709f35225c3bfa198cc1653c70dc85952fd26",
+    "src/tictacgpt/game.py": "8784f156249005846f2b2a83c53c13cbe564398df0698cc2a64cf82aa6fa11d7",
+    "src/tictacgpt/model.py": "4de2c73ec3b79da57fb76f766cd16653dd7182ec237849ecd100f29bce2f41b5",
+    "src/tictacgpt/runtime.py": "bc16d0dfc832fa4913ae0e1b1b77e44bbb5593142437b1e6f7b8ca4a3af13e54"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "checkpoint_sha256": "2adbe56f08c39f46fbc3271808390a1634850d42bbd67bb9bab9954f88ddc224",
+  "completed_at": "2026-12-11T04:25:28.719540+00:00",
+  "constant_frequency_nll": 2.4116483075464585,
+  "diagnostic_token_nll": 1.3500215836101375,
+  "learned_against_baseline": true,
+  "pilot": false,
+  "seed": 0,
+  "training_seconds_this_session": 1341.3082984159992,
+  "updates": 40000
+}

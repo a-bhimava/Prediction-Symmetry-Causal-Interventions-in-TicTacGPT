@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tictacgpt"
+version = "0.1.0"
+description = "Prediction, symmetry, and causal control in a reconstructed TicTacGPT"
+requires-python = ">=3.11"
+dependencies = ["torch", "numpy", "matplotlib", "PyYAML"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+tictacgpt = "tictacgpt.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["slow: exhaustive or training checks", "mps: requires actual Metal device access"]

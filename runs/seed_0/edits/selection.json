@@ -1,0 +1,382 @@
+{
+  "all_search_records": 330,
+  "checkpoint_sha256": "2adbe56f08c39f46fbc3271808390a1634850d42bbd67bb9bab9954f88ddc224",
+  "created_at": "2026-12-11T05:19:16.542875+00:00",
+  "output": {
+    "kind": "output",
+    "metrics": {
+      "invalid_rate": 0.0,
+      "kl": 0.004450307088260546,
+      "win_rate": 0.17134317862165963
+    },
+    "scale": 1.0
+  },
+  "random": [
+    {
+      "components": [
+        431,
+        481,
+        455,
+        158,
+        148,
+        273,
+        300,
+        372
+      ],
+      "kind": "random_0",
+      "metrics": {
+        "invalid_rate": 0.0,
+        "kl": 0.0068348928862179935,
+        "win_rate": 0.1886251758087201
+      },
+      "scale": 1.5
+    },
+    {
+      "components": [
+        225,
+        76,
+        372,
+        234,
+        158,
+        215,
+        344,
+        82
+      ],
+      "kind": "random_1",
+      "metrics": {
+        "invalid_rate": 0.0,
+        "kl": 0.00513680468673329,
+        "win_rate": 0.17582630098452884
+      },
+      "scale": 1.5
+    },
+    {
+      "components": [
+        372,
+        186,
+        62,
+        259,
+        462,
+        301,
+        234,
+        300
+      ],
+      "kind": "random_2",
+      "metrics": {
+        "invalid_rate": 0.0,
+        "kl": 0.00563680810436361,
+        "win_rate": 0.17858649789029535
+      },
+      "scale": 1.5
+    },
+    {
+      "components": [
+        462,
+        431,
+        179,
+        225
+      ],
+      "kind": "random_3",
+      "metrics": {
+        "invalid_rate": 0.0,
+        "kl": 0.00445896728388414,
+        "win_rate": 0.1753340365682138
+      },
+      "scale": 1.5
+    },
+    {
+      "components": [
+        215,
+        418,
+        236,
+        148,
+        76,
+        62,
+        431,
+        186
+      ],
+      "kind": "random_4",
+      "metrics": {
+        "invalid_rate": 0.0,
+        "kl": 0.006175589370994146,
+        "win_rate": 0.17902601969057663
+      },
+      "scale": 1.5
+    },
+    {
+      "components": [
+        117,
+        212,
+        186,
+        179,
+        281,
+        159,
+        462,
+        145
+      ],
+      "kind": "random_5",
+      "metrics": {
+        "invalid_rate": 0.0,
+        "kl": 0.006447827279561645,
+        "win_rate": 0.17607243319268637
+      },
+      "scale": 1.5
+    },
+    {
+      "components": [
+        76,
+        300,
+        212,
+        273,
+        105,
+        186,
+        22,
+        301
+      ],
+      "kind": "random_6",
+      "metrics": {
+        "invalid_rate": 0.0,
+        "kl": 0.006110712385449016,
+        "win_rate": 0.18825597749648385
+      },
+      "scale": 1.5
+    },
+    {
+      "components": [
+        281,
+        418,
+        236,
+        159
+      ],
+      "kind": "random_7",
+      "metrics": {
+        "invalid_rate": 0.0,
+        "kl": 0.005241050969932642,
+        "win_rate": 0.17572081575246135
+      },
+      "scale": 1.5
+    },
+    {
+      "components": [
+        273,
+        145,
+        234,
+        259,
+        483,
+        159,
+        481,
+        179
+      ],
+      "kind": "random_8",
+      "metrics": {
+        "invalid_rate": 0.0005387931034482759,
+        "kl": 0.006772416566919916,
+        "win_rate": 0.1807137834036568
+      },
+      "scale": 1.5
+    },
+    {
+      "components": [
+        148,
+        62,
+        455,
+        462
+      ],
+      "kind": "random_9",
+      "metrics": {
+        "invalid_rate": 0.0,
+        "kl": 0.005821884662757494,
+        "win_rate": 0.17684599156118141
+      },
+      "scale": 1.5
+    },
+    {
+      "components": [
+        112,
+        22,
+        219,
+        483
+      ],
+      "kind": "random_10",
+      "metrics": {
+        "invalid_rate": 0.0,
+        "kl": 0.00521749761909424,
+        "win_rate": 0.17586146272855133
+      },
+      "scale": 1.5
+    },
+    {
+      "components": [
+        16,
+        273,
+        455,
+        498,
+        481,
+        418,
+        148,
+        408
+      ],
+      "kind": "random_11",
+      "metrics": {
+        "invalid_rate": 0.0,
+        "kl": 0.0056665984404271705,
+        "win_rate": 0.1866209563994374
+      },
+      "scale": 1.5
+    },
+    {
+      "components": [
+        281,
+        16,
+        203,
+        22,
+        455,
+        148,
+        372,
+        273
+      ],
+      "kind": "random_12",
+      "metrics": {
+        "invalid_rate": 0.0,
+        "kl": 0.005560520253618026,
+        "win_rate": 0.18136427566807312
+      },
+      "scale": 1.5
+    },
+    {
+      "components": [
+        339,
+        212,
+        179,
+        273,
+        343,
+        418,
+        281,
+        159
+      ],
+      "kind": "random_13",
+      "metrics": {
+        "invalid_rate": 0.0,
+        "kl": 0.00591746630936534,
+        "win_rate": 0.18361462728551334
+      },
+      "scale": 1.5
+    },
+    {
+      "components": [
+        215,
+        372,
+        343,
+        339,
+        431,
+        212,
+        179,
+        234
+      ],
+      "kind": "random_14",
+      "metrics": {
+        "invalid_rate": 0.0,
+        "kl": 0.0052522210055925105,
+        "win_rate": 0.1826476793248945
+      },
+      "scale": 1.5
+    },
+    {
+      "components": [
+        219,
+        117,
+        481,
+        339
+      ],
+      "kind": "random_15",
+      "metrics": {
+        "invalid_rate": 0.0,
+        "kl": 0.004704504734171875,
+        "win_rate": 0.1866561181434599
+      },
+      "scale": 1.5
+    },
+    {
+      "components": [
+        76,
+        281,
+        455,
+        431
+      ],
+      "kind": "random_16",
+      "metrics": {
+        "invalid_rate": 0.0,
+        "kl": 0.004951101480901769,
+        "win_rate": 0.1757208157524613
+      },
+      "scale": 1.5
+    },
+    {
+      "components": [
+        301,
+        234,
+        112,
+        2,
+        158,
+        245,
+        343,
+        408
+      ],
+      "kind": "random_17",
+      "metrics": {
+        "invalid_rate": 5.558976464148878e-05,
+        "kl": 0.007373265428299281,
+        "win_rate": 0.18117967651195502
+      },
+      "scale": 1.5
+    },
+    {
+      "components": [
+        2
+      ],
+      "kind": "random_18",
+      "metrics": {
+        "invalid_rate": 0.0,
+        "kl": 0.004802779378188724,
+        "win_rate": 0.18073136427566808
+      },
+      "scale": 0.0
+    },
+    {
+      "components": [
+        418,
+        259,
+        481,
+        483
+      ],
+      "kind": "random_19",
+      "metrics": {
+        "invalid_rate": 0.0,
+        "kl": 0.005000237407588216,
+        "win_rate": 0.17698663853727145
+      },
+      "scale": 1.5
+    }
+  ],
+  "search_sha256": "9ffb494dcbab3947d8862922e56bd55c8229e468f91d7cd90451ea46c08894b8",
+  "selection_partition": "development",
+  "targeted": {
+    "components": [
+      30,
+      138,
+      323,
+      92,
+      4,
+      415,
+      254,
+      106
+    ],
+    "kind": "targeted",
+    "metrics": {
+      "invalid_rate": 0.0,
+      "kl": 0.25628286434733955,
+      "win_rate": 0.9775492264416316
+    },
+    "scale": -1.0
+  }
+}

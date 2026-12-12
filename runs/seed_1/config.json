@@ -1,0 +1,141 @@
+{
+  "config": {
+    "causal": {
+      "group_sizes": [
+        1,
+        4,
+        8
+      ],
+      "output_scales": [
+        -1.0,
+        -0.75,
+        -0.5,
+        -0.25,
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0,
+        1.25,
+        1.5,
+        1.75,
+        2.0,
+        2.5,
+        3.0
+      ],
+      "random_replicates": 20,
+      "random_seed": 314159,
+      "scales": [
+        -1.0,
+        0.0,
+        0.5,
+        1.0,
+        1.5
+      ]
+    },
+    "evaluation": {
+      "batch_size": 512
+    },
+    "model": {
+      "d_head": 64,
+      "d_mlp": 512,
+      "d_model": 128,
+      "d_vocab": 13,
+      "dropout": 0,
+      "init_std": 0.02,
+      "ln_eps": 1e-05,
+      "n_ctx": 11,
+      "n_heads": 2,
+      "n_layers": 1
+    },
+    "partition_seed": 271828,
+    "pilot": {
+      "seed": 10000,
+      "updates": 1000
+    },
+    "schema_version": 1,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "training": {
+      "batch_size": 512,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "checkpoint_every": 250,
+      "cpu_threads": 1,
+      "deterministic": true,
+      "device": "cpu",
+      "eps": 1e-08,
+      "log_every": 25,
+      "lr": 0.0003,
+      "microbatch": 32,
+      "milestone_every": 5000,
+      "updates": 40000,
+      "weight_decay": 0.1
+    }
+  },
+  "config_hash": "f245359ccf12e13768e98a3aa219e26209f4a0e7e333bd7359e89270f10399c7",
+  "dataset": {
+    "board_count": 5478,
+    "class_counts": [
+      459,
+      153,
+      153
+    ],
+    "created_at": "2026-12-10T20:39:16.587965+00:00",
+    "history_count": 549946,
+    "partition_hash": "0f55dbe27640125efca7e68f11c790a3fc78e52db0dd87a1d472dfa80d849668",
+    "partition_seed": 271828,
+    "sha256": "895a9371e4bfe812382d9f796280f6273cc0ed189a11292031cb1a42759e4a85"
+  },
+  "hardware": {
+    "chip": "Apple M1",
+    "cpu_threads": 1,
+    "created_at": "2026-12-11T04:25:28.834765+00:00",
+    "disk_free_bytes": 151393640448,
+    "executable": "/Users/aditya/Documents/TicTacGPT_Upgrade_1/.venv/bin/python",
+    "machine": "arm64",
+    "macos": "27.0",
+    "memory_bytes": "8589934592",
+    "mps_available": true,
+    "mps_built": true,
+    "mps_fallback": "unset",
+    "numpy": "2.4.6",
+    "platform": "macOS-27.0-arm64-arm-64bit",
+    "python": "3.11.18 (main, Dec  1 2026, 15:46:07) [Clang 23.1.3 ]",
+    "torch": "2.15.0"
+  },
+  "optimizer_groups": {
+    "decay": [
+      "ln1.weight",
+      "qkv.weight",
+      "attn_out.weight",
+      "ln2.weight",
+      "linear_in.weight",
+      "internal_ln.weight",
+      "linear_out.weight",
+      "final_ln.weight",
+      "unembed.weight"
+    ],
+    "no_decay": [
+      "token.weight",
+      "position.weight",
+      "ln1.bias",
+      "qkv.bias",
+      "attn_out.bias",
+      "ln2.bias",
+      "linear_in.bias",
+      "internal_ln.bias",
+      "linear_out.bias",
+      "final_ln.bias",
+      "unembed.bias"
+    ]
+  },
+  "pilot": false,
+  "seed": 1,
+  "source_hash": "b8c45fbde320f8bfbfb895aeea14bc7756d4e18c6f0ea04f72be5da7231d2c88"
+}

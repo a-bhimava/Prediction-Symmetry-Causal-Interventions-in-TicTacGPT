@@ -1,0 +1,330 @@
+{"components": [423], "kind": "targeted", "metrics": {"invalid_rate": 0.0, "kl": 0.034194139884981434, "win_rate": 0.23030942334739804}, "scale": -1.0}
+{"components": [423], "kind": "targeted", "metrics": {"invalid_rate": 0.0, "kl": 0.009838218631731658, "win_rate": 0.19433895921237693}, "scale": 0.0}
+{"components": [423], "kind": "targeted", "metrics": {"invalid_rate": 0.0, "kl": 0.0053869808535238865, "win_rate": 0.13421237693389593}, "scale": 0.5}
+{"components": [423], "kind": "targeted", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [423], "kind": "targeted", "metrics": {"invalid_rate": 0.0, "kl": 0.005614067870462751, "win_rate": 0.14208860759493672}, "scale": 1.5}
+{"components": [423, 362, 307, 150], "kind": "targeted", "metrics": {"invalid_rate": 0.0, "kl": 0.09598046100365731, "win_rate": 0.4815576652601969}, "scale": -1.0}
+{"components": [423, 362, 307, 150], "kind": "targeted", "metrics": {"invalid_rate": 0.0, "kl": 0.020188956369540878, "win_rate": 0.2938466947960619}, "scale": 0.0}
+{"components": [423, 362, 307, 150], "kind": "targeted", "metrics": {"invalid_rate": 0.0, "kl": 0.007527327009138602, "win_rate": 0.14727496483825597}, "scale": 0.5}
+{"components": [423, 362, 307, 150], "kind": "targeted", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [423, 362, 307, 150], "kind": "targeted", "metrics": {"invalid_rate": 0.0, "kl": 0.006446620515310751, "win_rate": 0.1375351617440225}, "scale": 1.5}
+{"components": [423, 362, 307, 150, 491, 289, 269, 417], "kind": "targeted", "metrics": {"invalid_rate": 0.0, "kl": 0.2666167708850969, "win_rate": 0.9730836849507736}, "scale": -1.0}
+{"components": [423, 362, 307, 150, 491, 289, 269, 417], "kind": "targeted", "metrics": {"invalid_rate": 0.0, "kl": 0.04272789417687609, "win_rate": 0.5210091420534458}, "scale": 0.0}
+{"components": [423, 362, 307, 150, 491, 289, 269, 417], "kind": "targeted", "metrics": {"invalid_rate": 0.0, "kl": 0.010714093372475692, "win_rate": 0.17788326300984528}, "scale": 0.5}
+{"components": [423, 362, 307, 150, 491, 289, 269, 417], "kind": "targeted", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [423, 362, 307, 150, 491, 289, 269, 417], "kind": "targeted", "metrics": {"invalid_rate": 0.0, "kl": 0.009139320844967913, "win_rate": 0.11573488045007033}, "scale": 1.5}
+{"components": [70], "kind": "random_0", "metrics": {"invalid_rate": 0.0, "kl": 0.004439735193840839, "win_rate": 0.13806258790436005}, "scale": -1.0}
+{"components": [70], "kind": "random_0", "metrics": {"invalid_rate": 0.0, "kl": 0.004439685941944935, "win_rate": 0.13806258790436005}, "scale": 0.0}
+{"components": [70], "kind": "random_0", "metrics": {"invalid_rate": 0.0, "kl": 0.004439661675786015, "win_rate": 0.13806258790436005}, "scale": 0.5}
+{"components": [70], "kind": "random_0", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [70], "kind": "random_0", "metrics": {"invalid_rate": 0.0, "kl": 0.00443961428360569, "win_rate": 0.13806258790436005}, "scale": 1.5}
+{"components": [70, 433, 295, 356], "kind": "random_0", "metrics": {"invalid_rate": 0.0, "kl": 0.005027091888260356, "win_rate": 0.14614978902953585}, "scale": -1.0}
+{"components": [70, 433, 295, 356], "kind": "random_0", "metrics": {"invalid_rate": 0.0, "kl": 0.00458970542115903, "win_rate": 0.1462025316455696}, "scale": 0.0}
+{"components": [70, 433, 295, 356], "kind": "random_0", "metrics": {"invalid_rate": 0.0, "kl": 0.004480072854951574, "win_rate": 0.1428621659634318}, "scale": 0.5}
+{"components": [70, 433, 295, 356], "kind": "random_0", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [70, 433, 295, 356], "kind": "random_0", "metrics": {"invalid_rate": 0.0, "kl": 0.004474339377190343, "win_rate": 0.1358649789029536}, "scale": 1.5}
+{"components": [70, 433, 295, 356, 202, 478, 380, 381], "kind": "random_0", "metrics": {"invalid_rate": 0.0, "kl": 0.005154808158230269, "win_rate": 0.14138537271448665}, "scale": -1.0}
+{"components": [70, 433, 295, 356, 202, 478, 380, 381], "kind": "random_0", "metrics": {"invalid_rate": 0.0, "kl": 0.004614750231123611, "win_rate": 0.14287974683544305}, "scale": 0.0}
+{"components": [70, 433, 295, 356, 202, 478, 380, 381], "kind": "random_0", "metrics": {"invalid_rate": 0.0, "kl": 0.004481724959552575, "win_rate": 0.14036568213783404}, "scale": 0.5}
+{"components": [70, 433, 295, 356, 202, 478, 380, 381], "kind": "random_0", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [70, 433, 295, 356, 202, 478, 380, 381], "kind": "random_0", "metrics": {"invalid_rate": 0.0, "kl": 0.004503575402673639, "win_rate": 0.13797468354430378}, "scale": 1.5}
+{"components": [30], "kind": "random_1", "metrics": {"invalid_rate": 0.0, "kl": 0.0049533365500639024, "win_rate": 0.147556258790436}, "scale": -1.0}
+{"components": [30], "kind": "random_1", "metrics": {"invalid_rate": 0.0, "kl": 0.004535705200515292, "win_rate": 0.1452883263009845}, "scale": 0.0}
+{"components": [30], "kind": "random_1", "metrics": {"invalid_rate": 0.0, "kl": 0.004445660642965559, "win_rate": 0.14353023909985935}, "scale": 0.5}
+{"components": [30], "kind": "random_1", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [30], "kind": "random_1", "metrics": {"invalid_rate": 0.0, "kl": 0.004525164172754214, "win_rate": 0.13517932489451479}, "scale": 1.5}
+{"components": [30, 378, 135, 19], "kind": "random_1", "metrics": {"invalid_rate": 0.0, "kl": 0.004953233760293498, "win_rate": 0.1475210970464135}, "scale": -1.0}
+{"components": [30, 378, 135, 19], "kind": "random_1", "metrics": {"invalid_rate": 0.0, "kl": 0.004535339173667241, "win_rate": 0.14530590717299577}, "scale": 0.0}
+{"components": [30, 378, 135, 19], "kind": "random_1", "metrics": {"invalid_rate": 0.0, "kl": 0.0044454710510748105, "win_rate": 0.14358298171589312}, "scale": 0.5}
+{"components": [30, 378, 135, 19], "kind": "random_1", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [30, 378, 135, 19], "kind": "random_1", "metrics": {"invalid_rate": 0.0, "kl": 0.004525293999199274, "win_rate": 0.13519690576652602}, "scale": 1.5}
+{"components": [30, 378, 135, 19, 202, 251, 300, 416], "kind": "random_1", "metrics": {"invalid_rate": 0.0, "kl": 0.004878556944509177, "win_rate": 0.14841772151898736}, "scale": -1.0}
+{"components": [30, 378, 135, 19, 202, 251, 300, 416], "kind": "random_1", "metrics": {"invalid_rate": 0.0, "kl": 0.0044629636386352145, "win_rate": 0.14440928270042194}, "scale": 0.0}
+{"components": [30, 378, 135, 19, 202, 251, 300, 416], "kind": "random_1", "metrics": {"invalid_rate": 0.0, "kl": 0.004401281765453818, "win_rate": 0.14289732770745428}, "scale": 0.5}
+{"components": [30, 378, 135, 19, 202, 251, 300, 416], "kind": "random_1", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [30, 378, 135, 19, 202, 251, 300, 416], "kind": "random_1", "metrics": {"invalid_rate": 0.0, "kl": 0.004586558517768149, "win_rate": 0.13523206751054853}, "scale": 1.5}
+{"components": [19], "kind": "random_2", "metrics": {"invalid_rate": 0.0, "kl": 0.0044390028444644585, "win_rate": 0.1380801687763713}, "scale": -1.0}
+{"components": [19], "kind": "random_2", "metrics": {"invalid_rate": 0.0, "kl": 0.004439318785542863, "win_rate": 0.13806258790436005}, "scale": 0.0}
+{"components": [19], "kind": "random_2", "metrics": {"invalid_rate": 0.0, "kl": 0.004439477673492547, "win_rate": 0.13806258790436005}, "scale": 0.5}
+{"components": [19], "kind": "random_2", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [19], "kind": "random_2", "metrics": {"invalid_rate": 0.0, "kl": 0.004439798120028642, "win_rate": 0.1380450070323488}, "scale": 1.5}
+{"components": [19, 42, 295, 286], "kind": "random_2", "metrics": {"invalid_rate": 0.0, "kl": 0.0071491446300488825, "win_rate": 0.14305555555555557}, "scale": -1.0}
+{"components": [19, 42, 295, 286], "kind": "random_2", "metrics": {"invalid_rate": 0.0, "kl": 0.005257171117080278, "win_rate": 0.13860759493670888}, "scale": 0.0}
+{"components": [19, 42, 295, 286], "kind": "random_2", "metrics": {"invalid_rate": 0.0, "kl": 0.004713827163879598, "win_rate": 0.13635724331926866}, "scale": 0.5}
+{"components": [19, 42, 295, 286], "kind": "random_2", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [19, 42, 295, 286], "kind": "random_2", "metrics": {"invalid_rate": 0.0, "kl": 0.004435239623092858, "win_rate": 0.14414556962025316}, "scale": 1.5}
+{"components": [19, 42, 295, 286, 381, 146, 378, 380], "kind": "random_2", "metrics": {"invalid_rate": 0.0049261083743842365, "kl": 0.01585070487787884, "win_rate": 0.1397503516174402}, "scale": -1.0}
+{"components": [19, 42, 295, 286, 381, 146, 378, 380], "kind": "random_2", "metrics": {"invalid_rate": 0.0, "kl": 0.005414289105300841, "win_rate": 0.13595288326300986}, "scale": 0.0}
+{"components": [19, 42, 295, 286, 381, 146, 378, 380], "kind": "random_2", "metrics": {"invalid_rate": 0.0, "kl": 0.004759719612302925, "win_rate": 0.13437060478199717}, "scale": 0.5}
+{"components": [19, 42, 295, 286, 381, 146, 378, 380], "kind": "random_2", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [19, 42, 295, 286, 381, 146, 378, 380], "kind": "random_2", "metrics": {"invalid_rate": 0.0, "kl": 0.004505641004621707, "win_rate": 0.1465365682137834}, "scale": 1.5}
+{"components": [401], "kind": "random_3", "metrics": {"invalid_rate": 0.0, "kl": 0.0044396416094783136, "win_rate": 0.1380450070323488}, "scale": -1.0}
+{"components": [401], "kind": "random_3", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637635310231, "win_rate": 0.1380450070323488}, "scale": 0.0}
+{"components": [401], "kind": "random_3", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637498422612, "win_rate": 0.1380450070323488}, "scale": 0.5}
+{"components": [401], "kind": "random_3", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [401], "kind": "random_3", "metrics": {"invalid_rate": 0.0, "kl": 0.0044396390136776, "win_rate": 0.1380450070323488}, "scale": 1.5}
+{"components": [401, 19, 394, 478], "kind": "random_3", "metrics": {"invalid_rate": 0.0, "kl": 0.007283480913398214, "win_rate": 0.14161392405063292}, "scale": -1.0}
+{"components": [401, 19, 394, 478], "kind": "random_3", "metrics": {"invalid_rate": 0.0, "kl": 0.00529641765154632, "win_rate": 0.13795710267229255}, "scale": 0.0}
+{"components": [401, 19, 394, 478], "kind": "random_3", "metrics": {"invalid_rate": 0.0, "kl": 0.004726101164466149, "win_rate": 0.1360056258790436}, "scale": 0.5}
+{"components": [401, 19, 394, 478], "kind": "random_3", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [401, 19, 394, 478], "kind": "random_3", "metrics": {"invalid_rate": 0.0, "kl": 0.004437650555555966, "win_rate": 0.1445675105485232}, "scale": 1.5}
+{"components": [401, 19, 394, 478, 433, 458, 300, 295], "kind": "random_3", "metrics": {"invalid_rate": 0.0, "kl": 0.007985980086104407, "win_rate": 0.1489451476793249}, "scale": -1.0}
+{"components": [401, 19, 394, 478, 433, 458, 300, 295], "kind": "random_3", "metrics": {"invalid_rate": 0.0, "kl": 0.0054848002392383, "win_rate": 0.1432665260196906}, "scale": 0.0}
+{"components": [401, 19, 394, 478, 433, 458, 300, 295], "kind": "random_3", "metrics": {"invalid_rate": 0.0, "kl": 0.004784795843689962, "win_rate": 0.13732419127988746}, "scale": 0.5}
+{"components": [401, 19, 394, 478, 433, 458, 300, 295], "kind": "random_3", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [401, 19, 394, 478, 433, 458, 300, 295], "kind": "random_3", "metrics": {"invalid_rate": 0.0, "kl": 0.004450439200393641, "win_rate": 0.14407524613220815}, "scale": 1.5}
+{"components": [251], "kind": "random_4", "metrics": {"invalid_rate": 0.0, "kl": 0.004440083137169921, "win_rate": 0.1380098452883263}, "scale": -1.0}
+{"components": [251], "kind": "random_4", "metrics": {"invalid_rate": 0.0, "kl": 0.004439840251482101, "win_rate": 0.1380098452883263}, "scale": 0.0}
+{"components": [251], "kind": "random_4", "metrics": {"invalid_rate": 0.0, "kl": 0.004439733962719401, "win_rate": 0.13809774964838256}, "scale": 0.5}
+{"components": [251], "kind": "random_4", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [251], "kind": "random_4", "metrics": {"invalid_rate": 0.0, "kl": 0.0044395519790961565, "win_rate": 0.13809774964838256}, "scale": 1.5}
+{"components": [251, 442, 356, 478], "kind": "random_4", "metrics": {"invalid_rate": 0.0, "kl": 0.005158339217732946, "win_rate": 0.14664205344585093}, "scale": -1.0}
+{"components": [251, 442, 356, 478], "kind": "random_4", "metrics": {"invalid_rate": 0.0, "kl": 0.004628553753433428, "win_rate": 0.14629043600562588}, "scale": 0.0}
+{"components": [251, 442, 356, 478], "kind": "random_4", "metrics": {"invalid_rate": 0.0, "kl": 0.004490084366437988, "win_rate": 0.14298523206751057}, "scale": 0.5}
+{"components": [251, 442, 356, 478], "kind": "random_4", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [251, 442, 356, 478], "kind": "random_4", "metrics": {"invalid_rate": 0.0, "kl": 0.004482649999188875, "win_rate": 0.13709563994374124}, "scale": 1.5}
+{"components": [251, 442, 356, 478, 295, 155, 381, 153], "kind": "random_4", "metrics": {"invalid_rate": 0.0, "kl": 0.005144498499492497, "win_rate": 0.14140295358649788}, "scale": -1.0}
+{"components": [251, 442, 356, 478, 295, 155, 381, 153], "kind": "random_4", "metrics": {"invalid_rate": 0.0, "kl": 0.004615043865612192, "win_rate": 0.14287974683544305}, "scale": 0.0}
+{"components": [251, 442, 356, 478, 295, 155, 381, 153], "kind": "random_4", "metrics": {"invalid_rate": 0.0, "kl": 0.004482091546115352, "win_rate": 0.14033052039381153}, "scale": 0.5}
+{"components": [251, 442, 356, 478, 295, 155, 381, 153], "kind": "random_4", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [251, 442, 356, 478, 295, 155, 381, 153], "kind": "random_4", "metrics": {"invalid_rate": 0.0, "kl": 0.004503123917854814, "win_rate": 0.13799226441631504}, "scale": 1.5}
+{"components": [70], "kind": "random_5", "metrics": {"invalid_rate": 0.0, "kl": 0.004439735193840839, "win_rate": 0.13806258790436005}, "scale": -1.0}
+{"components": [70], "kind": "random_5", "metrics": {"invalid_rate": 0.0, "kl": 0.004439685941944935, "win_rate": 0.13806258790436005}, "scale": 0.0}
+{"components": [70], "kind": "random_5", "metrics": {"invalid_rate": 0.0, "kl": 0.004439661675786015, "win_rate": 0.13806258790436005}, "scale": 0.5}
+{"components": [70], "kind": "random_5", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [70], "kind": "random_5", "metrics": {"invalid_rate": 0.0, "kl": 0.00443961428360569, "win_rate": 0.13806258790436005}, "scale": 1.5}
+{"components": [70, 465, 201, 401], "kind": "random_5", "metrics": {"invalid_rate": 0.0, "kl": 0.005430966246949935, "win_rate": 0.14922644163150492}, "scale": -1.0}
+{"components": [70, 465, 201, 401], "kind": "random_5", "metrics": {"invalid_rate": 0.0, "kl": 0.004785716962583332, "win_rate": 0.14425105485232068}, "scale": 0.0}
+{"components": [70, 465, 201, 401], "kind": "random_5", "metrics": {"invalid_rate": 0.0, "kl": 0.0045741257210613825, "win_rate": 0.13973277074542897}, "scale": 0.5}
+{"components": [70, 465, 201, 401], "kind": "random_5", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [70, 465, 201, 401], "kind": "random_5", "metrics": {"invalid_rate": 0.0, "kl": 0.0043878119714482414, "win_rate": 0.13917018284106894}, "scale": 1.5}
+{"components": [70, 465, 201, 401, 2, 146, 410, 72], "kind": "random_5", "metrics": {"invalid_rate": 0.006157635467980296, "kl": 0.01713352918827179, "win_rate": 0.15}, "scale": -1.0}
+{"components": [70, 465, 201, 401, 2, 146, 410, 72], "kind": "random_5", "metrics": {"invalid_rate": 0.0, "kl": 0.004877979966182282, "win_rate": 0.14484880450070323}, "scale": 0.0}
+{"components": [70, 465, 201, 401, 2, 146, 410, 72], "kind": "random_5", "metrics": {"invalid_rate": 0.0, "kl": 0.004607238774234999, "win_rate": 0.140014064697609}, "scale": 0.5}
+{"components": [70, 465, 201, 401, 2, 146, 410, 72], "kind": "random_5", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [70, 465, 201, 401, 2, 146, 410, 72], "kind": "random_5", "metrics": {"invalid_rate": 0.0, "kl": 0.004410345236702481, "win_rate": 0.13883614627285515}, "scale": 1.5}
+{"components": [251], "kind": "random_6", "metrics": {"invalid_rate": 0.0, "kl": 0.004440083137169921, "win_rate": 0.1380098452883263}, "scale": -1.0}
+{"components": [251], "kind": "random_6", "metrics": {"invalid_rate": 0.0, "kl": 0.004439840251482101, "win_rate": 0.1380098452883263}, "scale": 0.0}
+{"components": [251], "kind": "random_6", "metrics": {"invalid_rate": 0.0, "kl": 0.004439733962719401, "win_rate": 0.13809774964838256}, "scale": 0.5}
+{"components": [251], "kind": "random_6", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [251], "kind": "random_6", "metrics": {"invalid_rate": 0.0, "kl": 0.0044395519790961565, "win_rate": 0.13809774964838256}, "scale": 1.5}
+{"components": [251, 465, 442, 401], "kind": "random_6", "metrics": {"invalid_rate": 0.0, "kl": 0.004439678677063614, "win_rate": 0.13804500703234882}, "scale": -1.0}
+{"components": [251, 465, 442, 401], "kind": "random_6", "metrics": {"invalid_rate": 0.0, "kl": 0.004439631110114198, "win_rate": 0.13806258790436005}, "scale": 0.0}
+{"components": [251, 465, 442, 401], "kind": "random_6", "metrics": {"invalid_rate": 0.0, "kl": 0.0044396276271942425, "win_rate": 0.13813291139240505}, "scale": 0.5}
+{"components": [251, 465, 442, 401], "kind": "random_6", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [251, 465, 442, 401], "kind": "random_6", "metrics": {"invalid_rate": 0.0, "kl": 0.004439661614267962, "win_rate": 0.1380801687763713}, "scale": 1.5}
+{"components": [251, 465, 442, 401, 70, 286, 14, 232], "kind": "random_6", "metrics": {"invalid_rate": 0.0, "kl": 0.013825996360425148, "win_rate": 0.15232067510548525}, "scale": -1.0}
+{"components": [251, 465, 442, 401, 70, 286, 14, 232], "kind": "random_6", "metrics": {"invalid_rate": 0.0, "kl": 0.007066328751698234, "win_rate": 0.14120956399437415}, "scale": 0.0}
+{"components": [251, 465, 442, 401, 70, 286, 14, 232], "kind": "random_6", "metrics": {"invalid_rate": 0.0, "kl": 0.005231205985614627, "win_rate": 0.1377461322081575}, "scale": 0.5}
+{"components": [251, 465, 442, 401, 70, 286, 14, 232], "kind": "random_6", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [251, 465, 442, 401, 70, 286, 14, 232], "kind": "random_6", "metrics": {"invalid_rate": 0.0, "kl": 0.0046960961033693845, "win_rate": 0.15010548523206751}, "scale": 1.5}
+{"components": [72], "kind": "random_7", "metrics": {"invalid_rate": 0.0, "kl": 0.004451462716171702, "win_rate": 0.13776371308016877}, "scale": -1.0}
+{"components": [72], "kind": "random_7", "metrics": {"invalid_rate": 0.0, "kl": 0.004443220512963014, "win_rate": 0.13776371308016877}, "scale": 0.0}
+{"components": [72], "kind": "random_7", "metrics": {"invalid_rate": 0.0, "kl": 0.004440905353648558, "win_rate": 0.13790436005625878}, "scale": 0.5}
+{"components": [72], "kind": "random_7", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [72], "kind": "random_7", "metrics": {"invalid_rate": 0.0, "kl": 0.004439379629893541, "win_rate": 0.13811533052039382}, "scale": 1.5}
+{"components": [72, 14, 42, 202], "kind": "random_7", "metrics": {"invalid_rate": 0.0, "kl": 0.013509319951067819, "win_rate": 0.1513537271448664}, "scale": -1.0}
+{"components": [72, 14, 42, 202], "kind": "random_7", "metrics": {"invalid_rate": 0.0, "kl": 0.006994709076955427, "win_rate": 0.14122714486638538}, "scale": 0.0}
+{"components": [72, 14, 42, 202], "kind": "random_7", "metrics": {"invalid_rate": 0.0, "kl": 0.005215831064134871, "win_rate": 0.13753516174402253}, "scale": 0.5}
+{"components": [72, 14, 42, 202], "kind": "random_7", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [72, 14, 42, 202], "kind": "random_7", "metrics": {"invalid_rate": 0.0, "kl": 0.004671456888625709, "win_rate": 0.15008790436005623}, "scale": 1.5}
+{"components": [72, 14, 42, 202, 410, 381, 380, 510], "kind": "random_7", "metrics": {"invalid_rate": 0.0, "kl": 0.01386920254151845, "win_rate": 0.1480309423347398}, "scale": -1.0}
+{"components": [72, 14, 42, 202, 410, 381, 380, 510], "kind": "random_7", "metrics": {"invalid_rate": 0.0, "kl": 0.007079930039247267, "win_rate": 0.13864275668073137}, "scale": 0.0}
+{"components": [72, 14, 42, 202, 410, 381, 380, 510], "kind": "random_7", "metrics": {"invalid_rate": 0.0, "kl": 0.0052323665501427825, "win_rate": 0.1359001406469761}, "scale": 0.5}
+{"components": [72, 14, 42, 202, 410, 381, 380, 510], "kind": "random_7", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [72, 14, 42, 202, 410, 381, 380, 510], "kind": "random_7", "metrics": {"invalid_rate": 0.0, "kl": 0.004710116970503467, "win_rate": 0.15288326300984528}, "scale": 1.5}
+{"components": [368], "kind": "random_8", "metrics": {"invalid_rate": 0.0, "kl": 0.004813372531621873, "win_rate": 0.15024613220815755}, "scale": -1.0}
+{"components": [368], "kind": "random_8", "metrics": {"invalid_rate": 0.0, "kl": 0.004484123577222953, "win_rate": 0.1418776371308017}, "scale": 0.0}
+{"components": [368], "kind": "random_8", "metrics": {"invalid_rate": 0.0, "kl": 0.004424765934537761, "win_rate": 0.13867791842475388}, "scale": 0.5}
+{"components": [368], "kind": "random_8", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [368], "kind": "random_8", "metrics": {"invalid_rate": 0.0, "kl": 0.004540320673238617, "win_rate": 0.13837904360056258}, "scale": 1.5}
+{"components": [368, 425, 286, 251], "kind": "random_8", "metrics": {"invalid_rate": 0.0, "kl": 0.004908413686056646, "win_rate": 0.15056258790436006}, "scale": -1.0}
+{"components": [368, 425, 286, 251], "kind": "random_8", "metrics": {"invalid_rate": 0.0, "kl": 0.004510534230836151, "win_rate": 0.14187763713080168}, "scale": 0.0}
+{"components": [368, 425, 286, 251], "kind": "random_8", "metrics": {"invalid_rate": 0.0, "kl": 0.004432377296235341, "win_rate": 0.13851969057665262}, "scale": 0.5}
+{"components": [368, 425, 286, 251], "kind": "random_8", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [368, 425, 286, 251], "kind": "random_8", "metrics": {"invalid_rate": 0.0, "kl": 0.004547202306293041, "win_rate": 0.13837904360056258}, "scale": 1.5}
+{"components": [368, 425, 286, 251, 410, 146, 381, 358], "kind": "random_8", "metrics": {"invalid_rate": 0.003694581280788177, "kl": 0.013145762009499264, "win_rate": 0.1539029535864979}, "scale": -1.0}
+{"components": [368, 425, 286, 251, 410, 146, 381, 358], "kind": "random_8", "metrics": {"invalid_rate": 0.0, "kl": 0.00466016986326716, "win_rate": 0.14632559774964837}, "scale": 0.0}
+{"components": [368, 425, 286, 251, 410, 146, 381, 358], "kind": "random_8", "metrics": {"invalid_rate": 0.0, "kl": 0.004460444333073339, "win_rate": 0.14254571026722926}, "scale": 0.5}
+{"components": [368, 425, 286, 251, 410, 146, 381, 358], "kind": "random_8", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [368, 425, 286, 251, 410, 146, 381, 358], "kind": "random_8", "metrics": {"invalid_rate": 0.0003078817733990148, "kl": 0.005121721698709401, "win_rate": 0.14050632911392408}, "scale": 1.5}
+{"components": [202], "kind": "random_9", "metrics": {"invalid_rate": 0.0, "kl": 0.0044394916767684835, "win_rate": 0.13806258790436005}, "scale": -1.0}
+{"components": [202], "kind": "random_9", "metrics": {"invalid_rate": 0.0, "kl": 0.004439559928834294, "win_rate": 0.13806258790436005}, "scale": 0.0}
+{"components": [202], "kind": "random_9", "metrics": {"invalid_rate": 0.0, "kl": 0.0044395976485839764, "win_rate": 0.13806258790436005}, "scale": 0.5}
+{"components": [202], "kind": "random_9", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [202], "kind": "random_9", "metrics": {"invalid_rate": 0.0, "kl": 0.004439680604244545, "win_rate": 0.13802742616033753}, "scale": 1.5}
+{"components": [202, 478, 232, 433], "kind": "random_9", "metrics": {"invalid_rate": 0.0, "kl": 0.007265346368067423, "win_rate": 0.14163150492264415}, "scale": -1.0}
+{"components": [202, 478, 232, 433], "kind": "random_9", "metrics": {"invalid_rate": 0.0, "kl": 0.005281699198538274, "win_rate": 0.13778129395218003}, "scale": 0.0}
+{"components": [202, 478, 232, 433], "kind": "random_9", "metrics": {"invalid_rate": 0.0, "kl": 0.004717787039245695, "win_rate": 0.13616385372714487}, "scale": 0.5}
+{"components": [202, 478, 232, 433], "kind": "random_9", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [202, 478, 232, 433], "kind": "random_9", "metrics": {"invalid_rate": 0.0, "kl": 0.004447395684943914, "win_rate": 0.14454992967651195}, "scale": 1.5}
+{"components": [202, 478, 232, 433, 42, 14, 251, 401], "kind": "random_9", "metrics": {"invalid_rate": 0.0, "kl": 0.024671229854064138, "win_rate": 0.15188115330520394}, "scale": -1.0}
+{"components": [202, 478, 232, 433, 42, 14, 251, 401], "kind": "random_9", "metrics": {"invalid_rate": 0.0, "kl": 0.009955423362458788, "win_rate": 0.14367088607594936}, "scale": 0.0}
+{"components": [202, 478, 232, 433, 42, 14, 251, 401], "kind": "random_9", "metrics": {"invalid_rate": 0.0, "kl": 0.006026703447440066, "win_rate": 0.1409985935302391}, "scale": 0.5}
+{"components": [202, 478, 232, 433, 42, 14, 251, 401], "kind": "random_9", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [202, 478, 232, 433, 42, 14, 251, 401], "kind": "random_9", "metrics": {"invalid_rate": 0.0, "kl": 0.0052143234797629645, "win_rate": 0.152654711673699}, "scale": 1.5}
+{"components": [14], "kind": "random_10", "metrics": {"invalid_rate": 0.0, "kl": 0.006882841020822426, "win_rate": 0.14101617440225034}, "scale": -1.0}
+{"components": [14], "kind": "random_10", "metrics": {"invalid_rate": 0.0, "kl": 0.005183914856781794, "win_rate": 0.1373945147679325}, "scale": 0.0}
+{"components": [14], "kind": "random_10", "metrics": {"invalid_rate": 0.0, "kl": 0.004691966400735417, "win_rate": 0.1360759493670886}, "scale": 0.5}
+{"components": [14], "kind": "random_10", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [14], "kind": "random_10", "metrics": {"invalid_rate": 0.0, "kl": 0.0044274062728442, "win_rate": 0.14433895921237694}, "scale": 1.5}
+{"components": [14, 96, 232, 458], "kind": "random_10", "metrics": {"invalid_rate": 0.0, "kl": 0.014505107249324127, "win_rate": 0.1609353023909986}, "scale": -1.0}
+{"components": [14, 96, 232, 458], "kind": "random_10", "metrics": {"invalid_rate": 0.0, "kl": 0.007258633363905845, "win_rate": 0.14513009845288327}, "scale": 0.0}
+{"components": [14, 96, 232, 458], "kind": "random_10", "metrics": {"invalid_rate": 0.0, "kl": 0.005291318621126942, "win_rate": 0.13890646976090015}, "scale": 0.5}
+{"components": [14, 96, 232, 458], "kind": "random_10", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [14, 96, 232, 458], "kind": "random_10", "metrics": {"invalid_rate": 0.0, "kl": 0.004710421516865264, "win_rate": 0.1494901547116737}, "scale": 1.5}
+{"components": [14, 96, 232, 458, 416, 510, 315, 2], "kind": "random_10", "metrics": {"invalid_rate": 0.0, "kl": 0.01440781826020321, "win_rate": 0.16320323488045005}, "scale": -1.0}
+{"components": [14, 96, 232, 458, 416, 510, 315, 2], "kind": "random_10", "metrics": {"invalid_rate": 0.0, "kl": 0.007176147906853455, "win_rate": 0.14462025316455696}, "scale": 0.0}
+{"components": [14, 96, 232, 458, 416, 510, 315, 2], "kind": "random_10", "metrics": {"invalid_rate": 0.0, "kl": 0.005244073371905367, "win_rate": 0.1384845288326301}, "scale": 0.5}
+{"components": [14, 96, 232, 458, 416, 510, 315, 2], "kind": "random_10", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [14, 96, 232, 458, 416, 510, 315, 2], "kind": "random_10", "metrics": {"invalid_rate": 0.0, "kl": 0.00476970231901663, "win_rate": 0.14931434599156118}, "scale": 1.5}
+{"components": [381], "kind": "random_11", "metrics": {"invalid_rate": 0.0, "kl": 0.004589394551826602, "win_rate": 0.13278832630098453}, "scale": -1.0}
+{"components": [381], "kind": "random_11", "metrics": {"invalid_rate": 0.0, "kl": 0.004469123963249769, "win_rate": 0.13472222222222222}, "scale": 0.0}
+{"components": [381], "kind": "random_11", "metrics": {"invalid_rate": 0.0, "kl": 0.004442234793089853, "win_rate": 0.13530239099859354}, "scale": 0.5}
+{"components": [381], "kind": "random_11", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [381], "kind": "random_11", "metrics": {"invalid_rate": 0.0, "kl": 0.00446428278436177, "win_rate": 0.1402426160337553}, "scale": 1.5}
+{"components": [381, 155, 410, 70], "kind": "random_11", "metrics": {"invalid_rate": 0.0, "kl": 0.004589221506076834, "win_rate": 0.13273558368495078}, "scale": -1.0}
+{"components": [381, 155, 410, 70], "kind": "random_11", "metrics": {"invalid_rate": 0.0, "kl": 0.004469032891225769, "win_rate": 0.13473980309423347}, "scale": 0.0}
+{"components": [381, 155, 410, 70], "kind": "random_11", "metrics": {"invalid_rate": 0.0, "kl": 0.004442187662459533, "win_rate": 0.13530239099859354}, "scale": 0.5}
+{"components": [381, 155, 410, 70], "kind": "random_11", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [381, 155, 410, 70], "kind": "random_11", "metrics": {"invalid_rate": 0.0, "kl": 0.004464327451312963, "win_rate": 0.14026019690576652}, "scale": 1.5}
+{"components": [381, 155, 410, 70, 401, 251, 368, 458], "kind": "random_11", "metrics": {"invalid_rate": 0.0, "kl": 0.005509009577510496, "win_rate": 0.15014064697609003}, "scale": -1.0}
+{"components": [381, 155, 410, 70, 401, 251, 368, 458], "kind": "random_11", "metrics": {"invalid_rate": 0.0, "kl": 0.004673028974678874, "win_rate": 0.14586849507735583}, "scale": 0.0}
+{"components": [381, 155, 410, 70, 401, 251, 368, 458], "kind": "random_11", "metrics": {"invalid_rate": 0.0, "kl": 0.004479700946788221, "win_rate": 0.13876582278481012}, "scale": 0.5}
+{"components": [381, 155, 410, 70, 401, 251, 368, 458], "kind": "random_11", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [381, 155, 410, 70, 401, 251, 368, 458], "kind": "random_11", "metrics": {"invalid_rate": 0.0, "kl": 0.004579050554664853, "win_rate": 0.1394690576652602}, "scale": 1.5}
+{"components": [471], "kind": "random_12", "metrics": {"invalid_rate": 0.0, "kl": 0.004508737902945753, "win_rate": 0.13829113924050632}, "scale": -1.0}
+{"components": [471], "kind": "random_12", "metrics": {"invalid_rate": 0.0, "kl": 0.004460777227715708, "win_rate": 0.13751758087201124}, "scale": 0.0}
+{"components": [471], "kind": "random_12", "metrics": {"invalid_rate": 0.0, "kl": 0.004446754806434164, "win_rate": 0.13757032348804502}, "scale": 0.5}
+{"components": [471], "kind": "random_12", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [471], "kind": "random_12", "metrics": {"invalid_rate": 0.0, "kl": 0.004452610209601117, "win_rate": 0.1392229254571027}, "scale": 1.5}
+{"components": [471, 356, 2, 381], "kind": "random_12", "metrics": {"invalid_rate": 0.0, "kl": 0.005392330920571972, "win_rate": 0.14119198312236286}, "scale": -1.0}
+{"components": [471, 356, 2, 381], "kind": "random_12", "metrics": {"invalid_rate": 0.0, "kl": 0.004681649260033744, "win_rate": 0.14284458509142053}, "scale": 0.0}
+{"components": [471, 356, 2, 381], "kind": "random_12", "metrics": {"invalid_rate": 0.0, "kl": 0.004500695856043633, "win_rate": 0.14020745428973277}, "scale": 0.5}
+{"components": [471, 356, 2, 381], "kind": "random_12", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [471, 356, 2, 381], "kind": "random_12", "metrics": {"invalid_rate": 0.0, "kl": 0.004535335351920412, "win_rate": 0.13943389592123767}, "scale": 1.5}
+{"components": [471, 356, 2, 381, 425, 510, 19, 286], "kind": "random_12", "metrics": {"invalid_rate": 0.0, "kl": 0.0053787630535589315, "win_rate": 0.14129746835443038}, "scale": -1.0}
+{"components": [471, 356, 2, 381, 425, 510, 19, 286], "kind": "random_12", "metrics": {"invalid_rate": 0.0, "kl": 0.004680470549772121, "win_rate": 0.14275668073136427}, "scale": 0.0}
+{"components": [471, 356, 2, 381, 425, 510, 19, 286], "kind": "random_12", "metrics": {"invalid_rate": 0.0, "kl": 0.004501189513709422, "win_rate": 0.14031293952180027}, "scale": 0.5}
+{"components": [471, 356, 2, 381, 425, 510, 19, 286], "kind": "random_12", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [471, 356, 2, 381, 425, 510, 19, 286], "kind": "random_12", "metrics": {"invalid_rate": 0.0, "kl": 0.00461007654534937, "win_rate": 0.13943389592123767}, "scale": 1.5}
+{"components": [251], "kind": "random_13", "metrics": {"invalid_rate": 0.0, "kl": 0.004440083137169921, "win_rate": 0.1380098452883263}, "scale": -1.0}
+{"components": [251], "kind": "random_13", "metrics": {"invalid_rate": 0.0, "kl": 0.004439840251482101, "win_rate": 0.1380098452883263}, "scale": 0.0}
+{"components": [251], "kind": "random_13", "metrics": {"invalid_rate": 0.0, "kl": 0.004439733962719401, "win_rate": 0.13809774964838256}, "scale": 0.5}
+{"components": [251], "kind": "random_13", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [251], "kind": "random_13", "metrics": {"invalid_rate": 0.0, "kl": 0.0044395519790961565, "win_rate": 0.13809774964838256}, "scale": 1.5}
+{"components": [251, 295, 146, 202], "kind": "random_13", "metrics": {"invalid_rate": 0.0049261083743842365, "kl": 0.012854495449270822, "win_rate": 0.1417194092827004}, "scale": -1.0}
+{"components": [251, 295, 146, 202], "kind": "random_13", "metrics": {"invalid_rate": 0.0, "kl": 0.004546444521428582, "win_rate": 0.13960970464135022}, "scale": 0.0}
+{"components": [251, 295, 146, 202], "kind": "random_13", "metrics": {"invalid_rate": 0.0, "kl": 0.004475802072970855, "win_rate": 0.13883614627285515}, "scale": 0.5}
+{"components": [251, 295, 146, 202], "kind": "random_13", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [251, 295, 146, 202], "kind": "random_13", "metrics": {"invalid_rate": 0.0, "kl": 0.004469392071737772, "win_rate": 0.13755274261603376}, "scale": 1.5}
+{"components": [251, 295, 146, 202, 401, 380, 510, 442], "kind": "random_13", "metrics": {"invalid_rate": 0.0049261083743842365, "kl": 0.01289370599136621, "win_rate": 0.1417194092827004}, "scale": -1.0}
+{"components": [251, 295, 146, 202, 401, 380, 510, 442], "kind": "random_13", "metrics": {"invalid_rate": 0.0, "kl": 0.00454563507818367, "win_rate": 0.1396800281293952}, "scale": 0.0}
+{"components": [251, 295, 146, 202, 401, 380, 510, 442], "kind": "random_13", "metrics": {"invalid_rate": 0.0, "kl": 0.004475466711831363, "win_rate": 0.13885372714486638}, "scale": 0.5}
+{"components": [251, 295, 146, 202, 401, 380, 510, 442], "kind": "random_13", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [251, 295, 146, 202, 401, 380, 510, 442], "kind": "random_13", "metrics": {"invalid_rate": 0.0, "kl": 0.004467168454385994, "win_rate": 0.13755274261603373}, "scale": 1.5}
+{"components": [442], "kind": "random_14", "metrics": {"invalid_rate": 0.0, "kl": 0.004439338700587773, "win_rate": 0.13813291139240505}, "scale": -1.0}
+{"components": [442], "kind": "random_14", "metrics": {"invalid_rate": 0.0, "kl": 0.0044394864811260065, "win_rate": 0.13811533052039382}, "scale": 0.0}
+{"components": [442], "kind": "random_14", "metrics": {"invalid_rate": 0.0, "kl": 0.0044395618883464345, "win_rate": 0.13809774964838256}, "scale": 0.5}
+{"components": [442], "kind": "random_14", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [442], "kind": "random_14", "metrics": {"invalid_rate": 0.0, "kl": 0.004439714648549317, "win_rate": 0.13802742616033753}, "scale": 1.5}
+{"components": [442, 510, 19, 471], "kind": "random_14", "metrics": {"invalid_rate": 0.0, "kl": 0.004507508700853316, "win_rate": 0.13830872011251757}, "scale": -1.0}
+{"components": [442, 510, 19, 471], "kind": "random_14", "metrics": {"invalid_rate": 0.0, "kl": 0.00446016675987438, "win_rate": 0.13751758087201124}, "scale": 0.0}
+{"components": [442, 510, 19, 471], "kind": "random_14", "metrics": {"invalid_rate": 0.0, "kl": 0.004446448950567929, "win_rate": 0.137570323488045}, "scale": 0.5}
+{"components": [442, 510, 19, 471], "kind": "random_14", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [442, 510, 19, 471], "kind": "random_14", "metrics": {"invalid_rate": 0.0, "kl": 0.004452930431810497, "win_rate": 0.13918776371308017}, "scale": 1.5}
+{"components": [442, 510, 19, 471, 300, 381, 368, 378], "kind": "random_14", "metrics": {"invalid_rate": 0.0, "kl": 0.0050086479498093065, "win_rate": 0.1452180028129395}, "scale": -1.0}
+{"components": [442, 510, 19, 471, 300, 381, 368, 378], "kind": "random_14", "metrics": {"invalid_rate": 0.0, "kl": 0.0045279047634082204, "win_rate": 0.14119198312236286}, "scale": 0.0}
+{"components": [442, 510, 19, 471, 300, 381, 368, 378], "kind": "random_14", "metrics": {"invalid_rate": 0.0, "kl": 0.004433087458693406, "win_rate": 0.1363748241912799}, "scale": 0.5}
+{"components": [442, 510, 19, 471, 300, 381, 368, 378], "kind": "random_14", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [442, 510, 19, 471, 300, 381, 368, 378], "kind": "random_14", "metrics": {"invalid_rate": 0.0, "kl": 0.004658124526677916, "win_rate": 0.14159634317862166}, "scale": 1.5}
+{"components": [232], "kind": "random_15", "metrics": {"invalid_rate": 0.0, "kl": 0.007265766469541628, "win_rate": 0.1415084388185654}, "scale": -1.0}
+{"components": [232], "kind": "random_15", "metrics": {"invalid_rate": 0.0, "kl": 0.005281994864725511, "win_rate": 0.13778129395218003}, "scale": 0.0}
+{"components": [232], "kind": "random_15", "metrics": {"invalid_rate": 0.0, "kl": 0.004717949610291237, "win_rate": 0.13616385372714487}, "scale": 0.5}
+{"components": [232], "kind": "random_15", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [232], "kind": "random_15", "metrics": {"invalid_rate": 0.0, "kl": 0.0044472223171524335, "win_rate": 0.1445323488045007}, "scale": 1.5}
+{"components": [232, 510, 96, 394], "kind": "random_15", "metrics": {"invalid_rate": 0.0, "kl": 0.014582637225750539, "win_rate": 0.15290084388185654}, "scale": -1.0}
+{"components": [232, 510, 96, 394], "kind": "random_15", "metrics": {"invalid_rate": 0.0, "kl": 0.007269571147293559, "win_rate": 0.14171940928270044}, "scale": 0.0}
+{"components": [232, 510, 96, 394], "kind": "random_15", "metrics": {"invalid_rate": 0.0, "kl": 0.005288199205041926, "win_rate": 0.13802742616033756}, "scale": 0.5}
+{"components": [232, 510, 96, 394], "kind": "random_15", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [232, 510, 96, 394], "kind": "random_15", "metrics": {"invalid_rate": 0.0, "kl": 0.00472927060139759, "win_rate": 0.1502988748241913}, "scale": 1.5}
+{"components": [232, 510, 96, 394, 433, 179, 410, 401], "kind": "random_15", "metrics": {"invalid_rate": 0.0, "kl": 0.014574083519525135, "win_rate": 0.15314697609001407}, "scale": -1.0}
+{"components": [232, 510, 96, 394, 433, 179, 410, 401], "kind": "random_15", "metrics": {"invalid_rate": 0.0, "kl": 0.007266072585218212, "win_rate": 0.1418776371308017}, "scale": 0.0}
+{"components": [232, 510, 96, 394, 433, 179, 410, 401], "kind": "random_15", "metrics": {"invalid_rate": 0.0, "kl": 0.005286669774278909, "win_rate": 0.13806258790436005}, "scale": 0.5}
+{"components": [232, 510, 96, 394, 433, 179, 410, 401], "kind": "random_15", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [232, 510, 96, 394, 433, 179, 410, 401], "kind": "random_15", "metrics": {"invalid_rate": 0.0, "kl": 0.004730271914693606, "win_rate": 0.1502988748241913}, "scale": 1.5}
+{"components": [135], "kind": "random_16", "metrics": {"invalid_rate": 0.0, "kl": 0.004439712160612478, "win_rate": 0.13806258790436005}, "scale": -1.0}
+{"components": [135], "kind": "random_16", "metrics": {"invalid_rate": 0.0, "kl": 0.004439672863240973, "win_rate": 0.13806258790436005}, "scale": 0.0}
+{"components": [135], "kind": "random_16", "metrics": {"invalid_rate": 0.0, "kl": 0.0044396549249488045, "win_rate": 0.13806258790436005}, "scale": 0.5}
+{"components": [135], "kind": "random_16", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [135], "kind": "random_16", "metrics": {"invalid_rate": 0.0, "kl": 0.004439622085211801, "win_rate": 0.13802742616033753}, "scale": 1.5}
+{"components": [135, 433, 96, 478], "kind": "random_16", "metrics": {"invalid_rate": 0.0, "kl": 0.0044393247540359245, "win_rate": 0.13816807313642757}, "scale": -1.0}
+{"components": [135, 433, 96, 478], "kind": "random_16", "metrics": {"invalid_rate": 0.0, "kl": 0.004439473251486405, "win_rate": 0.13809774964838256}, "scale": 0.0}
+{"components": [135, 433, 96, 478], "kind": "random_16", "metrics": {"invalid_rate": 0.0, "kl": 0.0044395542166102845, "win_rate": 0.13809774964838256}, "scale": 0.5}
+{"components": [135, 433, 96, 478], "kind": "random_16", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [135, 433, 96, 478], "kind": "random_16", "metrics": {"invalid_rate": 0.0, "kl": 0.00443972597474878, "win_rate": 0.13802742616033753}, "scale": 1.5}
+{"components": [135, 433, 96, 478, 442, 416, 465, 30], "kind": "random_16", "metrics": {"invalid_rate": 0.0, "kl": 0.0048775309081988925, "win_rate": 0.14843530239099859}, "scale": -1.0}
+{"components": [135, 433, 96, 478, 442, 416, 465, 30], "kind": "random_16", "metrics": {"invalid_rate": 0.0, "kl": 0.004462845942958282, "win_rate": 0.1444971870604782}, "scale": 0.0}
+{"components": [135, 433, 96, 478, 442, 416, 465, 30], "kind": "random_16", "metrics": {"invalid_rate": 0.0, "kl": 0.004401265615631458, "win_rate": 0.14295007032348805}, "scale": 0.5}
+{"components": [135, 433, 96, 478, 442, 416, 465, 30], "kind": "random_16", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [135, 433, 96, 478, 442, 416, 465, 30], "kind": "random_16", "metrics": {"invalid_rate": 0.0, "kl": 0.004586474424057785, "win_rate": 0.1352496483825598}, "scale": 1.5}
+{"components": [410], "kind": "random_17", "metrics": {"invalid_rate": 0.0, "kl": 0.0044392151885896585, "win_rate": 0.13802742616033753}, "scale": -1.0}
+{"components": [410], "kind": "random_17", "metrics": {"invalid_rate": 0.0, "kl": 0.004439425966183616, "win_rate": 0.1380450070323488}, "scale": 0.0}
+{"components": [410], "kind": "random_17", "metrics": {"invalid_rate": 0.0, "kl": 0.004439531651219033, "win_rate": 0.1380450070323488}, "scale": 0.5}
+{"components": [410], "kind": "random_17", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [410], "kind": "random_17", "metrics": {"invalid_rate": 0.0, "kl": 0.004439743916455998, "win_rate": 0.1380450070323488}, "scale": 1.5}
+{"components": [410, 300, 70, 72], "kind": "random_17", "metrics": {"invalid_rate": 0.0, "kl": 0.0044509869861389505, "win_rate": 0.137710970464135}, "scale": -1.0}
+{"components": [410, 300, 70, 72], "kind": "random_17", "metrics": {"invalid_rate": 0.0, "kl": 0.004442944058477835, "win_rate": 0.13776371308016877}, "scale": 0.0}
+{"components": [410, 300, 70, 72], "kind": "random_17", "metrics": {"invalid_rate": 0.0, "kl": 0.004440758619901631, "win_rate": 0.13790436005625878}, "scale": 0.5}
+{"components": [410, 300, 70, 72], "kind": "random_17", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [410, 300, 70, 72], "kind": "random_17", "metrics": {"invalid_rate": 0.0, "kl": 0.004439544988602636, "win_rate": 0.13811533052039382}, "scale": 1.5}
+{"components": [410, 300, 70, 72, 153, 443, 478, 442], "kind": "random_17", "metrics": {"invalid_rate": 0.0, "kl": 0.004792184120489756, "win_rate": 0.13440576652601968}, "scale": -1.0}
+{"components": [410, 300, 70, 72, 153, 443, 478, 442], "kind": "random_17", "metrics": {"invalid_rate": 0.0, "kl": 0.004502025705667341, "win_rate": 0.1361990154711674}, "scale": 0.0}
+{"components": [410, 300, 70, 72, 153, 443, 478, 442], "kind": "random_17", "metrics": {"invalid_rate": 0.0, "kl": 0.0044425577107033865, "win_rate": 0.13727144866385374}, "scale": 0.5}
+{"components": [410, 300, 70, 72, 153, 443, 478, 442], "kind": "random_17", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [410, 300, 70, 72, 153, 443, 478, 442], "kind": "random_17", "metrics": {"invalid_rate": 0.0, "kl": 0.004634429306142171, "win_rate": 0.13892405063291138}, "scale": 1.5}
+{"components": [300], "kind": "random_18", "metrics": {"invalid_rate": 0.0, "kl": 0.004439346106599676, "win_rate": 0.13811533052039382}, "scale": -1.0}
+{"components": [300], "kind": "random_18", "metrics": {"invalid_rate": 0.0, "kl": 0.004439491147215455, "win_rate": 0.1380801687763713}, "scale": 0.0}
+{"components": [300], "kind": "random_18", "metrics": {"invalid_rate": 0.0, "kl": 0.004439564364593449, "win_rate": 0.1380801687763713}, "scale": 0.5}
+{"components": [300], "kind": "random_18", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [300], "kind": "random_18", "metrics": {"invalid_rate": 0.0, "kl": 0.00443971192730375, "win_rate": 0.13802742616033753}, "scale": 1.5}
+{"components": [300, 410, 30, 153], "kind": "random_18", "metrics": {"invalid_rate": 0.0, "kl": 0.004953476863519587, "win_rate": 0.14753867791842476}, "scale": -1.0}
+{"components": [300, 410, 30, 153], "kind": "random_18", "metrics": {"invalid_rate": 0.0, "kl": 0.004535605340063431, "win_rate": 0.14530590717299577}, "scale": 0.0}
+{"components": [300, 410, 30, 153], "kind": "random_18", "metrics": {"invalid_rate": 0.0, "kl": 0.00444560436274079, "win_rate": 0.14353023909985935}, "scale": 0.5}
+{"components": [300, 410, 30, 153], "kind": "random_18", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [300, 410, 30, 153], "kind": "random_18", "metrics": {"invalid_rate": 0.0, "kl": 0.004525214256191424, "win_rate": 0.13517932489451479}, "scale": 1.5}
+{"components": [300, 410, 30, 153, 458, 202, 378, 70], "kind": "random_18", "metrics": {"invalid_rate": 0.0, "kl": 0.005680496192409347, "win_rate": 0.1541139240506329}, "scale": -1.0}
+{"components": [300, 410, 30, 153, 458, 202, 378, 70], "kind": "random_18", "metrics": {"invalid_rate": 0.0, "kl": 0.0046924462697414595, "win_rate": 0.14790787623066104}, "scale": 0.0}
+{"components": [300, 410, 30, 153, 458, 202, 378, 70], "kind": "random_18", "metrics": {"invalid_rate": 0.0, "kl": 0.004495918062966257, "win_rate": 0.14303797468354432}, "scale": 0.5}
+{"components": [300, 410, 30, 153, 458, 202, 378, 70], "kind": "random_18", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [300, 410, 30, 153, 458, 202, 378, 70], "kind": "random_18", "metrics": {"invalid_rate": 0.0, "kl": 0.004529139203523541, "win_rate": 0.1364803094233474}, "scale": 1.5}
+{"components": [70], "kind": "random_19", "metrics": {"invalid_rate": 0.0, "kl": 0.004439735193840839, "win_rate": 0.13806258790436005}, "scale": -1.0}
+{"components": [70], "kind": "random_19", "metrics": {"invalid_rate": 0.0, "kl": 0.004439685941944935, "win_rate": 0.13806258790436005}, "scale": 0.0}
+{"components": [70], "kind": "random_19", "metrics": {"invalid_rate": 0.0, "kl": 0.004439661675786015, "win_rate": 0.13806258790436005}, "scale": 0.5}
+{"components": [70], "kind": "random_19", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [70], "kind": "random_19", "metrics": {"invalid_rate": 0.0, "kl": 0.00443961428360569, "win_rate": 0.13806258790436005}, "scale": 1.5}
+{"components": [70, 146, 232, 443], "kind": "random_19", "metrics": {"invalid_rate": 0.0049261083743842365, "kl": 0.01680425664366846, "win_rate": 0.13929324894514766}, "scale": -1.0}
+{"components": [70, 146, 232, 443], "kind": "random_19", "metrics": {"invalid_rate": 0.0, "kl": 0.005449237204345037, "win_rate": 0.13681434599156117}, "scale": 0.0}
+{"components": [70, 146, 232, 443], "kind": "random_19", "metrics": {"invalid_rate": 0.0, "kl": 0.004757696796828693, "win_rate": 0.1354957805907173}, "scale": 0.5}
+{"components": [70, 146, 232, 443], "kind": "random_19", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [70, 146, 232, 443], "kind": "random_19", "metrics": {"invalid_rate": 0.00034636699507389164, "kl": 0.005410864669802702, "win_rate": 0.14422468354430382}, "scale": 1.5}
+{"components": [70, 146, 232, 443, 358, 378, 30, 300], "kind": "random_19", "metrics": {"invalid_rate": 0.0049261083743842365, "kl": 0.01811653196592179, "win_rate": 0.15787623066104078}, "scale": -1.0}
+{"components": [70, 146, 232, 443, 358, 378, 30, 300], "kind": "random_19", "metrics": {"invalid_rate": 0.0, "kl": 0.005646120786935554, "win_rate": 0.14627285513361463}, "scale": 0.0}
+{"components": [70, 146, 232, 443, 358, 378, 30, 300], "kind": "random_19", "metrics": {"invalid_rate": 0.0, "kl": 0.00477296116994819, "win_rate": 0.14286216596343176}, "scale": 0.5}
+{"components": [70, 146, 232, 443, 358, 378, 30, 300], "kind": "random_19", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"components": [70, 146, 232, 443, 358, 378, 30, 300], "kind": "random_19", "metrics": {"invalid_rate": 0.0006157635467980296, "kl": 0.005471919770797483, "win_rate": 0.1472222222222222}, "scale": 1.5}
+{"kind": "output", "metrics": {"invalid_rate": 1.0, "kl": 7.642941418781962, "win_rate": 0.0}, "scale": -1.0}
+{"kind": "output", "metrics": {"invalid_rate": 1.0, "kl": 5.814253682927714, "win_rate": 0.0}, "scale": -0.75}
+{"kind": "output", "metrics": {"invalid_rate": 1.0, "kl": 4.023596220711523, "win_rate": 0.0}, "scale": -0.5}
+{"kind": "output", "metrics": {"invalid_rate": 1.0, "kl": 2.3440491936661636, "win_rate": 0.0}, "scale": -0.25}
+{"kind": "output", "metrics": {"invalid_rate": 0.590029761904762, "kl": 1.0002190588948643, "win_rate": 0.15416666666666667}, "scale": 0.0}
+{"kind": "output", "metrics": {"invalid_rate": 0.0, "kl": 0.27536813443237235, "win_rate": 0.13806258790436005}, "scale": 0.25}
+{"kind": "output", "metrics": {"invalid_rate": 0.0, "kl": 0.05804237683013211, "win_rate": 0.13806258790436005}, "scale": 0.5}
+{"kind": "output", "metrics": {"invalid_rate": 0.0, "kl": 0.012539221025050696, "win_rate": 0.13806258790436005}, "scale": 0.75}
+{"kind": "output", "metrics": {"invalid_rate": 0.0, "kl": 0.004439637516717173, "win_rate": 0.13806258790436005}, "scale": 1.0}
+{"kind": "output", "metrics": {"invalid_rate": 0.0, "kl": 0.005558127637716179, "win_rate": 0.13806258790436005}, "scale": 1.25}
+{"kind": "output", "metrics": {"invalid_rate": 0.0, "kl": 0.010289483906700848, "win_rate": 0.13806258790436005}, "scale": 1.5}
+{"kind": "output", "metrics": {"invalid_rate": 0.0, "kl": 0.01728700733301685, "win_rate": 0.13806258790436005}, "scale": 1.75}
+{"kind": "output", "metrics": {"invalid_rate": 0.0, "kl": 0.026079063419475575, "win_rate": 0.13806258790436005}, "scale": 2.0}
+{"kind": "output", "metrics": {"invalid_rate": 0.0, "kl": 0.04812495847854246, "win_rate": 0.13806258790436005}, "scale": 2.5}
+{"kind": "output", "metrics": {"invalid_rate": 0.0, "kl": 0.0751534529302465, "win_rate": 0.13806258790436005}, "scale": 3.0}

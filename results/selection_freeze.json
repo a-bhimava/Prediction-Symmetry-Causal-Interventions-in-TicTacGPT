@@ -1,0 +1,23 @@
+{
+  "frozen_at": "2026-12-11T05:23:41.573004+00:00",
+  "runs": {
+    "runs/seed_0": {
+      "causal/candidates.json": "6e152031ed3a85f32b281c6c1d59ce82623d3d88dafc2a0d55dea3fd52769432",
+      "edits/search.jsonl": "9ffb494dcbab3947d8862922e56bd55c8229e468f91d7cd90451ea46c08894b8",
+      "edits/selection.json": "6a2d84e0341c83b56204aa4c56d7fc871db5033e5e22fe18236e11d159366c90",
+      "final.pt": "2adbe56f08c39f46fbc3271808390a1634850d42bbd67bb9bab9954f88ddc224"
+    },
+    "runs/seed_1": {
+      "causal/candidates.json": "d99870d70b8d21f370357056a0082f320452390e1b704703f019b6e713585b49",
+      "edits/search.jsonl": "5cecb456777808b5750359b1581bbdb91f6eb35e44f7d64dff32d0bb0949dd8f",
+      "edits/selection.json": "25757abf71b1287bc55bc75ba432b83d9458bc95ea077e88eb631d8707230a40",
+      "final.pt": "f231bb2941addc9b5903a2eac282dde8eca644864cac0338fc3583427ee8f29e"
+    },
+    "runs/seed_2": {
+      "causal/candidates.json": "44890cb8091822752c30cbb1af96e04988fce5a92d55d27520cf143652780c1a",
+      "edits/search.jsonl": "b9be5c792e05999f7ccbe1709b37f97196f254dfc49d994a555542fecb8c013c",
+      "edits/selection.json": "65ed697a70fcb366be7f177c58167b829ce897ef599a62fbd58cc3cdc87fb573",
+      "final.pt": "501f257479a547b24729c2333fa62af36ae1009879cbd5e081aa469c7090cf27"
+    }
+  }
+}

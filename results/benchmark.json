@@ -1,0 +1,91 @@
+{
+  "created_at": "2026-12-10T22:20:58.550127+00:00",
+  "estimated_primary_training_hours": 1.3757667997443617,
+  "hardware": {
+    "chip": "Apple M1",
+    "cpu_threads": 4,
+    "created_at": "2026-12-10T22:20:58.553007+00:00",
+    "disk_free_bytes": 152917278720,
+    "executable": "/Users/aditya/Documents/TicTacGPT_Upgrade_1/.venv/bin/python",
+    "machine": "arm64",
+    "macos": "27.0",
+    "memory_bytes": "8589934592",
+    "mps_available": true,
+    "mps_built": true,
+    "mps_fallback": "unset",
+    "numpy": "2.4.6",
+    "platform": "macOS-27.0-arm64-arm-64bit",
+    "python": "3.11.18 (main, Dec  1 2026, 15:46:07) [Clang 23.1.3 ]",
+    "torch": "2.15.0"
+  },
+  "includes_evaluation_time": false,
+  "numerical_agreement": {
+    "action_disagreements": 0,
+    "atol": 0.0001,
+    "failing_gradients": [],
+    "gradient_max_absolute_error": 5.21540641784668e-08,
+    "output_max_absolute_error": 3.5762786865234375e-07,
+    "passed": true,
+    "rtol": 0.001
+  },
+  "records": [
+    {
+      "accumulation": 16,
+      "cpu_threads": 1,
+      "device": "cpu",
+      "last_quarter_seconds": 0.04127300399233085,
+      "loss": 0.6745442152023315,
+      "median_seconds": 0.03900587499811081,
+      "microbatch": 32,
+      "passed": true,
+      "peak_process_rss_bytes": 544292864,
+      "seconds": 300.01123595800163,
+      "seconds_per_update": 0.04075685857329189,
+      "updates": 7361
+    },
+    {
+      "accumulation": 16,
+      "cpu_threads": 4,
+      "device": "cpu",
+      "last_quarter_seconds": 0.046579667736129746,
+      "loss": 0.674461305141449,
+      "median_seconds": 0.04514316599670565,
+      "microbatch": 32,
+      "passed": true,
+      "peak_process_rss_bytes": 544292864,
+      "seconds": 300.0309131670001,
+      "seconds_per_update": 0.04825975762699053,
+      "updates": 6217
+    },
+    {
+      "accumulation": 16,
+      "cpu_threads": 4,
+      "device": "mps",
+      "last_quarter_seconds": 0.06813510431390128,
+      "loss": 0.6760667562484741,
+      "median_seconds": 0.06429612499778159,
+      "microbatch": 32,
+      "mps_allocated_bytes": 3355648,
+      "mps_driver_bytes": 22478848,
+      "passed": true,
+      "peak_process_rss_bytes": 544292864,
+      "seconds": 300.02286349999486,
+      "seconds_per_update": 0.06787847590497621,
+      "updates": 4420
+    }
+  ],
+  "selected": {
+    "accumulation": 16,
+    "cpu_threads": 1,
+    "device": "cpu",
+    "last_quarter_seconds": 0.04127300399233085,
+    "loss": 0.6745442152023315,
+    "median_seconds": 0.03900587499811081,
+    "microbatch": 32,
+    "passed": true,
+    "peak_process_rss_bytes": 544292864,
+    "seconds": 300.01123595800163,
+    "seconds_per_update": 0.04075685857329189,
+    "updates": 7361
+  }
+}

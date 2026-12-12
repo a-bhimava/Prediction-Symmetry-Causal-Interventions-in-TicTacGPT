@@ -1,0 +1,2591 @@
+{
+  "gameplay": {
+    "1": {
+      "arbitrary_position_best_response_value": {
+        "board_balanced": -0.5914454277286136,
+        "boards": 4520,
+        "histories": 294778,
+        "history_weighted": -0.00011194865288454362
+      },
+      "from_start_best_response_value": -1.0,
+      "from_start_random_opponent_wdl": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "2": {
+      "arbitrary_position_best_response_value": {
+        "board_balanced": -0.6895725786627336,
+        "boards": 4520,
+        "histories": 294778,
+        "history_weighted": -0.45662159319894974
+      },
+      "from_start_best_response_value": -1.0,
+      "from_start_random_opponent_wdl": [
+        0.164021164021164,
+        0.15978835978835979,
+        0.6761904761904762
+      ]
+    }
+  },
+  "metrics": {
+    "final": {
+      "O_to_move": {
+        "continuation_top1": {
+          "board_balanced": 0.8802469135802469,
+          "boards": 540,
+          "histories": 29232,
+          "history_weighted": 0.9782430213464697
+        },
+        "invalid_action": {
+          "board_balanced": 0.0,
+          "boards": 540,
+          "histories": 29232,
+          "history_weighted": 0.0
+        },
+        "kl": {
+          "board_balanced": 0.016546401551125498,
+          "boards": 540,
+          "histories": 29232,
+          "history_weighted": 0.020043550140982806
+        },
+        "legal_mask_optimal_action": {
+          "board_balanced": 0.6353909465020575,
+          "boards": 540,
+          "histories": 29232,
+          "history_weighted": 0.6796319102353585
+        },
+        "legal_mask_win_action": {
+          "board_balanced": 0.1568672839506173,
+          "boards": 540,
+          "histories": 29232,
+          "history_weighted": 0.4172824302134647
+        },
+        "occupied_mass": {
+          "board_balanced": 0.002351963951874369,
+          "boards": 540,
+          "histories": 29232,
+          "history_weighted": 0.002720559196284261
+        },
+        "optimal_action": {
+          "board_balanced": 0.6353909465020575,
+          "boards": 540,
+          "histories": 29232,
+          "history_weighted": 0.6796319102353585
+        },
+        "optimal_mass": {
+          "board_balanced": 0.5472626054143893,
+          "boards": 540,
+          "histories": 29232,
+          "history_weighted": 0.6396885825129707
+        },
+        "special_mass": {
+          "board_balanced": 2.044404492453998e-05,
+          "boards": 540,
+          "histories": 29232,
+          "history_weighted": 1.675348300844172e-05
+        },
+        "terminal_accuracy": {
+          "board_balanced": 0.604295267489712,
+          "boards": 540,
+          "histories": 29232,
+          "history_weighted": 0.5934250136836344
+        },
+        "win_action": {
+          "board_balanced": 0.1568672839506173,
+          "boards": 540,
+          "histories": 29232,
+          "history_weighted": 0.4172824302134647
+        },
+        "winning_mass": {
+          "board_balanced": 0.16171306226459986,
+          "boards": 540,
+          "histories": 29232,
+          "history_weighted": 0.39378822049791523
+        }
+      },
+      "X_to_move": {
+        "continuation_top1": {
+          "board_balanced": 0.872468847352025,
+          "boards": 428,
+          "histories": 33884,
+          "history_weighted": 0.9905265021839216
+        },
+        "invalid_action": {
+          "board_balanced": 0.0,
+          "boards": 428,
+          "histories": 33884,
+          "history_weighted": 0.0
+        },
+        "kl": {
+          "board_balanced": 0.014861158879555835,
+          "boards": 428,
+          "histories": 33884,
+          "history_weighted": 0.006441311290211989
+        },
+        "legal_mask_optimal_action": {
+          "board_balanced": 0.4362019730010384,
+          "boards": 428,
+          "histories": 33884,
+          "history_weighted": 0.8213020894817613
+        },
+        "legal_mask_win_action": {
+          "board_balanced": 0.0831386292834891,
+          "boards": 428,
+          "histories": 33884,
+          "history_weighted": 0.5477806634399717
+        },
+        "occupied_mass": {
+          "board_balanced": 0.0020941700499455228,
+          "boards": 428,
+          "histories": 33884,
+          "history_weighted": 0.002158564577331181
+        },
+        "optimal_action": {
+          "board_balanced": 0.4362019730010384,
+          "boards": 428,
+          "histories": 33884,
+          "history_weighted": 0.8213020894817613
+        },
+        "optimal_mass": {
+          "board_balanced": 0.5115486586560756,
+          "boards": 428,
+          "histories": 33884,
+          "history_weighted": 0.8541206411720541
+        },
+        "special_mass": {
+          "board_balanced": 2.1627661958220207e-05,
+          "boards": 428,
+          "histories": 33884,
+          "history_weighted": 1.5358864694852575e-06
+        },
+        "terminal_accuracy": {
+          "board_balanced": 0.6587487019730011,
+          "boards": 428,
+          "histories": 33884,
+          "history_weighted": 0.9116101995041908
+        },
+        "win_action": {
+          "board_balanced": 0.0831386292834891,
+          "boards": 428,
+          "histories": 33884,
+          "history_weighted": 0.5477806634399717
+        },
+        "winning_mass": {
+          "board_balanced": 0.19263218160527973,
+          "boards": 428,
+          "histories": 33884,
+          "history_weighted": 0.5950536591298974
+        }
+      },
+      "history_dependence": {
+        "board_balanced_action_disagreement": 0.03597050045913682,
+        "tv_to_board_mean": {
+          "board_balanced": 0.005581556578671674,
+          "boards": 968,
+          "histories": 63116,
+          "history_weighted": 0.004477551610037702
+        }
+      },
+      "immediate_win": {
+        "continuation_top1": {
+          "board_balanced": 0.900094696969697,
+          "boards": 528,
+          "histories": 42816,
+          "history_weighted": 0.9875046711509716
+        },
+        "invalid_action": {
+          "board_balanced": 0.0,
+          "boards": 528,
+          "histories": 42816,
+          "history_weighted": 0.0
+        },
+        "kl": {
+          "board_balanced": 0.018508313422714938,
+          "boards": 528,
+          "histories": 42816,
+          "history_weighted": 0.012959957370767572
+        },
+        "legal_mask_optimal_action": {
+          "board_balanced": 0.3952809343434343,
+          "boards": 528,
+          "histories": 42816,
+          "history_weighted": 0.7528961136023916
+        },
+        "legal_mask_win_action": {
+          "board_balanced": 0.22782512626262627,
+          "boards": 528,
+          "histories": 42816,
+          "history_weighted": 0.71839966367713
+        },
+        "occupied_mass": {
+          "board_balanced": 0.002393025630551667,
+          "boards": 528,
+          "histories": 42816,
+          "history_weighted": 0.002554828424417601
+        },
+        "optimal_action": {
+          "board_balanced": 0.3952809343434343,
+          "boards": 528,
+          "histories": 42816,
+          "history_weighted": 0.7528961136023916
+        },
+        "optimal_mass": {
+          "board_balanced": 0.454957793711993,
+          "boards": 528,
+          "histories": 42816,
+          "history_weighted": 0.7622150526401554
+        },
+        "special_mass": {
+          "board_balanced": 1.1076318721269451e-05,
+          "boards": 528,
+          "histories": 42816,
+          "history_weighted": 1.0930167944830879e-05
+        },
+        "terminal_accuracy": {
+          "board_balanced": 0.6506997053872055,
+          "boards": 528,
+          "histories": 42816,
+          "history_weighted": 0.7840293348281017
+        },
+        "win_action": {
+          "board_balanced": 0.22782512626262627,
+          "boards": 528,
+          "histories": 42816,
+          "history_weighted": 0.71839966367713
+        },
+        "winning_mass": {
+          "board_balanced": 0.321537173011257,
+          "boards": 528,
+          "histories": 42816,
+          "history_weighted": 0.7397705401614466
+        }
+      },
+      "nonterminal": {
+        "continuation_top1": {
+          "board_balanced": 0.8768078512396694,
+          "boards": 968,
+          "histories": 63116,
+          "history_weighted": 0.9848374421699727
+        },
+        "invalid_action": {
+          "board_balanced": 0.0,
+          "boards": 968,
+          "histories": 63116,
+          "history_weighted": 0.0
+        },
+        "kl": {
+          "board_balanced": 0.01580127359303478,
+          "boards": 968,
+          "histories": 63116,
+          "history_weighted": 0.01274115041318766
+        },
+        "legal_mask_optimal_action": {
+          "board_balanced": 0.5473197887970616,
+          "boards": 968,
+          "histories": 63116,
+          "history_weighted": 0.7556879396666455
+        },
+        "legal_mask_win_action": {
+          "board_balanced": 0.12426825068870524,
+          "boards": 968,
+          "histories": 63116,
+          "history_weighted": 0.4873407693770201
+        },
+        "occupied_mass": {
+          "board_balanced": 0.002237980697715747,
+          "boards": 968,
+          "histories": 63116,
+          "history_weighted": 0.0024188508233105913
+        },
+        "optimal_action": {
+          "board_balanced": 0.5473197887970616,
+          "boards": 968,
+          "histories": 63116,
+          "history_weighted": 0.7556879396666455
+        },
+        "optimal_mass": {
+          "board_balanced": 0.5314717281286886,
+          "boards": 968,
+          "histories": 63116,
+          "history_weighted": 0.7548070291129514
+        },
+        "special_mass": {
+          "board_balanced": 2.0967379728687853e-05,
+          "boards": 968,
+          "histories": 63116,
+          "history_weighted": 8.583874016648815e-06
+        },
+        "terminal_accuracy": {
+          "board_balanced": 0.6283717860422406,
+          "boards": 968,
+          "histories": 63116,
+          "history_weighted": 0.7642436149312377
+        },
+        "win_action": {
+          "board_balanced": 0.12426825068870524,
+          "boards": 968,
+          "histories": 63116,
+          "history_weighted": 0.4873407693770201
+        },
+        "winning_mass": {
+          "board_balanced": 0.17538391255159472,
+          "boards": 968,
+          "histories": 63116,
+          "history_weighted": 0.5018381305461769
+        }
+      },
+      "ply_0": {
+        "continuation_top1": {
+          "board_balanced": null,
+          "boards": 0,
+          "histories": 0,
+          "history_weighted": null
+        },
+        "invalid_action": {
+          "board_balanced": null,
+          "boards": 0,
+          "histories": 0,
+          "history_weighted": null
+        },
+        "kl": {
+          "board_balanced": null,
+          "boards": 0,
+          "histories": 0,
+          "history_weighted": null
+        },
+        "legal_mask_optimal_action": {
+          "board_balanced": null,
+          "boards": 0,
+          "histories": 0,
+          "history_weighted": null
+        },
+        "legal_mask_win_action": {
+          "board_balanced": null,
+          "boards": 0,
+          "histories": 0,
+          "history_weighted": null
+        },
+        "occupied_mass": {
+          "board_balanced": null,
+          "boards": 0,
+          "histories": 0,
+          "history_weighted": null
+        },
+        "optimal_action": {
+          "board_balanced": null,
+          "boards": 0,
+          "histories": 0,
+          "history_weighted": null
+        },
+        "optimal_mass": {
+          "board_balanced": null,
+          "boards": 0,
+          "histories": 0,
+          "history_weighted": null
+        },
+        "special_mass": {
+          "board_balanced": null,
+          "boards": 0,
+          "histories": 0,
+          "history_weighted": null
+        },
+        "terminal_accuracy": {
+          "board_balanced": null,
+          "boards": 0,
+          "histories": 0,
+          "history_weighted": null
+        },
+        "win_action": {
+          "board_balanced": null,
+          "boards": 0,
+          "histories": 0,
+          "history_weighted": null
+        },
+        "winning_mass": {
+          "board_balanced": null,
+          "boards": 0,
+          "histories": 0,
+          "history_weighted": null
+        }
+      },
+      "ply_1": {
+        "continuation_top1": {
+          "board_balanced": null,
+          "boards": 0,
+          "histories": 0,
+          "history_weighted": null
+        },
+        "invalid_action": {
+          "board_balanced": null,
+          "boards": 0,
+          "histories": 0,
+          "history_weighted": null
+        },
+        "kl": {
+          "board_balanced": null,
+          "boards": 0,
+          "histories": 0,
+          "history_weighted": null
+        },
+        "legal_mask_optimal_action": {
+          "board_balanced": null,
+          "boards": 0,
+          "histories": 0,
+          "history_weighted": null
+        },
+        "legal_mask_win_action": {
+          "board_balanced": null,
+          "boards": 0,
+          "histories": 0,
+          "history_weighted": null
+        },
+        "occupied_mass": {
+          "board_balanced": null,
+          "boards": 0,
+          "histories": 0,
+          "history_weighted": null
+        },
+        "optimal_action": {
+          "board_balanced": null,
+          "boards": 0,
+          "histories": 0,
+          "history_weighted": null
+        },
+        "optimal_mass": {
+          "board_balanced": null,
+          "boards": 0,
+          "histories": 0,
+          "history_weighted": null
+        },
+        "special_mass": {
+          "board_balanced": null,
+          "boards": 0,
+          "histories": 0,
+          "history_weighted": null
+        },
+        "terminal_accuracy": {
+          "board_balanced": null,
+          "boards": 0,
+          "histories": 0,
+          "history_weighted": null
+        },
+        "win_action": {
+          "board_balanced": null,
+          "boards": 0,
+          "histories": 0,
+          "history_weighted": null
+        },
+        "winning_mass": {
+          "board_balanced": null,
+          "boards": 0,
+          "histories": 0,
+          "history_weighted": null
+        }
+      },
+      "ply_2": {
+        "continuation_top1": {
+          "board_balanced": 0.6666666666666666,
+          "boards": 12,
+          "histories": 12,
+          "history_weighted": 0.6666666666666666
+        },
+        "invalid_action": {
+          "board_balanced": 0.0,
+          "boards": 12,
+          "histories": 12,
+          "history_weighted": 0.0
+        },
+        "kl": {
+          "board_balanced": 0.003258557418392996,
+          "boards": 12,
+          "histories": 12,
+          "history_weighted": 0.0032585574183929956
+        },
+        "legal_mask_optimal_action": {
+          "board_balanced": 0.3333333333333333,
+          "boards": 12,
+          "histories": 12,
+          "history_weighted": 0.3333333333333333
+        },
+        "legal_mask_win_action": {
+          "board_balanced": 0.0,
+          "boards": 12,
+          "histories": 12,
+          "history_weighted": 0.0
+        },
+        "occupied_mass": {
+          "board_balanced": 0.00014503302442487936,
+          "boards": 12,
+          "histories": 12,
+          "history_weighted": 0.00014503302442487936
+        },
+        "optimal_action": {
+          "board_balanced": 0.3333333333333333,
+          "boards": 12,
+          "histories": 12,
+          "history_weighted": 0.3333333333333333
+        },
+        "optimal_mass": {
+          "board_balanced": 0.5109620043753973,
+          "boards": 12,
+          "histories": 12,
+          "history_weighted": 0.5109620043753973
+        },
+        "special_mass": {
+          "board_balanced": 0.0002698577646326178,
+          "boards": 12,
+          "histories": 12,
+          "history_weighted": 0.0002698577646326178
+        },
+        "terminal_accuracy": {
+          "board_balanced": 0.5833333333333334,
+          "boards": 12,
+          "histories": 12,
+          "history_weighted": 0.5833333333333334
+        },
+        "win_action": {
+          "board_balanced": 0.0,
+          "boards": 12,
+          "histories": 12,
+          "history_weighted": 0.0
+        },
+        "winning_mass": {
+          "board_balanced": 0.0,
+          "boards": 12,
+          "histories": 12,
+          "history_weighted": 0.0
+        }
+      },
+      "ply_3": {
+        "continuation_top1": {
+          "board_balanced": 0.7083333333333334,
+          "boards": 48,
+          "histories": 96,
+          "history_weighted": 0.7083333333333334
+        },
+        "invalid_action": {
+          "board_balanced": 0.0,
+          "boards": 48,
+          "histories": 96,
+          "history_weighted": 0.0
+        },
+        "kl": {
+          "board_balanced": 0.007348744703050116,
+          "boards": 48,
+          "histories": 96,
+          "history_weighted": 0.007348744703050118
+        },
+        "legal_mask_optimal_action": {
+          "board_balanced": 0.6770833333333334,
+          "boards": 48,
+          "histories": 96,
+          "history_weighted": 0.6770833333333334
+        },
+        "legal_mask_win_action": {
+          "board_balanced": 0.0,
+          "boards": 48,
+          "histories": 96,
+          "history_weighted": 0.0
+        },
+        "occupied_mass": {
+          "board_balanced": 0.0005869516185456442,
+          "boards": 48,
+          "histories": 96,
+          "history_weighted": 0.0005869516185456442
+        },
+        "optimal_action": {
+          "board_balanced": 0.6770833333333334,
+          "boards": 48,
+          "histories": 96,
+          "history_weighted": 0.6770833333333334
+        },
+        "optimal_mass": {
+          "board_balanced": 0.6528604718280618,
+          "boards": 48,
+          "histories": 96,
+          "history_weighted": 0.652860471828062
+        },
+        "special_mass": {
+          "board_balanced": 9.575580958494645e-05,
+          "boards": 48,
+          "histories": 96,
+          "history_weighted": 9.575580958494645e-05
+        },
+        "terminal_accuracy": {
+          "board_balanced": 0.6145833333333334,
+          "boards": 48,
+          "histories": 96,
+          "history_weighted": 0.6145833333333334
+        },
+        "win_action": {
+          "board_balanced": 0.0,
+          "boards": 48,
+          "histories": 96,
+          "history_weighted": 0.0
+        },
+        "winning_mass": {
+          "board_balanced": 0.0,
+          "boards": 48,
+          "histories": 96,
+          "history_weighted": 0.0
+        }
+      },
+      "ply_4": {
+        "continuation_top1": {
+          "board_balanced": 0.6907894736842105,
+          "boards": 152,
+          "histories": 608,
+          "history_weighted": 0.6907894736842105
+        },
+        "invalid_action": {
+          "board_balanced": 0.0,
+          "boards": 152,
+          "histories": 608,
+          "history_weighted": 0.0
+        },
+        "kl": {
+          "board_balanced": 0.011980645804386047,
+          "boards": 152,
+          "histories": 608,
+          "history_weighted": 0.011980645804386047
+        },
+        "legal_mask_optimal_action": {
+          "board_balanced": 0.5164473684210527,
+          "boards": 152,
+          "histories": 608,
+          "history_weighted": 0.5164473684210527
+        },
+        "legal_mask_win_action": {
+          "board_balanced": 0.0,
+          "boards": 152,
+          "histories": 608,
+          "history_weighted": 0.0
+        },
+        "occupied_mass": {
+          "board_balanced": 0.0016215920996252337,
+          "boards": 152,
+          "histories": 608,
+          "history_weighted": 0.0016215920996252335
+        },
+        "optimal_action": {
+          "board_balanced": 0.5164473684210527,
+          "boards": 152,
+          "histories": 608,
+          "history_weighted": 0.5164473684210527
+        },
+        "optimal_mass": {
+          "board_balanced": 0.5011290336218996,
+          "boards": 152,
+          "histories": 608,
+          "history_weighted": 0.5011290336218998
+        },
+        "special_mass": {
+          "board_balanced": 3.453015007298146e-05,
+          "boards": 152,
+          "histories": 608,
+          "history_weighted": 3.453015007298146e-05
+        },
+        "terminal_accuracy": {
+          "board_balanced": 0.5707236842105263,
+          "boards": 152,
+          "histories": 608,
+          "history_weighted": 0.5707236842105263
+        },
+        "win_action": {
+          "board_balanced": 0.0,
+          "boards": 152,
+          "histories": 608,
+          "history_weighted": 0.0
+        },
+        "winning_mass": {
+          "board_balanced": 0.009018652289938426,
+          "boards": 152,
+          "histories": 608,
+          "history_weighted": 0.009018652289938428
+        }
+      },
+      "ply_5": {
+        "continuation_top1": {
+          "board_balanced": 0.8396624472573839,
+          "boards": 316,
+          "histories": 3792,
+          "history_weighted": 0.8396624472573839
+        },
+        "invalid_action": {
+          "board_balanced": 0.0,
+          "boards": 316,
+          "histories": 3792,
+          "history_weighted": 0.0
+        },
+        "kl": {
+          "board_balanced": 0.015598534786112382,
+          "boards": 316,
+          "histories": 3792,
+          "history_weighted": 0.01559853478611238
+        },
+        "legal_mask_optimal_action": {
+          "board_balanced": 0.5975738396624473,
+          "boards": 316,
+          "histories": 3792,
+          "history_weighted": 0.5975738396624473
+        },
+        "legal_mask_win_action": {
+          "board_balanced": 0.0,
+          "boards": 316,
+          "histories": 3792,
+          "history_weighted": 0.0
+        },
+        "occupied_mass": {
+          "board_balanced": 0.0023820643517443976,
+          "boards": 316,
+          "histories": 3792,
+          "history_weighted": 0.0023820643517443968
+        },
+        "optimal_action": {
+          "board_balanced": 0.5975738396624473,
+          "boards": 316,
+          "histories": 3792,
+          "history_weighted": 0.5975738396624473
+        },
+        "optimal_mass": {
+          "board_balanced": 0.4652346225792022,
+          "boards": 316,
+          "histories": 3792,
+          "history_weighted": 0.4652346225792022
+        },
+        "special_mass": {
+          "board_balanced": 1.0724000764731148e-05,
+          "boards": 316,
+          "histories": 3792,
+          "history_weighted": 1.0724000764731146e-05
+        },
+        "terminal_accuracy": {
+          "board_balanced": 0.6102320675105485,
+          "boards": 316,
+          "histories": 3792,
+          "history_weighted": 0.6102320675105485
+        },
+        "win_action": {
+          "board_balanced": 0.0,
+          "boards": 316,
+          "histories": 3792,
+          "history_weighted": 0.0
+        },
+        "winning_mass": {
+          "board_balanced": 0.02549842875192337,
+          "boards": 316,
+          "histories": 3792,
+          "history_weighted": 0.02549842875192337
+        }
+      },
+      "ply_6": {
+        "continuation_top1": {
+          "board_balanced": 0.9837121212121213,
+          "boards": 220,
+          "histories": 7920,
+          "history_weighted": 0.9837121212121213
+        },
+        "invalid_action": {
+          "board_balanced": 0.0,
+          "boards": 220,
+          "histories": 7920,
+          "history_weighted": 0.0
+        },
+        "kl": {
+          "board_balanced": 0.020044655467156114,
+          "boards": 220,
+          "histories": 7920,
+          "history_weighted": 0.020044655467156114
+        },
+        "legal_mask_optimal_action": {
+          "board_balanced": 0.2736111111111111,
+          "boards": 220,
+          "histories": 7920,
+          "history_weighted": 0.27361111111111114
+        },
+        "legal_mask_win_action": {
+          "board_balanced": 0.016287878787878785,
+          "boards": 220,
+          "histories": 7920,
+          "history_weighted": 0.01628787878787879
+        },
+        "occupied_mass": {
+          "board_balanced": 0.0025348680181509443,
+          "boards": 220,
+          "histories": 7920,
+          "history_weighted": 0.002534868018150944
+        },
+        "optimal_action": {
+          "board_balanced": 0.2736111111111111,
+          "boards": 220,
+          "histories": 7920,
+          "history_weighted": 0.27361111111111114
+        },
+        "optimal_mass": {
+          "board_balanced": 0.42150036520436396,
+          "boards": 220,
+          "histories": 7920,
+          "history_weighted": 0.42150036520436396
+        },
+        "special_mass": {
+          "board_balanced": 3.498100388835946e-06,
+          "boards": 220,
+          "histories": 7920,
+          "history_weighted": 3.4981003888359454e-06
+        },
+        "terminal_accuracy": {
+          "board_balanced": 0.655429292929293,
+          "boards": 220,
+          "histories": 7920,
+          "history_weighted": 0.655429292929293
+        },
+        "win_action": {
+          "board_balanced": 0.016287878787878785,
+          "boards": 220,
+          "histories": 7920,
+          "history_weighted": 0.01628787878787879
+        },
+        "winning_mass": {
+          "board_balanced": 0.2234201226947185,
+          "boards": 220,
+          "histories": 7920,
+          "history_weighted": 0.22342012269471853
+        }
+      },
+      "ply_7": {
+        "continuation_top1": {
+          "board_balanced": 1.0,
+          "boards": 176,
+          "histories": 25344,
+          "history_weighted": 1.0
+        },
+        "invalid_action": {
+          "board_balanced": 0.0,
+          "boards": 176,
+          "histories": 25344,
+          "history_weighted": 0.0
+        },
+        "kl": {
+          "board_balanced": 0.020756705110510514,
+          "boards": 176,
+          "histories": 25344,
+          "history_weighted": 0.020756705110510514
+        },
+        "legal_mask_optimal_action": {
+          "board_balanced": 0.6919191919191919,
+          "boards": 176,
+          "histories": 25344,
+          "history_weighted": 0.6919191919191919
+        },
+        "legal_mask_win_action": {
+          "board_balanced": 0.48129734848484845,
+          "boards": 176,
+          "histories": 25344,
+          "history_weighted": 0.4812973484848485
+        },
+        "occupied_mass": {
+          "board_balanced": 0.0027792870521064707,
+          "boards": 176,
+          "histories": 25344,
+          "history_weighted": 0.0027792870521064707
+        },
+        "optimal_action": {
+          "board_balanced": 0.6919191919191919,
+          "boards": 176,
+          "histories": 25344,
+          "history_weighted": 0.6919191919191919
+        },
+        "optimal_mass": {
+          "board_balanced": 0.6657407019374735,
+          "boards": 176,
+          "histories": 25344,
+          "history_weighted": 0.6657407019374736
+        },
+        "special_mass": {
+          "board_balanced": 1.73563702131768e-05,
+          "boards": 176,
+          "histories": 25344,
+          "history_weighted": 1.7356370213176804e-05
+        },
+        "terminal_accuracy": {
+          "board_balanced": 0.5908301767676768,
+          "boards": 176,
+          "histories": 25344,
+          "history_weighted": 0.5908301767676768
+        },
+        "win_action": {
+          "board_balanced": 0.48129734848484845,
+          "boards": 176,
+          "histories": 25344,
+          "history_weighted": 0.4812973484848485
+        },
+        "winning_mass": {
+          "board_balanced": 0.45038380759815994,
+          "boards": 176,
+          "histories": 25344,
+          "history_weighted": 0.45038380759815994
+        }
+      },
+      "ply_8": {
+        "continuation_top1": {
+          "board_balanced": 1.0,
+          "boards": 44,
+          "histories": 25344,
+          "history_weighted": 1.0
+        },
+        "invalid_action": {
+          "board_balanced": 0.0,
+          "boards": 44,
+          "histories": 25344,
+          "history_weighted": 0.0
+        },
+        "kl": {
+          "board_balanced": 0.0020588851451854152,
+          "boards": 44,
+          "histories": 25344,
+          "history_weighted": 0.0020588851451854157
+        },
+        "legal_mask_optimal_action": {
+          "board_balanced": 1.0,
+          "boards": 44,
+          "histories": 25344,
+          "history_weighted": 1.0
+        },
+        "legal_mask_win_action": {
+          "board_balanced": 0.7272727272727273,
+          "boards": 44,
+          "histories": 25344,
+          "history_weighted": 0.7272727272727273
+        },
+        "occupied_mass": {
+          "board_balanced": 0.002054805044257775,
+          "boards": 44,
+          "histories": 25344,
+          "history_weighted": 0.0020548050442577744
+        },
+        "optimal_action": {
+          "board_balanced": 1.0,
+          "boards": 44,
+          "histories": 25344,
+          "history_weighted": 1.0
+        },
+        "optimal_mass": {
+          "board_balanced": 0.9979451908365171,
+          "boards": 44,
+          "histories": 25344,
+          "history_weighted": 0.9979451908365174
+        },
+        "special_mass": {
+          "board_balanced": 4.119224766952265e-09,
+          "boards": 44,
+          "histories": 25344,
+          "history_weighted": 4.119224766952267e-09
+        },
+        "terminal_accuracy": {
+          "board_balanced": 1.0,
+          "boards": 44,
+          "histories": 25344,
+          "history_weighted": 1.0
+        },
+        "win_action": {
+          "board_balanced": 0.7272727272727273,
+          "boards": 44,
+          "histories": 25344,
+          "history_weighted": 0.7272727272727273
+        },
+        "winning_mass": {
+          "board_balanced": 0.7255298087761592,
+          "boards": 44,
+          "histories": 25344,
+          "history_weighted": 0.7255298087761597
+        }
+      },
+      "ply_9": {
+        "continuation_top1": {
+          "board_balanced": null,
+          "boards": 0,
+          "histories": 0,
+          "history_weighted": null
+        },
+        "invalid_action": {
+          "board_balanced": null,
+          "boards": 0,
+          "histories": 0,
+          "history_weighted": null
+        },
+        "kl": {
+          "board_balanced": null,
+          "boards": 0,
+          "histories": 0,
+          "history_weighted": null
+        },
+        "legal_mask_optimal_action": {
+          "board_balanced": null,
+          "boards": 0,
+          "histories": 0,
+          "history_weighted": null
+        },
+        "legal_mask_win_action": {
+          "board_balanced": null,
+          "boards": 0,
+          "histories": 0,
+          "history_weighted": null
+        },
+        "occupied_mass": {
+          "board_balanced": null,
+          "boards": 0,
+          "histories": 0,
+          "history_weighted": null
+        },
+        "optimal_action": {
+          "board_balanced": null,
+          "boards": 0,
+          "histories": 0,
+          "history_weighted": null
+        },
+        "optimal_mass": {
+          "board_balanced": null,
+          "boards": 0,
+          "histories": 0,
+          "history_weighted": null
+        },
+        "special_mass": {
+          "board_balanced": null,
+          "boards": 0,
+          "histories": 0,
+          "history_weighted": null
+        },
+        "terminal_accuracy": {
+          "board_balanced": null,
+          "boards": 0,
+          "histories": 0,
+          "history_weighted": null
+        },
+        "win_action": {
+          "board_balanced": null,
+          "boards": 0,
+          "histories": 0,
+          "history_weighted": null
+        },
+        "winning_mass": {
+          "board_balanced": null,
+          "boards": 0,
+          "histories": 0,
+          "history_weighted": null
+        }
+      },
+      "terminal": {
+        "continuation_top1": {
+          "board_balanced": 0.6612011316872428,
+          "boards": 144,
+          "histories": 33504,
+          "history_weighted": 0.6998268863419294
+        },
+        "invalid_action": {
+          "board_balanced": 1.0,
+          "boards": 144,
+          "histories": 33504,
+          "history_weighted": 1.0
+        },
+        "kl": {
+          "board_balanced": 9.875522459373318,
+          "boards": 144,
+          "histories": 33504,
+          "history_weighted": 11.439080459801717
+        },
+        "legal_mask_optimal_action": {
+          "board_balanced": 0.0,
+          "boards": 144,
+          "histories": 33504,
+          "history_weighted": 0.0
+        },
+        "legal_mask_win_action": {
+          "board_balanced": 0.0,
+          "boards": 144,
+          "histories": 33504,
+          "history_weighted": 0.0
+        },
+        "occupied_mass": {
+          "board_balanced": 0.004557768014195316,
+          "boards": 144,
+          "histories": 33504,
+          "history_weighted": 0.01026178011054033
+        },
+        "optimal_action": {
+          "board_balanced": 0.0,
+          "boards": 144,
+          "histories": 33504,
+          "history_weighted": 0.0
+        },
+        "optimal_mass": {
+          "board_balanced": 0.0,
+          "boards": 144,
+          "histories": 33504,
+          "history_weighted": 0.0
+        },
+        "special_mass": {
+          "board_balanced": 0.6535407538140263,
+          "boards": 144,
+          "histories": 33504,
+          "history_weighted": 0.6924948661819192
+        },
+        "terminal_accuracy": {
+          "board_balanced": 0.6612011316872428,
+          "boards": 144,
+          "histories": 33504,
+          "history_weighted": 0.6998268863419294
+        },
+        "win_action": {
+          "board_balanced": 0.0,
+          "boards": 144,
+          "histories": 33504,
+          "history_weighted": 0.0
+        },
+        "winning_mass": {
+          "board_balanced": 0.0,
+          "boards": 144,
+          "histories": 33504,
+          "history_weighted": 0.0
+        }
+      },
+      "tied": {
+        "continuation_top1": {
+          "board_balanced": 0.9834821428571429,
+          "boards": 560,
+          "histories": 33724,
+          "history_weighted": 0.9987842486063337
+        },
+        "invalid_action": {
+          "board_balanced": 0.0,
+          "boards": 560,
+          "histories": 33724,
+          "history_weighted": 0.0
+        },
+        "kl": {
+          "board_balanced": 0.01832133007219377,
+          "boards": 560,
+          "histories": 33724,
+          "history_weighted": 0.02030152783174167
+        },
+        "legal_mask_optimal_action": {
+          "board_balanced": 0.4959325396825397,
+          "boards": 560,
+          "histories": 33724,
+          "history_weighted": 0.6031313011505159
+        },
+        "legal_mask_win_action": {
+          "board_balanced": 0.15126488095238097,
+          "boards": 560,
+          "histories": 33724,
+          "history_weighted": 0.36170086585221206
+        },
+        "occupied_mass": {
+          "board_balanced": 0.0024474543293590916,
+          "boards": 560,
+          "histories": 33724,
+          "history_weighted": 0.002707481404910238
+        },
+        "optimal_action": {
+          "board_balanced": 0.4959325396825397,
+          "boards": 560,
+          "histories": 33724,
+          "history_weighted": 0.6031313011505159
+        },
+        "optimal_mass": {
+          "board_balanced": 0.5511952798767066,
+          "boards": 560,
+          "histories": 33724,
+          "history_weighted": 0.6084098495913484
+        },
+        "special_mass": {
+          "board_balanced": 1.2370204290856638e-05,
+          "boards": 560,
+          "histories": 33724,
+          "history_weighted": 1.4538676375830097e-05
+        },
+        "terminal_accuracy": {
+          "board_balanced": 0.5540426587301588,
+          "boards": 560,
+          "histories": 33724,
+          "history_weighted": 0.5859328668010912
+        },
+        "win_action": {
+          "board_balanced": 0.15126488095238097,
+          "boards": 560,
+          "histories": 33724,
+          "history_weighted": 0.36170086585221206
+        },
+        "winning_mass": {
+          "board_balanced": 0.19704617790431267,
+          "boards": 560,
+          "histories": 33724,
+          "history_weighted": 0.36961268842966055
+        }
+      },
+      "unique": {
+        "continuation_top1": {
+          "board_balanced": 0.7303921568627451,
+          "boards": 408,
+          "histories": 29392,
+          "history_weighted": 0.9688350571584105
+        },
+        "invalid_action": {
+          "board_balanced": 0.0,
+          "boards": 408,
+          "histories": 29392,
+          "history_weighted": 0.0
+        },
+        "kl": {
+          "board_balanced": 0.012342372543208718,
+          "boards": 408,
+          "histories": 29392,
+          "history_weighted": 0.004066471314680742
+        },
+        "legal_mask_optimal_action": {
+          "board_balanced": 0.6178513071895425,
+          "boards": 408,
+          "histories": 29392,
+          "history_weighted": 0.930729450190528
+        },
+        "legal_mask_win_action": {
+          "board_balanced": 0.08721405228758171,
+          "boards": 408,
+          "histories": 29392,
+          "history_weighted": 0.6314983669025586
+        },
+        "occupied_mass": {
+          "board_balanced": 0.00195046786996998,
+          "boards": 408,
+          "histories": 29392,
+          "history_weighted": 0.0020876798334539463
+        },
+        "optimal_action": {
+          "board_balanced": 0.6178513071895425,
+          "boards": 408,
+          "histories": 29392,
+          "history_weighted": 0.930729450190528
+        },
+        "optimal_mass": {
+          "board_balanced": 0.5044001865137618,
+          "boards": 408,
+          "histories": 29392,
+          "history_weighted": 0.9227812561878881
+        },
+        "special_mass": {
+          "board_balanced": 3.2767424447279705e-05,
+          "boards": 408,
+          "histories": 29392,
+          "history_weighted": 1.75141093958603e-06
+        },
+        "terminal_accuracy": {
+          "board_balanced": 0.7303921568627451,
+          "boards": 408,
+          "histories": 29392,
+          "history_weighted": 0.9688350571584105
+        },
+        "win_action": {
+          "board_balanced": 0.08721405228758171,
+          "boards": 408,
+          "histories": 29392,
+          "history_weighted": 0.6314983669025586
+        },
+        "winning_mass": {
+          "board_balanced": 0.14565139147923667,
+          "boards": 408,
+          "histories": 29392,
+          "history_weighted": 0.65355188973022
+        }
+      }
+    },
+    "global": {
+      "O_to_move": {
+        "continuation_top1": {
+          "board_balanced": 0.8674694007312034,
+          "boards": 2097,
+          "histories": 114417,
+          "history_weighted": 0.9781238801926287
+        },
+        "invalid_action": {
+          "board_balanced": 0.0019074868860276585,
+          "boards": 2097,
+          "histories": 114417,
+          "history_weighted": 3.495983988393333e-05
+        },
+        "kl": {
+          "board_balanced": 0.01997579344021526,
+          "boards": 2097,
+          "histories": 114417,
+          "history_weighted": 0.022109963123781988
+        },
+        "legal_mask_optimal_action": {
+          "board_balanced": 0.6339280983415461,
+          "boards": 2097,
+          "histories": 114417,
+          "history_weighted": 0.6630745431185925
+        },
+        "legal_mask_win_action": {
+          "board_balanced": 0.12900704710432892,
+          "boards": 2097,
+          "histories": 114417,
+          "history_weighted": 0.3404738806296267
+        },
+        "occupied_mass": {
+          "board_balanced": 0.0023112744167735166,
+          "boards": 2097,
+          "histories": 114417,
+          "history_weighted": 0.002719259195312779
+        },
+        "optimal_action": {
+          "board_balanced": 0.6329743548985323,
+          "boards": 2097,
+          "histories": 114417,
+          "history_weighted": 0.6630570631986505
+        },
+        "optimal_mass": {
+          "board_balanced": 0.5490541178568951,
+          "boards": 2097,
+          "histories": 114417,
+          "history_weighted": 0.6314241151973624
+        },
+        "special_mass": {
+          "board_balanced": 0.0011581103612150253,
+          "boards": 2097,
+          "histories": 114417,
+          "history_weighted": 2.9149105208200257e-05
+        },
+        "terminal_accuracy": {
+          "board_balanced": 0.5939404175276851,
+          "boards": 2097,
+          "histories": 114417,
+          "history_weighted": 0.6123915152468602
+        },
+        "win_action": {
+          "board_balanced": 0.12900704710432892,
+          "boards": 2097,
+          "histories": 114417,
+          "history_weighted": 0.3404738806296267
+        },
+        "winning_mass": {
+          "board_balanced": 0.13463428746976397,
+          "boards": 2097,
+          "histories": 114417,
+          "history_weighted": 0.32515031429541374
+        }
+      },
+      "X_to_move": {
+        "continuation_top1": {
+          "board_balanced": 0.8953317742009446,
+          "boards": 2423,
+          "histories": 180361,
+          "history_weighted": 0.9886727174943586
+        },
+        "invalid_action": {
+          "board_balanced": 0.0004127115146512588,
+          "boards": 2423,
+          "histories": 180361,
+          "history_weighted": 5.54443588137125e-06
+        },
+        "kl": {
+          "board_balanced": 0.022225638061779577,
+          "boards": 2423,
+          "histories": 180361,
+          "history_weighted": 0.007260617924886489
+        },
+        "legal_mask_optimal_action": {
+          "board_balanced": 0.4472761040033017,
+          "boards": 2423,
+          "histories": 180361,
+          "history_weighted": 0.8176656816052251
+        },
+        "legal_mask_win_action": {
+          "board_balanced": 0.07928646764800293,
+          "boards": 2423,
+          "histories": 180361,
+          "history_weighted": 0.463492661939111
+        },
+        "occupied_mass": {
+          "board_balanced": 0.002172145452330328,
+          "boards": 2423,
+          "histories": 180361,
+          "history_weighted": 0.002237419612436601
+        },
+        "optimal_action": {
+          "board_balanced": 0.4468633924886504,
+          "boards": 2423,
+          "histories": 180361,
+          "history_weighted": 0.8176601371693437
+        },
+        "optimal_mass": {
+          "board_balanced": 0.5305109347275428,
+          "boards": 2423,
+          "histories": 180361,
+          "history_weighted": 0.8533694238814267
+        },
+        "special_mass": {
+          "board_balanced": 0.0004310456119886581,
+          "boards": 2423,
+          "histories": 180361,
+          "history_weighted": 7.342973803495721e-06
+        },
+        "terminal_accuracy": {
+          "board_balanced": 0.6591346815242811,
+          "boards": 2423,
+          "histories": 180361,
+          "history_weighted": 0.9003664872117586
+        },
+        "win_action": {
+          "board_balanced": 0.07928646764800293,
+          "boards": 2423,
+          "histories": 180361,
+          "history_weighted": 0.463492661939111
+        },
+        "winning_mass": {
+          "board_balanced": 0.1940944038888206,
+          "boards": 2423,
+          "histories": 180361,
+          "history_weighted": 0.5169363586057235
+        }
+      },
+      "history_dependence": {
+        "board_balanced_action_disagreement": 0.03328263274336283,
+        "tv_to_board_mean": {
+          "board_balanced": 0.005572484500387063,
+          "boards": 4520,
+          "histories": 294778,
+          "history_weighted": 0.004241860570930753
+        }
+      },
+      "immediate_win": {
+        "continuation_top1": {
+          "board_balanced": 0.904533031759495,
+          "boards": 2358,
+          "histories": 184320,
+          "history_weighted": 0.9846788194444445
+        },
+        "invalid_action": {
+          "board_balanced": 0.0,
+          "boards": 2358,
+          "histories": 184320,
+          "history_weighted": 0.0
+        },
+        "kl": {
+          "board_balanced": 0.01897065498231547,
+          "boards": 2358,
+          "histories": 184320,
+          "history_weighted": 0.01362624295503929
+        },
+        "legal_mask_optimal_action": {
+          "board_balanced": 0.3816676090849119,
+          "boards": 2358,
+          "histories": 184320,
+          "history_weighted": 0.7107747395833334
+        },
+        "legal_mask_win_action": {
+          "board_balanced": 0.19619969842616153,
+          "boards": 2358,
+          "histories": 184320,
+          "history_weighted": 0.6648871527777778
+        },
+        "occupied_mass": {
+          "board_balanced": 0.002370769444445597,
+          "boards": 2358,
+          "histories": 184320,
+          "history_weighted": 0.0024502510705149733
+        },
+        "optimal_action": {
+          "board_balanced": 0.3816676090849119,
+          "boards": 2358,
+          "histories": 184320,
+          "history_weighted": 0.7107747395833334
+        },
+        "optimal_mass": {
+          "board_balanced": 0.4715918841738707,
+          "boards": 2358,
+          "histories": 184320,
+          "history_weighted": 0.7383077830507679
+        },
+        "special_mass": {
+          "board_balanced": 7.807015180861032e-06,
+          "boards": 2358,
+          "histories": 184320,
+          "history_weighted": 4.965550659467105e-06
+        },
+        "terminal_accuracy": {
+          "board_balanced": 0.6693496136085195,
+          "boards": 2358,
+          "histories": 184320,
+          "history_weighted": 0.8076877170138889
+        },
+        "win_action": {
+          "board_balanced": 0.19619969842616153,
+          "boards": 2358,
+          "histories": 184320,
+          "history_weighted": 0.6648871527777778
+        },
+        "winning_mass": {
+          "board_balanced": 0.3191767775431329,
+          "boards": 2358,
+          "histories": 184320,
+          "history_weighted": 0.7076708012436266
+        }
+      },
+      "nonterminal": {
+        "continuation_top1": {
+          "board_balanced": 0.8824053588987217,
+          "boards": 4520,
+          "histories": 294778,
+          "history_weighted": 0.9845782249692989
+        },
+        "invalid_action": {
+          "board_balanced": 0.0011061946902654867,
+          "boards": 4520,
+          "histories": 294778,
+          "history_weighted": 1.696191710371873e-05
+        },
+        "kl": {
+          "board_balanced": 0.021181849528279492,
+          "boards": 4520,
+          "histories": 294778,
+          "history_weighted": 0.013024336823929249
+        },
+        "legal_mask_optimal_action": {
+          "board_balanced": 0.5338710668633235,
+          "boards": 4520,
+          "histories": 294778,
+          "history_weighted": 0.7576616979557498
+        },
+        "legal_mask_win_action": {
+          "board_balanced": 0.10235373647984268,
+          "boards": 4520,
+          "histories": 294778,
+          "history_weighted": 0.41574337297898756
+        },
+        "occupied_mass": {
+          "board_balanced": 0.0022366926732235505,
+          "boards": 4520,
+          "histories": 294778,
+          "history_weighted": 0.0024244438800343987
+        },
+        "optimal_action": {
+          "board_balanced": 0.5332073500491642,
+          "boards": 4520,
+          "histories": 294778,
+          "history_weighted": 0.7576515208054875
+        },
+        "optimal_mass": {
+          "board_balanced": 0.5391138230068021,
+          "boards": 4520,
+          "histories": 294778,
+          "history_weighted": 0.7672221660002261
+        },
+        "special_mass": {
+          "board_balanced": 0.0007683586162204486,
+          "boards": 4520,
+          "histories": 294778,
+          "history_weighted": 1.5806943763710113e-05
+        },
+        "terminal_accuracy": {
+          "board_balanced": 0.628888581612586,
+          "boards": 4520,
+          "histories": 294778,
+          "history_weighted": 0.7885900576026705
+        },
+        "win_action": {
+          "board_balanced": 0.10235373647984268,
+          "boards": 4520,
+          "histories": 294778,
+          "history_weighted": 0.41574337297898756
+        },
+        "winning_mass": {
+          "board_balanced": 0.166508593240422,
+          "boards": 4520,
+          "histories": 294778,
+          "history_weighted": 0.44249530862284586
+        }
+      },
+      "ply_0": {
+        "continuation_top1": {
+          "board_balanced": 0.0,
+          "boards": 1,
+          "histories": 1,
+          "history_weighted": 0.0
+        },
+        "invalid_action": {
+          "board_balanced": 1.0,
+          "boards": 1,
+          "histories": 1,
+          "history_weighted": 1.0
+        },
+        "kl": {
+          "board_balanced": 16.70827514867688,
+          "boards": 1,
+          "histories": 1,
+          "history_weighted": 16.70827514867688
+        },
+        "legal_mask_optimal_action": {
+          "board_balanced": 1.0,
+          "boards": 1,
+          "histories": 1,
+          "history_weighted": 1.0
+        },
+        "legal_mask_win_action": {
+          "board_balanced": 0.0,
+          "boards": 1,
+          "histories": 1,
+          "history_weighted": 0.0
+        },
+        "occupied_mass": {
+          "board_balanced": 0.0,
+          "boards": 1,
+          "histories": 1,
+          "history_weighted": 0.0
+        },
+        "optimal_action": {
+          "board_balanced": 0.0,
+          "boards": 1,
+          "histories": 1,
+          "history_weighted": 0.0
+        },
+        "optimal_mass": {
+          "board_balanced": 5.552006246686812e-08,
+          "boards": 1,
+          "histories": 1,
+          "history_weighted": 5.552006246686812e-08
+        },
+        "special_mass": {
+          "board_balanced": 0.9999999444799373,
+          "boards": 1,
+          "histories": 1,
+          "history_weighted": 0.9999999444799373
+        },
+        "terminal_accuracy": {
+          "board_balanced": 0.0,
+          "boards": 1,
+          "histories": 1,
+          "history_weighted": 0.0
+        },
+        "win_action": {
+          "board_balanced": 0.0,
+          "boards": 1,
+          "histories": 1,
+          "history_weighted": 0.0
+        },
+        "winning_mass": {
+          "board_balanced": 0.0,
+          "boards": 1,
+          "histories": 1,
+          "history_weighted": 0.0
+        }
+      },
+      "ply_1": {
+        "continuation_top1": {
+          "board_balanced": 0.2222222222222222,
+          "boards": 9,
+          "histories": 9,
+          "history_weighted": 0.2222222222222222
+        },
+        "invalid_action": {
+          "board_balanced": 0.4444444444444444,
+          "boards": 9,
+          "histories": 9,
+          "history_weighted": 0.4444444444444444
+        },
+        "kl": {
+          "board_balanced": 0.6505374309198424,
+          "boards": 9,
+          "histories": 9,
+          "history_weighted": 0.6505374309198424
+        },
+        "legal_mask_optimal_action": {
+          "board_balanced": 0.4444444444444444,
+          "boards": 9,
+          "histories": 9,
+          "history_weighted": 0.4444444444444444
+        },
+        "legal_mask_win_action": {
+          "board_balanced": 0.0,
+          "boards": 9,
+          "histories": 9,
+          "history_weighted": 0.0
+        },
+        "occupied_mass": {
+          "board_balanced": 5.133750534460693e-06,
+          "boards": 9,
+          "histories": 9,
+          "history_weighted": 5.133750534460692e-06
+        },
+        "optimal_action": {
+          "board_balanced": 0.2222222222222222,
+          "boards": 9,
+          "histories": 9,
+          "history_weighted": 0.2222222222222222
+        },
+        "optimal_mass": {
+          "board_balanced": 0.22578248393091538,
+          "boards": 9,
+          "histories": 9,
+          "history_weighted": 0.22578248393091535
+        },
+        "special_mass": {
+          "board_balanced": 0.26620401548979333,
+          "boards": 9,
+          "histories": 9,
+          "history_weighted": 0.26620401548979333
+        },
+        "terminal_accuracy": {
+          "board_balanced": 0.1111111111111111,
+          "boards": 9,
+          "histories": 9,
+          "history_weighted": 0.1111111111111111
+        },
+        "win_action": {
+          "board_balanced": 0.0,
+          "boards": 9,
+          "histories": 9,
+          "history_weighted": 0.0
+        },
+        "winning_mass": {
+          "board_balanced": 0.0,
+          "boards": 9,
+          "histories": 9,
+          "history_weighted": 0.0
+        }
+      },
+      "ply_2": {
+        "continuation_top1": {
+          "board_balanced": 0.7222222222222222,
+          "boards": 72,
+          "histories": 72,
+          "history_weighted": 0.7222222222222222
+        },
+        "invalid_action": {
+          "board_balanced": 0.0,
+          "boards": 72,
+          "histories": 72,
+          "history_weighted": 0.0
+        },
+        "kl": {
+          "board_balanced": 0.004478364864225609,
+          "boards": 72,
+          "histories": 72,
+          "history_weighted": 0.00447836486422561
+        },
+        "legal_mask_optimal_action": {
+          "board_balanced": 0.375,
+          "boards": 72,
+          "histories": 72,
+          "history_weighted": 0.375
+        },
+        "legal_mask_win_action": {
+          "board_balanced": 0.0,
+          "boards": 72,
+          "histories": 72,
+          "history_weighted": 0.0
+        },
+        "occupied_mass": {
+          "board_balanced": 0.0001402488254668335,
+          "boards": 72,
+          "histories": 72,
+          "history_weighted": 0.00014024882546683352
+        },
+        "optimal_action": {
+          "board_balanced": 0.375,
+          "boards": 72,
+          "histories": 72,
+          "history_weighted": 0.375
+        },
+        "optimal_mass": {
+          "board_balanced": 0.5155589163128849,
+          "boards": 72,
+          "histories": 72,
+          "history_weighted": 0.5155589163128848
+        },
+        "special_mass": {
+          "board_balanced": 0.0002020911135972226,
+          "boards": 72,
+          "histories": 72,
+          "history_weighted": 0.00020209111359722264
+        },
+        "terminal_accuracy": {
+          "board_balanced": 0.6666666666666666,
+          "boards": 72,
+          "histories": 72,
+          "history_weighted": 0.6666666666666666
+        },
+        "win_action": {
+          "board_balanced": 0.0,
+          "boards": 72,
+          "histories": 72,
+          "history_weighted": 0.0
+        },
+        "winning_mass": {
+          "board_balanced": 0.0,
+          "boards": 72,
+          "histories": 72,
+          "history_weighted": 0.0
+        }
+      },
+      "ply_3": {
+        "continuation_top1": {
+          "board_balanced": 0.7003968253968254,
+          "boards": 252,
+          "histories": 504,
+          "history_weighted": 0.7003968253968254
+        },
+        "invalid_action": {
+          "board_balanced": 0.0,
+          "boards": 252,
+          "histories": 504,
+          "history_weighted": 0.0
+        },
+        "kl": {
+          "board_balanced": 0.007640925008243824,
+          "boards": 252,
+          "histories": 504,
+          "history_weighted": 0.007640925008243825
+        },
+        "legal_mask_optimal_action": {
+          "board_balanced": 0.5952380952380952,
+          "boards": 252,
+          "histories": 504,
+          "history_weighted": 0.5952380952380952
+        },
+        "legal_mask_win_action": {
+          "board_balanced": 0.0,
+          "boards": 252,
+          "histories": 504,
+          "history_weighted": 0.0
+        },
+        "occupied_mass": {
+          "board_balanced": 0.0006500022540731735,
+          "boards": 252,
+          "histories": 504,
+          "history_weighted": 0.0006500022540731735
+        },
+        "optimal_action": {
+          "board_balanced": 0.5952380952380952,
+          "boards": 252,
+          "histories": 504,
+          "history_weighted": 0.5952380952380952
+        },
+        "optimal_mass": {
+          "board_balanced": 0.47474901265640584,
+          "boards": 252,
+          "histories": 504,
+          "history_weighted": 0.47474901265640584
+        },
+        "special_mass": {
+          "board_balanced": 5.9417225044037256e-05,
+          "boards": 252,
+          "histories": 504,
+          "history_weighted": 5.9417225044037256e-05
+        },
+        "terminal_accuracy": {
+          "board_balanced": 0.5753968253968254,
+          "boards": 252,
+          "histories": 504,
+          "history_weighted": 0.5753968253968254
+        },
+        "win_action": {
+          "board_balanced": 0.0,
+          "boards": 252,
+          "histories": 504,
+          "history_weighted": 0.0
+        },
+        "winning_mass": {
+          "board_balanced": 0.0,
+          "boards": 252,
+          "histories": 504,
+          "history_weighted": 0.0
+        }
+      },
+      "ply_4": {
+        "continuation_top1": {
+          "board_balanced": 0.7374338624338624,
+          "boards": 756,
+          "histories": 3024,
+          "history_weighted": 0.7374338624338624
+        },
+        "invalid_action": {
+          "board_balanced": 0.0,
+          "boards": 756,
+          "histories": 3024,
+          "history_weighted": 0.0
+        },
+        "kl": {
+          "board_balanced": 0.011918364649439635,
+          "boards": 756,
+          "histories": 3024,
+          "history_weighted": 0.011918364649439635
+        },
+        "legal_mask_optimal_action": {
+          "board_balanced": 0.43154761904761907,
+          "boards": 756,
+          "histories": 3024,
+          "history_weighted": 0.43154761904761907
+        },
+        "legal_mask_win_action": {
+          "board_balanced": 0.0,
+          "boards": 756,
+          "histories": 3024,
+          "history_weighted": 0.0
+        },
+        "occupied_mass": {
+          "board_balanced": 0.001663500377842694,
+          "boards": 756,
+          "histories": 3024,
+          "history_weighted": 0.0016635003778426936
+        },
+        "optimal_action": {
+          "board_balanced": 0.43154761904761907,
+          "boards": 756,
+          "histories": 3024,
+          "history_weighted": 0.43154761904761907
+        },
+        "optimal_mass": {
+          "board_balanced": 0.44175533694889896,
+          "boards": 756,
+          "histories": 3024,
+          "history_weighted": 0.44175533694889896
+        },
+        "special_mass": {
+          "board_balanced": 3.2614116825881695e-05,
+          "boards": 756,
+          "histories": 3024,
+          "history_weighted": 3.261411682588169e-05
+        },
+        "terminal_accuracy": {
+          "board_balanced": 0.5499338624338624,
+          "boards": 756,
+          "histories": 3024,
+          "history_weighted": 0.5499338624338624
+        },
+        "win_action": {
+          "board_balanced": 0.0,
+          "boards": 756,
+          "histories": 3024,
+          "history_weighted": 0.0
+        },
+        "winning_mass": {
+          "board_balanced": 0.008545587606045305,
+          "boards": 756,
+          "histories": 3024,
+          "history_weighted": 0.008545587606045305
+        }
+      },
+      "ply_5": {
+        "continuation_top1": {
+          "board_balanced": 0.8285818713450291,
+          "boards": 1140,
+          "histories": 13680,
+          "history_weighted": 0.8285818713450293
+        },
+        "invalid_action": {
+          "board_balanced": 0.0,
+          "boards": 1140,
+          "histories": 13680,
+          "history_weighted": 0.0
+        },
+        "kl": {
+          "board_balanced": 0.015893342694925056,
+          "boards": 1140,
+          "histories": 13680,
+          "history_weighted": 0.015893342694925056
+        },
+        "legal_mask_optimal_action": {
+          "board_balanced": 0.6225877192982456,
+          "boards": 1140,
+          "histories": 13680,
+          "history_weighted": 0.6225877192982456
+        },
+        "legal_mask_win_action": {
+          "board_balanced": 0.0,
+          "boards": 1140,
+          "histories": 13680,
+          "history_weighted": 0.0
+        },
+        "occupied_mass": {
+          "board_balanced": 0.0024158369613069552,
+          "boards": 1140,
+          "histories": 13680,
+          "history_weighted": 0.0024158369613069557
+        },
+        "optimal_action": {
+          "board_balanced": 0.6225877192982456,
+          "boards": 1140,
+          "histories": 13680,
+          "history_weighted": 0.6225877192982456
+        },
+        "optimal_mass": {
+          "board_balanced": 0.5068588526499093,
+          "boards": 1140,
+          "histories": 13680,
+          "history_weighted": 0.5068588526499093
+        },
+        "special_mass": {
+          "board_balanced": 1.0940739423392914e-05,
+          "boards": 1140,
+          "histories": 13680,
+          "history_weighted": 1.0940739423392914e-05
+        },
+        "terminal_accuracy": {
+          "board_balanced": 0.5884502923976608,
+          "boards": 1140,
+          "histories": 13680,
+          "history_weighted": 0.5884502923976608
+        },
+        "win_action": {
+          "board_balanced": 0.0,
+          "boards": 1140,
+          "histories": 13680,
+          "history_weighted": 0.0
+        },
+        "winning_mass": {
+          "board_balanced": 0.022943401169134334,
+          "boards": 1140,
+          "histories": 13680,
+          "history_weighted": 0.022943401169134334
+        }
+      },
+      "ply_6": {
+        "continuation_top1": {
+          "board_balanced": 0.9751376741172659,
+          "boards": 1372,
+          "histories": 49392,
+          "history_weighted": 0.9751376741172659
+        },
+        "invalid_action": {
+          "board_balanced": 0.0,
+          "boards": 1372,
+          "histories": 49392,
+          "history_weighted": 0.0
+        },
+        "kl": {
+          "board_balanced": 0.01992642563187218,
+          "boards": 1372,
+          "histories": 49392,
+          "history_weighted": 0.01992642563187218
+        },
+        "legal_mask_optimal_action": {
+          "board_balanced": 0.3698979591836735,
+          "boards": 1372,
+          "histories": 49392,
+          "history_weighted": 0.36989795918367346
+        },
+        "legal_mask_win_action": {
+          "board_balanced": 0.03652413346290897,
+          "boards": 1372,
+          "histories": 49392,
+          "history_weighted": 0.036524133462908975
+        },
+        "occupied_mass": {
+          "board_balanced": 0.002568364810454651,
+          "boards": 1372,
+          "histories": 49392,
+          "history_weighted": 0.002568364810454651
+        },
+        "optimal_action": {
+          "board_balanced": 0.3698979591836735,
+          "boards": 1372,
+          "histories": 49392,
+          "history_weighted": 0.36989795918367346
+        },
+        "optimal_mass": {
+          "board_balanced": 0.5049652836291761,
+          "boards": 1372,
+          "histories": 49392,
+          "history_weighted": 0.5049652836291761
+        },
+        "special_mass": {
+          "board_balanced": 3.770694628598274e-06,
+          "boards": 1372,
+          "histories": 49392,
+          "history_weighted": 3.7706946285982748e-06
+        },
+        "terminal_accuracy": {
+          "board_balanced": 0.6642371234207969,
+          "boards": 1372,
+          "histories": 49392,
+          "history_weighted": 0.6642371234207969
+        },
+        "win_action": {
+          "board_balanced": 0.03652413346290897,
+          "boards": 1372,
+          "histories": 49392,
+          "history_weighted": 0.036524133462908975
+        },
+        "winning_mass": {
+          "board_balanced": 0.234797703385812,
+          "boards": 1372,
+          "histories": 49392,
+          "history_weighted": 0.23479770338581196
+        }
+      },
+      "ply_7": {
+        "continuation_top1": {
+          "board_balanced": 1.0,
+          "boards": 696,
+          "histories": 100224,
+          "history_weighted": 1.0
+        },
+        "invalid_action": {
+          "board_balanced": 0.0,
+          "boards": 696,
+          "histories": 100224,
+          "history_weighted": 0.0
+        },
+        "kl": {
+          "board_balanced": 0.022974824987874717,
+          "boards": 696,
+          "histories": 100224,
+          "history_weighted": 0.022974824987874714
+        },
+        "legal_mask_optimal_action": {
+          "board_balanced": 0.6689615261813537,
+          "boards": 696,
+          "histories": 100224,
+          "history_weighted": 0.6689615261813537
+        },
+        "legal_mask_win_action": {
+          "board_balanced": 0.38868933588761173,
+          "boards": 696,
+          "histories": 100224,
+          "history_weighted": 0.38868933588761173
+        },
+        "occupied_mass": {
+          "board_balanced": 0.0027713240579064435,
+          "boards": 696,
+          "histories": 100224,
+          "history_weighted": 0.0027713240579064435
+        },
+        "optimal_action": {
+          "board_balanced": 0.6689615261813537,
+          "boards": 696,
+          "histories": 100224,
+          "history_weighted": 0.6689615261813537
+        },
+        "optimal_mass": {
+          "board_balanced": 0.6492508614658332,
+          "boards": 696,
+          "histories": 100224,
+          "history_weighted": 0.6492508614658331
+        },
+        "special_mass": {
+          "board_balanced": 7.580035066094932e-06,
+          "boards": 696,
+          "histories": 100224,
+          "history_weighted": 7.580035066094933e-06
+        },
+        "terminal_accuracy": {
+          "board_balanced": 0.6158904054916986,
+          "boards": 696,
+          "histories": 100224,
+          "history_weighted": 0.6158904054916986
+        },
+        "win_action": {
+          "board_balanced": 0.38868933588761173,
+          "boards": 696,
+          "histories": 100224,
+          "history_weighted": 0.38868933588761173
+        },
+        "winning_mass": {
+          "board_balanced": 0.36806411421161195,
+          "boards": 696,
+          "histories": 100224,
+          "history_weighted": 0.368064114211612
+        }
+      },
+      "ply_8": {
+        "continuation_top1": {
+          "board_balanced": 1.0,
+          "boards": 222,
+          "histories": 127872,
+          "history_weighted": 1.0
+        },
+        "invalid_action": {
+          "board_balanced": 0.0,
+          "boards": 222,
+          "histories": 127872,
+          "history_weighted": 0.0
+        },
+        "kl": {
+          "board_balanced": 0.002129116949935988,
+          "boards": 222,
+          "histories": 127872,
+          "history_weighted": 0.0021291169499359874
+        },
+        "legal_mask_optimal_action": {
+          "board_balanced": 1.0,
+          "boards": 222,
+          "histories": 127872,
+          "history_weighted": 1.0
+        },
+        "legal_mask_win_action": {
+          "board_balanced": 0.6396396396396397,
+          "boards": 222,
+          "histories": 127872,
+          "history_weighted": 0.6396396396396397
+        },
+        "occupied_mass": {
+          "board_balanced": 0.002124359053918541,
+          "boards": 222,
+          "histories": 127872,
+          "history_weighted": 0.0021243590539185416
+        },
+        "optimal_action": {
+          "board_balanced": 1.0,
+          "boards": 222,
+          "histories": 127872,
+          "history_weighted": 1.0
+        },
+        "optimal_mass": {
+          "board_balanced": 0.9978754456855463,
+          "boards": 222,
+          "histories": 127872,
+          "history_weighted": 0.9978754456855464
+        },
+        "special_mass": {
+          "board_balanced": 1.9526053503630497e-07,
+          "boards": 222,
+          "histories": 127872,
+          "history_weighted": 1.9526053503630492e-07
+        },
+        "terminal_accuracy": {
+          "board_balanced": 1.0,
+          "boards": 222,
+          "histories": 127872,
+          "history_weighted": 1.0
+        },
+        "win_action": {
+          "board_balanced": 0.6396396396396397,
+          "boards": 222,
+          "histories": 127872,
+          "history_weighted": 0.6396396396396397
+        },
+        "winning_mass": {
+          "board_balanced": 0.6382334565185045,
+          "boards": 222,
+          "histories": 127872,
+          "history_weighted": 0.6382334565185045
+        }
+      },
+      "ply_9": {
+        "continuation_top1": {
+          "board_balanced": null,
+          "boards": 0,
+          "histories": 0,
+          "history_weighted": null
+        },
+        "invalid_action": {
+          "board_balanced": null,
+          "boards": 0,
+          "histories": 0,
+          "history_weighted": null
+        },
+        "kl": {
+          "board_balanced": null,
+          "boards": 0,
+          "histories": 0,
+          "history_weighted": null
+        },
+        "legal_mask_optimal_action": {
+          "board_balanced": null,
+          "boards": 0,
+          "histories": 0,
+          "history_weighted": null
+        },
+        "legal_mask_win_action": {
+          "board_balanced": null,
+          "boards": 0,
+          "histories": 0,
+          "history_weighted": null
+        },
+        "occupied_mass": {
+          "board_balanced": null,
+          "boards": 0,
+          "histories": 0,
+          "history_weighted": null
+        },
+        "optimal_action": {
+          "board_balanced": null,
+          "boards": 0,
+          "histories": 0,
+          "history_weighted": null
+        },
+        "optimal_mass": {
+          "board_balanced": null,
+          "boards": 0,
+          "histories": 0,
+          "history_weighted": null
+        },
+        "special_mass": {
+          "board_balanced": null,
+          "boards": 0,
+          "histories": 0,
+          "history_weighted": null
+        },
+        "terminal_accuracy": {
+          "board_balanced": null,
+          "boards": 0,
+          "histories": 0,
+          "history_weighted": null
+        },
+        "win_action": {
+          "board_balanced": null,
+          "boards": 0,
+          "histories": 0,
+          "history_weighted": null
+        },
+        "winning_mass": {
+          "board_balanced": null,
+          "boards": 0,
+          "histories": 0,
+          "history_weighted": null
+        }
+      },
+      "terminal": {
+        "continuation_top1": {
+          "board_balanced": 0.6677298383978969,
+          "boards": 958,
+          "histories": 255168,
+          "history_weighted": 0.6949852646099824
+        },
+        "invalid_action": {
+          "board_balanced": 1.0,
+          "boards": 958,
+          "histories": 255168,
+          "history_weighted": 1.0
+        },
+        "kl": {
+          "board_balanced": 10.080289892135562,
+          "boards": 958,
+          "histories": 255168,
+          "history_weighted": 9.385410127303336
+        },
+        "legal_mask_optimal_action": {
+          "board_balanced": 0.0,
+          "boards": 958,
+          "histories": 255168,
+          "history_weighted": 0.0
+        },
+        "legal_mask_win_action": {
+          "board_balanced": 0.0,
+          "boards": 958,
+          "histories": 255168,
+          "history_weighted": 0.0
+        },
+        "occupied_mass": {
+          "board_balanced": 0.012368270047724603,
+          "boards": 958,
+          "histories": 255168,
+          "history_weighted": 0.042490255911075296
+        },
+        "optimal_action": {
+          "board_balanced": 0.0,
+          "boards": 958,
+          "histories": 255168,
+          "history_weighted": 0.0
+        },
+        "optimal_mass": {
+          "board_balanced": 0.0,
+          "boards": 958,
+          "histories": 255168,
+          "history_weighted": 0.0
+        },
+        "special_mass": {
+          "board_balanced": 0.6705752390275758,
+          "boards": 958,
+          "histories": 255168,
+          "history_weighted": 0.745874217707697
+        },
+        "terminal_accuracy": {
+          "board_balanced": 0.6677298383978969,
+          "boards": 958,
+          "histories": 255168,
+          "history_weighted": 0.6949852646099824
+        },
+        "win_action": {
+          "board_balanced": 0.0,
+          "boards": 958,
+          "histories": 255168,
+          "history_weighted": 0.0
+        },
+        "winning_mass": {
+          "board_balanced": 0.0,
+          "boards": 958,
+          "histories": 255168,
+          "history_weighted": 0.0
+        }
+      },
+      "tied": {
+        "continuation_top1": {
+          "board_balanced": 0.975371860521824,
+          "boards": 2734,
+          "histories": 146702,
+          "history_weighted": 0.9977300922959469
+        },
+        "invalid_action": {
+          "board_balanced": 0.0010972933430870519,
+          "boards": 2734,
+          "histories": 146702,
+          "history_weighted": 2.0449618955433463e-05
+        },
+        "kl": {
+          "board_balanced": 0.0245053568717792,
+          "boards": 2734,
+          "histories": 146702,
+          "history_weighted": 0.021582106865905205
+        },
+        "legal_mask_optimal_action": {
+          "board_balanced": 0.5065888401202958,
+          "boards": 2734,
+          "histories": 146702,
+          "history_weighted": 0.5879197284290603
+        },
+        "legal_mask_win_action": {
+          "board_balanced": 0.10492359587092578,
+          "boards": 2734,
+          "histories": 146702,
+          "history_weighted": 0.26955324399122027
+        },
+        "occupied_mass": {
+          "board_balanced": 0.002416324185176665,
+          "boards": 2734,
+          "histories": 146702,
+          "history_weighted": 0.0026934771559626717
+        },
+        "optimal_action": {
+          "board_balanced": 0.5062230756726,
+          "boards": 2734,
+          "histories": 146702,
+          "history_weighted": 0.5879129118894084
+        },
+        "optimal_mass": {
+          "board_balanced": 0.5612044722198586,
+          "boards": 2734,
+          "histories": 146702,
+          "history_weighted": 0.6012461260240319
+        },
+        "special_mass": {
+          "board_balanced": 0.0006253269804754718,
+          "boards": 2734,
+          "histories": 146702,
+          "history_weighted": 1.8461460379125882e-05
+        },
+        "terminal_accuracy": {
+          "board_balanced": 0.5562439039258718,
+          "boards": 2734,
+          "histories": 146702,
+          "history_weighted": 0.6039181469918611
+        },
+        "win_action": {
+          "board_balanced": 0.10492359587092578,
+          "boards": 2734,
+          "histories": 146702,
+          "history_weighted": 0.26955324399122027
+        },
+        "winning_mass": {
+          "board_balanced": 0.1563822549267204,
+          "boards": 2734,
+          "histories": 146702,
+          "history_weighted": 0.29185940152998513
+        }
+      },
+      "unique": {
+        "continuation_top1": {
+          "board_balanced": 0.7400926962797064,
+          "boards": 1786,
+          "histories": 148076,
+          "history_weighted": 0.971548394067911
+        },
+        "invalid_action": {
+          "board_balanced": 0.0011198208286674132,
+          "boards": 1786,
+          "histories": 148076,
+          "history_weighted": 1.3506577703341527e-05
+        },
+        "kl": {
+          "board_balanced": 0.016094240862474234,
+          "boards": 1786,
+          "histories": 148076,
+          "history_weighted": 0.004545974491762273
+        },
+        "legal_mask_optimal_action": {
+          "board_balanced": 0.5756345651362448,
+          "boards": 1786,
+          "histories": 148076,
+          "history_weighted": 0.9258286285421
+        },
+        "legal_mask_win_action": {
+          "board_balanced": 0.09841980838621375,
+          "boards": 1786,
+          "histories": 148076,
+          "history_weighted": 0.5605770009994867
+        },
+        "occupied_mass": {
+          "board_balanced": 0.001961713639808201,
+          "boards": 1786,
+          "histories": 148076,
+          "history_weighted": 0.0021579069689534034
+        },
+        "optimal_action": {
+          "board_balanced": 0.5745147443075774,
+          "boards": 1786,
+          "histories": 148076,
+          "history_weighted": 0.9258151219643966
+        },
+        "optimal_mass": {
+          "board_balanced": 0.5052975660367592,
+          "boards": 1786,
+          "histories": 148076,
+          "history_weighted": 0.9316581111674886
+        },
+        "special_mass": {
+          "board_balanced": 0.0009873107394717169,
+          "boards": 1786,
+          "histories": 148076,
+          "history_weighted": 1.3177058458091899e-05
+        },
+        "terminal_accuracy": {
+          "board_balanced": 0.7400926962797064,
+          "boards": 1786,
+          "histories": 148076,
+          "history_weighted": 0.971548394067911
+        },
+        "win_action": {
+          "board_balanced": 0.09841980838621375,
+          "boards": 1786,
+          "histories": 148076,
+          "history_weighted": 0.5605770009994867
+        },
+        "winning_mass": {
+          "board_balanced": 0.1820099420364243,
+          "boards": 1786,
+          "histories": 148076,
+          "history_weighted": 0.5917334622894553
+        }
+      }
+    }
+  },
+  "spec": {
+    "components": [
+      478,
+      312,
+      215,
+      254,
+      397,
+      241,
+      491,
+      13
+    ],
+    "kind": "random_0",
+    "metrics": {
+      "invalid_rate": 0.0024630541871921183,
+      "kl": 0.0172079839939285,
+      "win_rate": 0.1806082981715893
+    },
+    "scale": -1.0
+  }
+}

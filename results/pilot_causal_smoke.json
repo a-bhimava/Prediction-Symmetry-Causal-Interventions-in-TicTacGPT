@@ -1,0 +1,34 @@
+{
+  "finite": true,
+  "matched_boards": 1435,
+  "methods": {
+    "replacement": {
+      "control_contrast_delta": 0.0006313962972566631,
+      "reverse_contrast_delta": 0.017268545170831602,
+      "target_contrast_delta": -0.016079308433342404,
+      "target_logits_delta": 0.0006620986969210207,
+      "target_winning_mass_delta": -0.0008929340185739681,
+      "unrelated_probability_l1": 0.014322378503427905,
+      "winning_action_delta": 0.0
+    },
+    "resample": {
+      "control_contrast_delta": 0.0007014299772423946,
+      "reverse_contrast_delta": 0.00464924176841592,
+      "target_contrast_delta": -0.01747128144516706,
+      "target_logits_delta": -0.0030874712392687798,
+      "target_winning_mass_delta": -0.0013486693039468983,
+      "unrelated_probability_l1": 0.040751551691681584,
+      "winning_action_delta": 0.0
+    },
+    "zero": {
+      "control_contrast_delta": 0.002643479326449906,
+      "reverse_contrast_delta": 0.007480582065831437,
+      "target_contrast_delta": -0.015628811288136285,
+      "target_logits_delta": -0.0020363067742437124,
+      "target_winning_mass_delta": -0.0010093556686540666,
+      "unrelated_probability_l1": 0.02336171848560495,
+      "winning_action_delta": 0.0
+    }
+  },
+  "scope": "pipeline validation only, not primary evidence"
+}

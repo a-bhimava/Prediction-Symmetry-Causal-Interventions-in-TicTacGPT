@@ -1,0 +1,14 @@
+{
+  "checked_at": "2026-12-10T23:07:06.697740+00:00",
+  "checkpoint_sha256": "5ae8887d43579f352b2843a79b10753970be7f89dc98f81676ef35ee749b3771",
+  "checkpoint_source_hash": "d67aa5e7959ed3b37e92b65455745eb853051ac99650cef5b1160e79df0ec271",
+  "optimizer_state_parameters": 20,
+  "rng_keys": [
+    "python",
+    "numpy",
+    "cpu",
+    "mps"
+  ],
+  "sampler_state_bytes": 5056,
+  "update": 4774
+}

@@ -1,0 +1,116 @@
+{
+  "config": {
+    "causal": {
+      "group_sizes": [
+        1,
+        4,
+        8
+      ],
+      "output_scales": [
+        -1.0,
+        -0.75,
+        -0.5,
+        -0.25,
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0,
+        1.25,
+        1.5,
+        1.75,
+        2.0,
+        2.5,
+        3.0
+      ],
+      "random_replicates": 20,
+      "random_seed": 314159,
+      "scales": [
+        -1.0,
+        0.0,
+        0.5,
+        1.0,
+        1.5
+      ]
+    },
+    "evaluation": {
+      "batch_size": 512
+    },
+    "model": {
+      "d_head": 64,
+      "d_mlp": 512,
+      "d_model": 128,
+      "d_vocab": 13,
+      "dropout": 0,
+      "init_std": 0.02,
+      "ln_eps": 1e-05,
+      "n_ctx": 11,
+      "n_heads": 2,
+      "n_layers": 1
+    },
+    "partition_seed": 271828,
+    "pilot": {
+      "seed": 10000,
+      "updates": 1000
+    },
+    "schema_version": 1,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "training": {
+      "batch_size": 512,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "checkpoint_every": 250,
+      "cpu_threads": 1,
+      "deterministic": true,
+      "device": "cpu",
+      "eps": 1e-08,
+      "log_every": 25,
+      "lr": 0.0003,
+      "microbatch": 32,
+      "milestone_every": 5000,
+      "updates": 40000,
+      "weight_decay": 0.1
+    }
+  },
+  "config_hash": "f245359ccf12e13768e98a3aa219e26209f4a0e7e333bd7359e89270f10399c7",
+  "dataset": {
+    "board_count": 5478,
+    "class_counts": [
+      459,
+      153,
+      153
+    ],
+    "created_at": "2026-12-10T20:39:16.587965+00:00",
+    "history_count": 549946,
+    "partition_hash": "0f55dbe27640125efca7e68f11c790a3fc78e52db0dd87a1d472dfa80d849668",
+    "partition_seed": 271828,
+    "sha256": "895a9371e4bfe812382d9f796280f6273cc0ed189a11292031cb1a42759e4a85"
+  },
+  "frozen_at": "2026-12-10T23:02:29.687359+00:00",
+  "pilot": {
+    "checkpoint_sha256": "0b4a5709b3d274b7a7db5e2acc12d597b0757af0e745316136db77b4ec18da1b",
+    "completed_at": "2026-12-10T23:00:01.907572+00:00",
+    "constant_frequency_nll": 2.4116483075464585,
+    "diagnostic_token_nll": 1.3733196103852816,
+    "learned_against_baseline": true,
+    "pilot": true,
+    "seed": 10000,
+    "training_seconds_this_session": 40.25317595899833,
+    "updates": 1000
+  },
+  "source_hash": "d67aa5e7959ed3b37e92b65455745eb853051ac99650cef5b1160e79df0ec271",
+  "tests": {
+    "completed_at": "2026-12-10T23:02:14.742758+00:00",
+    "log": "/Users/aditya/Documents/TicTacGPT_Upgrade_1/results/tests_preflight.log",
+    "log_sha256": "b2c33e7f2df55e4cc6914dcfd667c6a39cd66651b8cb16b2b5b260f2579b2609",
+    "passed": true,
+    "returncode": 0,
+    "source_hash": "d67aa5e7959ed3b37e92b65455745eb853051ac99650cef5b1160e79df0ec271"
+  }
+}

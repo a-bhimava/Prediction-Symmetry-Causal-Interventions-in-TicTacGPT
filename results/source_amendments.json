@@ -1,0 +1,40 @@
+[
+  {
+    "from": "d67aa5e7959ed3b37e92b65455745eb853051ac99650cef5b1160e79df0ec271",
+    "guard_changes": "train/runner/util now require this explicit hash-pair record to accept a non-training amendment. Original checkpoint provenance is retained.",
+    "reason": "Fix generated LaTeX escaping and enforce exact output-baseline identity before intervention selection; no model, loss, optimizer, data, budget or backend change.",
+    "recorded_at": "2026-12-10T23:06:25.713499+00:00",
+    "selection_leakage": "No primary discovery, development, or final intervention results have been inspected.",
+    "to": "b8c45fbde320f8bfbfb895aeea14bc7756d4e18c6f0ea04f72be5da7231d2c88",
+    "unchanged_training_files": {
+      "configs/main.yaml": "25c84a6285db3c1bfc762a4fd0c150b04d14b240d2bab340a1a0b4eb93c8c1c2",
+      "src/tictacgpt/data.py": "4f0ddeb56eeca788039e5510ec8709f35225c3bfa198cc1653c70dc85952fd26",
+      "src/tictacgpt/game.py": "8784f156249005846f2b2a83c53c13cbe564398df0698cc2a64cf82aa6fa11d7",
+      "src/tictacgpt/model.py": "4de2c73ec3b79da57fb76f766cd16653dd7182ec237849ecd100f29bce2f41b5",
+      "src/tictacgpt/runtime.py": "bc16d0dfc832fa4913ae0e1b1b77e44bbb5593142437b1e6f7b8ca4a3af13e54"
+    }
+  },
+  {
+    "from": "b8c45fbde320f8bfbfb895aeea14bc7756d4e18c6f0ea04f72be5da7231d2c88",
+    "reason": "Reporting-only performance fix: load compressed per-history arrays once before sorting failure cases, instead of decompressing the entire indices array for each sort key. The selected cases and all experiments are unchanged.",
+    "recorded_at": "2026-12-11T05:37:26.548601+00:00",
+    "selection_leakage": "All experimental selections and measurements were complete before this reporting-only change; no scientific code/configuration or selection was modified.",
+    "to": "b61b629977bce9ee4ab0ad556dcf7f85c5ebdfab5e235974bfdfef0bd37e15e8",
+    "unchanged_training_files": {
+      "configs/main.yaml": "25c84a6285db3c1bfc762a4fd0c150b04d14b240d2bab340a1a0b4eb93c8c1c2",
+      "src/tictacgpt/__init__.py": "e96de99d71e9cfbc2fa00ecee53539fc42cbca296e6c7c86183015e744ca1080",
+      "src/tictacgpt/__main__.py": "cf7390a2508a0fcad4777a4a629fc5212ab655cb45845975995f835676a834e3",
+      "src/tictacgpt/causal.py": "6bbce0cce75f082e1103189826764db7655f0f41ed072123c77b91c8c38c4941",
+      "src/tictacgpt/cli.py": "b867fdfa90206a08d91bfc9ce596f40405b322303135e6af902aa79132a11ff3",
+      "src/tictacgpt/data.py": "4f0ddeb56eeca788039e5510ec8709f35225c3bfa198cc1653c70dc85952fd26",
+      "src/tictacgpt/evaluate.py": "67dc04cd10b8cff2e98e5b1e37537f8528ce74f23f62080fc4fcae11c6f6e50c",
+      "src/tictacgpt/game.py": "8784f156249005846f2b2a83c53c13cbe564398df0698cc2a64cf82aa6fa11d7",
+      "src/tictacgpt/model.py": "4de2c73ec3b79da57fb76f766cd16653dd7182ec237849ecd100f29bce2f41b5",
+      "src/tictacgpt/runner.py": "9c16867f05eeb667eeb168738b2c7698dc6f495d0db6611fc6ae57a09cca4da8",
+      "src/tictacgpt/runtime.py": "bc16d0dfc832fa4913ae0e1b1b77e44bbb5593142437b1e6f7b8ca4a3af13e54",
+      "src/tictacgpt/train.py": "96367e264b2c82b347087628c1b72b833927ae976310ffeb043ec26c028b4db3",
+      "src/tictacgpt/util.py": "65a08c9ddec56272e100f6c145bad7dc8ec0a62f71fc2e2d6f336301afa73072"
+    },
+    "validation": "Final correctness tests are invalidated and will rerun before the report resumes; previous gate and stage manifest are archived in results/reporting_amendment_before."
+  }
+]

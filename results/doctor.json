@@ -1,0 +1,31 @@
+{
+  "chip": "Apple M1",
+  "cpu_threads": 4,
+  "created_at": "2026-12-10T23:00:29.561322+00:00",
+  "disk_free_bytes": 152934907904,
+  "executable": "/Users/aditya/Documents/TicTacGPT_Upgrade_1/.venv/bin/python",
+  "machine": "arm64",
+  "macos": "27.0",
+  "memory_bytes": "8589934592",
+  "mps_available": true,
+  "mps_built": true,
+  "mps_fallback": "unset",
+  "numpy": "2.4.6",
+  "operations": {
+    "cpu": {
+      "determinism_note": "strict deterministic algorithms",
+      "loss": 2.5725083351135254,
+      "passed": true,
+      "strict_determinism": true
+    },
+    "mps": {
+      "determinism_note": "MPS embedding backward lacks a deterministic implementation; seeded runs, strict algorithms disabled",
+      "loss": 2.5725080966949463,
+      "passed": true,
+      "strict_determinism": false
+    }
+  },
+  "platform": "macOS-27.0-arm64-arm-64bit",
+  "python": "3.11.18 (main, Dec  1 2026, 15:46:07) [Clang 23.1.3 ]",
+  "torch": "2.15.0"
+}

@@ -1,0 +1,168 @@
+{
+  "created_at": "2026-12-10T23:02:09.332789+00:00",
+  "history_independence": "by construction for exact reference policies only",
+  "policies": {
+    "continuation": {
+      "continuation_top1": {
+        "board_balanced": 1.0,
+        "history_weighted": 1.0
+      },
+      "kl": {
+        "board_balanced": 0.0,
+        "history_weighted": 0.0
+      },
+      "optimal_action": {
+        "board_balanced": 0.5570796460176991,
+        "history_weighted": 0.7476982678490254
+      },
+      "optimal_mass": {
+        "board_balanced": 0.5347886338927683,
+        "history_weighted": 0.7642048540501151
+      },
+      "role_1_greedy": {
+        "best_response_value": -1.0,
+        "random_opponent_wdl": [
+          0.4166666666666667,
+          0.23437500000000003,
+          0.3489583333333333
+        ]
+      },
+      "role_1_stochastic": {
+        "best_response_value": -0.952851090984133,
+        "random_opponent_wdl": [
+          0.4983791192771222,
+          0.15645488736060909,
+          0.3451659933622687
+        ]
+      },
+      "role_2_greedy": {
+        "best_response_value": -1.0,
+        "random_opponent_wdl": [
+          0.273015873015873,
+          0.38518518518518513,
+          0.34179894179894177
+        ]
+      },
+      "role_2_stochastic": {
+        "best_response_value": -0.9967847143383324,
+        "random_opponent_wdl": [
+          0.250742242000444,
+          0.1490209521671809,
+          0.6002368058323753
+        ]
+      },
+      "win_action": {
+        "board_balanced": 0.17387616624257846,
+        "history_weighted": 0.64375
+      }
+    },
+    "minimax": {
+      "continuation_top1": {
+        "board_balanced": 0.5342920353982301,
+        "history_weighted": 0.8642368155018353
+      },
+      "kl": {
+        "board_balanced": "Infinity",
+        "history_weighted": "Infinity"
+      },
+      "optimal_action": {
+        "board_balanced": 1.0,
+        "history_weighted": 1.0
+      },
+      "optimal_mass": {
+        "board_balanced": 1.0,
+        "history_weighted": 1.0
+      },
+      "role_1_greedy": {
+        "best_response_value": 0.0,
+        "random_opponent_wdl": [
+          0.9947916666666667,
+          0.005208333333333333,
+          0.0
+        ]
+      },
+      "role_1_stochastic": {
+        "best_response_value": 0.0,
+        "random_opponent_wdl": [
+          0.9678112139917694,
+          0.03218878600823044,
+          0.0
+        ]
+      },
+      "role_2_greedy": {
+        "best_response_value": 0.0,
+        "random_opponent_wdl": [
+          0.8063492063492064,
+          0.19365079365079366,
+          0.0
+        ]
+      },
+      "role_2_stochastic": {
+        "best_response_value": 0.0,
+        "random_opponent_wdl": [
+          0.7774838330393885,
+          0.22251616696061138,
+          0.0
+        ]
+      },
+      "win_action": {
+        "board_balanced": 0.833757421543681,
+        "history_weighted": 0.9697482638888889
+      }
+    },
+    "uniform_legal": {
+      "continuation_top1": {
+        "board_balanced": 0.6044247787610619,
+        "history_weighted": 0.9140912822530853
+      },
+      "kl": {
+        "board_balanced": 0.03832097978132064,
+        "history_weighted": 0.009090923851644105
+      },
+      "optimal_action": {
+        "board_balanced": 0.5865044247787611,
+        "history_weighted": 0.7818256450617075
+      },
+      "optimal_mass": {
+        "board_balanced": 0.5796502317741256,
+        "history_weighted": 0.7807227327490034
+      },
+      "role_1_greedy": {
+        "best_response_value": -1.0,
+        "random_opponent_wdl": [
+          0.78125,
+          0.04166666666666667,
+          0.17708333333333334
+        ]
+      },
+      "role_1_stochastic": {
+        "best_response_value": -0.9248677248677246,
+        "random_opponent_wdl": [
+          0.5849206349206348,
+          0.126984126984127,
+          0.28809523809523807
+        ]
+      },
+      "role_2_greedy": {
+        "best_response_value": -1.0,
+        "random_opponent_wdl": [
+          0.4402116402116401,
+          0.0380952380952381,
+          0.5216931216931218
+        ]
+      },
+      "role_2_stochastic": {
+        "best_response_value": -0.9947916666666665,
+        "random_opponent_wdl": [
+          0.28809523809523807,
+          0.12698412698412698,
+          0.584920634920635
+        ]
+      },
+      "win_action": {
+        "board_balanced": 0.4440203562340967,
+        "history_weighted": 0.7386501736111111
+      }
+    }
+  }
+}

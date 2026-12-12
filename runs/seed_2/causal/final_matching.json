@@ -1,0 +1,8115 @@
+{
+  "changed_features": [
+    {
+      "changed_squares": [
+        7,
+        8
+      ],
+      "donor_board": 66,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 64,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        5,
+        8
+      ],
+      "donor_board": 20,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        4,
+        8
+      ],
+      "source_board": 65,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        6,
+        7,
+        8
+      ],
+      "donor_board": 56,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 86,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        7
+      ],
+      "donor_board": 819,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        1,
+        7
+      ],
+      "source_board": 94,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        4,
+        6,
+        7,
+        8
+      ],
+      "donor_board": 424,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        2,
+        6
+      ],
+      "source_board": 154,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        2
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        6,
+        7,
+        8
+      ],
+      "donor_board": 134,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 168,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        7
+      ],
+      "donor_board": 122,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 213,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        5,
+        7
+      ],
+      "donor_board": 208,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 215,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        4,
+        6
+      ],
+      "donor_board": 108,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        4,
+        6
+      ],
+      "source_board": 221,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        6,
+        7
+      ],
+      "donor_board": 226,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 229,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        4,
+        6,
+        7,
+        8
+      ],
+      "donor_board": 2272,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        0,
+        8
+      ],
+      "source_board": 241,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        2
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        4,
+        5,
+        7,
+        8
+      ],
+      "donor_board": 2272,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        0,
+        8
+      ],
+      "source_board": 249,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        2,
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "donor_board": 424,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        2,
+        6
+      ],
+      "source_board": 251,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        1,
+        2
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        8
+      ],
+      "donor_board": 500,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        2,
+        8
+      ],
+      "source_board": 252,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        7
+      ],
+      "donor_board": 528,
+      "donor_minimax_X": -1,
+      "occupancy_changes": [],
+      "source_board": 272,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        5,
+        6
+      ],
+      "donor_board": 283,
+      "donor_minimax_X": -1,
+      "occupancy_changes": [],
+      "source_board": 293,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        5,
+        8
+      ],
+      "donor_board": 317,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 309,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        6
+      ],
+      "donor_board": 4151,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        0,
+        6
+      ],
+      "source_board": 311,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        7,
+        8
+      ],
+      "donor_board": 290,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        4,
+        8
+      ],
+      "source_board": 316,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        4,
+        6
+      ],
+      "donor_board": 424,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        3,
+        6
+      ],
+      "source_board": 324,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        4,
+        6
+      ],
+      "donor_board": 1690,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        1,
+        6
+      ],
+      "source_board": 332,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        5,
+        7,
+        8
+      ],
+      "donor_board": 317,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 340,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        5
+      ],
+      "donor_board": 401,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        3,
+        5
+      ],
+      "source_board": 341,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        3,
+        4
+      ],
+      "donor_board": 235,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        2,
+        3
+      ],
+      "source_board": 343,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        5,
+        8
+      ],
+      "donor_board": 381,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 369,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        8
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        6
+      ],
+      "donor_board": 1779,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        1,
+        6
+      ],
+      "source_board": 387,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        7
+      ],
+      "donor_board": 362,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        4,
+        7
+      ],
+      "source_board": 403,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        6,
+        8
+      ],
+      "donor_board": 424,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        6,
+        8
+      ],
+      "source_board": 428,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        4
+      ],
+      "donor_board": 658,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 429,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        2
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        3,
+        6
+      ],
+      "donor_board": 108,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        2,
+        6
+      ],
+      "source_board": 437,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        6
+      ]
+    },
+    {
+      "changed_squares": [
+        5,
+        7
+      ],
+      "donor_board": 444,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        5,
+        7
+      ],
+      "source_board": 454,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        6,
+        7
+      ],
+      "donor_board": 452,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 456,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        6
+      ],
+      "donor_board": 381,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 462,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        5,
+        7
+      ],
+      "donor_board": 452,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 463,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        5,
+        6
+      ],
+      "donor_board": 490,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        5,
+        6
+      ],
+      "source_board": 476,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "donor_board": 2661,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        0,
+        4
+      ],
+      "source_board": 477,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        2
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        6,
+        8
+      ],
+      "donor_board": 235,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        2,
+        8
+      ],
+      "source_board": 483,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        4,
+        7,
+        8
+      ],
+      "donor_board": 424,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 491,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        2,
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        3,
+        4
+      ],
+      "donor_board": 4226,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        0,
+        4
+      ],
+      "source_board": 497,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        2
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        3,
+        6,
+        7
+      ],
+      "donor_board": 658,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 498,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        7
+      ],
+      "donor_board": 471,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 501,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        6
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        2
+      ],
+      "donor_board": 3953,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        0,
+        2
+      ],
+      "source_board": 579,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        2,
+        4
+      ],
+      "donor_board": 823,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        1,
+        2
+      ],
+      "source_board": 581,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        7
+      ],
+      "donor_board": 528,
+      "donor_minimax_X": -1,
+      "occupancy_changes": [
+        3,
+        7
+      ],
+      "source_board": 602,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        6
+      ],
+      "donor_board": 366,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 604,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        6,
+        7
+      ],
+      "donor_board": 605,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 608,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        3,
+        5,
+        8
+      ],
+      "donor_board": 458,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 610,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        5
+      ],
+      "donor_board": 381,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 618,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        3
+      ],
+      "donor_board": 1227,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        1,
+        3
+      ],
+      "source_board": 625,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        4,
+        6
+      ],
+      "donor_board": 424,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        4,
+        6
+      ],
+      "source_board": 629,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        3,
+        4,
+        6
+      ],
+      "donor_board": 331,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        3,
+        6
+      ],
+      "source_board": 632,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        6
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        4
+      ],
+      "donor_board": 422,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 652,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        2,
+        6
+      ],
+      "donor_board": 859,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        1,
+        2
+      ],
+      "source_board": 655,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        4
+      ],
+      "donor_board": 702,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 664,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        5,
+        6
+      ],
+      "donor_board": 675,
+      "donor_minimax_X": -1,
+      "occupancy_changes": [
+        5,
+        6
+      ],
+      "source_board": 669,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        5,
+        7,
+        8
+      ],
+      "donor_board": 658,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 678,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        6
+      ],
+      "donor_board": 444,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 689,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        6,
+        7,
+        8
+      ],
+      "donor_board": 1452,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 741,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "donor_board": 331,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        1,
+        2
+      ],
+      "source_board": 770,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        8
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        6
+      ],
+      "donor_board": 809,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 776,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        4
+      ],
+      "donor_board": 1493,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 812,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        7,
+        8
+      ],
+      "donor_board": 844,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        7,
+        8
+      ],
+      "source_board": 843,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        2,
+        5
+      ],
+      "donor_board": 1754,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        2,
+        5
+      ],
+      "source_board": 849,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        8
+      ],
+      "donor_board": 868,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 851,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        8
+      ],
+      "donor_board": 887,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 855,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        4
+      ],
+      "donor_board": 1559,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 869,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        6,
+        7
+      ],
+      "donor_board": 916,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        6,
+        7
+      ],
+      "source_board": 921,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        6,
+        7
+      ],
+      "donor_board": 1392,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        2,
+        7
+      ],
+      "source_board": 923,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        5
+      ],
+      "donor_board": 859,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 950,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        5
+      ],
+      "donor_board": 283,
+      "donor_minimax_X": -1,
+      "occupancy_changes": [
+        1,
+        5
+      ],
+      "source_board": 996,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        3
+      ],
+      "donor_board": 366,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        1,
+        3
+      ],
+      "source_board": 998,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        6
+      ],
+      "donor_board": 1227,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 1012,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        4,
+        6
+      ],
+      "donor_board": 823,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        2,
+        4
+      ],
+      "source_board": 1016,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        3,
+        6
+      ],
+      "donor_board": 940,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        2,
+        3
+      ],
+      "source_board": 1019,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        5
+      ],
+      "donor_board": 1009,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        4,
+        5
+      ],
+      "source_board": 1035,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        5,
+        7,
+        8
+      ],
+      "donor_board": 1029,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 1049,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        8
+      ],
+      "donor_board": 823,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        2,
+        8
+      ],
+      "source_board": 1060,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        6
+      ],
+      "donor_board": 1029,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 1061,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        4
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        7
+      ],
+      "donor_board": 824,
+      "donor_minimax_X": -1,
+      "occupancy_changes": [
+        2,
+        7
+      ],
+      "source_board": 1062,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        5,
+        8
+      ],
+      "donor_board": 1070,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        5,
+        8
+      ],
+      "source_board": 1065,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        6
+      ],
+      "donor_board": 1114,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 1067,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        7
+      ],
+      "donor_board": 1776,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 1076,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        7
+      ],
+      "donor_board": 1105,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 1080,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        4
+      ],
+      "donor_board": 1143,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 1082,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        3,
+        4,
+        6
+      ],
+      "donor_board": 1419,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 1092,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        1,
+        8
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        6
+      ],
+      "donor_board": 1394,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 1128,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        1,
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        3
+      ],
+      "donor_board": 1765,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 1130,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        3
+      ],
+      "donor_board": 1770,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 1135,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        6
+      ],
+      "donor_board": 1077,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 1139,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        6,
+        8
+      ],
+      "donor_board": 1143,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        6,
+        8
+      ],
+      "source_board": 1147,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        6
+      ],
+      "donor_board": 1419,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 1153,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        1,
+        8
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        6
+      ],
+      "donor_board": 1186,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 1154,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        1,
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        7
+      ],
+      "donor_board": 500,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        1,
+        7
+      ],
+      "source_board": 1167,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        8
+      ],
+      "donor_board": 1143,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 1168,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        6
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        3,
+        4,
+        6
+      ],
+      "donor_board": 1784,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 1174,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        1,
+        6
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        7
+      ],
+      "donor_board": 1090,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 1179,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        1,
+        6
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "donor_board": 1337,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 1183,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        1,
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        4
+      ],
+      "donor_board": 1419,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 1185,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        7,
+        8
+      ],
+      "donor_board": 1207,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 1205,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        6
+      ]
+    },
+    {
+      "changed_squares": [
+        6,
+        7
+      ],
+      "donor_board": 1207,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 1210,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        5
+      ],
+      "donor_board": 1013,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 1220,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        4,
+        5,
+        6,
+        8
+      ],
+      "donor_board": 823,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        2,
+        6
+      ],
+      "source_board": 1247,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        4
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        3
+      ],
+      "donor_board": 959,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        2,
+        3
+      ],
+      "source_board": 1258,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        4,
+        5,
+        8
+      ],
+      "donor_board": 1021,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 1274,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        6,
+        7
+      ],
+      "donor_board": 1392,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        6,
+        7
+      ],
+      "source_board": 1304,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        5
+      ],
+      "donor_board": 1077,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 1310,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        2
+      ],
+      "donor_board": 1770,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 1316,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        5
+      ],
+      "donor_board": 1394,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 1318,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        7
+      ],
+      "donor_board": 1077,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 1322,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        5
+      ],
+      "donor_board": 1363,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 1339,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "donor_board": 1443,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 1344,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "donor_board": 1784,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 1352,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        1,
+        6
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "donor_board": 1754,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 1383,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        2,
+        3,
+        8
+      ],
+      "donor_board": 1754,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 1385,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        6,
+        8
+      ],
+      "donor_board": 1393,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 1398,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        1,
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        5,
+        8
+      ],
+      "donor_board": 1392,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 1400,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        8
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        5
+      ],
+      "donor_board": 1392,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        4,
+        5
+      ],
+      "source_board": 1408,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        8
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        5,
+        6,
+        8
+      ],
+      "donor_board": 1392,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        4,
+        5
+      ],
+      "source_board": 1412,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        1,
+        8
+      ]
+    },
+    {
+      "changed_squares": [
+        6,
+        8
+      ],
+      "donor_board": 1419,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 1423,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "donor_board": 1824,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 1426,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        1,
+        8
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        5,
+        8
+      ],
+      "donor_board": 1392,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        4,
+        8
+      ],
+      "source_board": 1428,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        8
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        5,
+        8
+      ],
+      "donor_board": 1392,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        4,
+        5
+      ],
+      "source_board": 1433,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        8
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        5
+      ],
+      "donor_board": 756,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 1458,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        2,
+        6
+      ],
+      "donor_board": 1224,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        2,
+        6
+      ],
+      "source_board": 1468,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        8
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        4,
+        5,
+        8
+      ],
+      "donor_board": 823,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 1491,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        3,
+        4
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        4,
+        7
+      ],
+      "donor_board": 756,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        4,
+        7
+      ],
+      "source_board": 1497,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        6,
+        8
+      ],
+      "donor_board": 1513,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        6,
+        8
+      ],
+      "source_board": 1510,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        6
+      ],
+      "donor_board": 1493,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 1514,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        8
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        3
+      ],
+      "donor_board": 907,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 1527,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        3,
+        4,
+        6
+      ],
+      "donor_board": 973,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 1566,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        1,
+        6
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        5
+      ],
+      "donor_board": 1513,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        3,
+        5
+      ],
+      "source_board": 1589,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        8
+      ],
+      "donor_board": 1559,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 1590,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        8
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        4,
+        6,
+        7
+      ],
+      "donor_board": 862,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 1609,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        1,
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        2,
+        8
+      ],
+      "donor_board": 1380,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        2,
+        8
+      ],
+      "source_board": 1612,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        8
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        4,
+        7
+      ],
+      "donor_board": 907,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        4,
+        7
+      ],
+      "source_board": 1627,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        4,
+        7,
+        8
+      ],
+      "donor_board": 948,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 1650,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        3,
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        2
+      ],
+      "donor_board": 1207,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 1663,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        5,
+        7
+      ],
+      "donor_board": 1680,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 1670,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        5,
+        7
+      ],
+      "donor_board": 1684,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 1673,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        6
+      ],
+      "donor_board": 1902,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 1675,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        4,
+        5,
+        7,
+        8
+      ],
+      "donor_board": 3564,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        0,
+        8
+      ],
+      "source_board": 1702,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        4,
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        3
+      ],
+      "donor_board": 1114,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 1749,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        7,
+        8
+      ],
+      "donor_board": 1754,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 1755,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        6
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "donor_board": 1392,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 1761,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        6
+      ],
+      "donor_board": 1077,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 1774,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        7
+      ],
+      "donor_board": 1754,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        4,
+        7
+      ],
+      "source_board": 1783,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        6
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        7,
+        8
+      ],
+      "donor_board": 1754,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        4,
+        8
+      ],
+      "source_board": 1785,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        6
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        6
+      ],
+      "donor_board": 1784,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 1809,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        7,
+        8
+      ],
+      "donor_board": 1754,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        4,
+        7
+      ],
+      "source_board": 1811,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        6
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "donor_board": 1419,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 1818,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        1,
+        8
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        6,
+        8
+      ],
+      "donor_board": 1751,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        6,
+        8
+      ],
+      "source_board": 1833,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        6
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        5
+      ],
+      "donor_board": 1776,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 1851,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        4,
+        5
+      ],
+      "donor_board": 1765,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        4,
+        5
+      ],
+      "source_board": 1857,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        4
+      ],
+      "donor_board": 1822,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 1877,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        6
+      ],
+      "donor_board": 3700,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        0,
+        6
+      ],
+      "source_board": 1887,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        2
+      ],
+      "donor_board": 3476,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        0,
+        2
+      ],
+      "source_board": 1891,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        5,
+        7
+      ],
+      "donor_board": 1902,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        5,
+        7
+      ],
+      "source_board": 1897,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        5
+      ],
+      "donor_board": 1684,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 1904,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        5,
+        6
+      ],
+      "donor_board": 1494,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        2,
+        5
+      ],
+      "source_board": 1913,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        5
+      ],
+      "donor_board": 1710,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 1918,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        2,
+        4,
+        5,
+        8
+      ],
+      "donor_board": 3564,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        0,
+        8
+      ],
+      "source_board": 1920,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        4
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "donor_board": 823,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        2,
+        6
+      ],
+      "source_board": 1921,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        1,
+        4
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        7
+      ],
+      "donor_board": 1490,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        2,
+        7
+      ],
+      "source_board": 1922,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "donor_board": 3500,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        0,
+        4
+      ],
+      "source_board": 1923,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        4
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        1,
+        4
+      ],
+      "donor_board": 4966,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        0,
+        4
+      ],
+      "source_board": 1925,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        4
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        2,
+        5,
+        6
+      ],
+      "donor_board": 1029,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 1926,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        5
+      ],
+      "donor_board": 1547,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        2,
+        5
+      ],
+      "source_board": 1940,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        5,
+        6
+      ],
+      "donor_board": 1754,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        5,
+        6
+      ],
+      "source_board": 1950,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        3,
+        6,
+        8
+      ],
+      "donor_board": 1392,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 1957,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        8
+      ],
+      "donor_board": 1762,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 1959,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        1,
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        6
+      ],
+      "donor_board": 1776,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 1962,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        1,
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        7
+      ],
+      "donor_board": 1324,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 1966,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        8
+      ],
+      "donor_board": 1559,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        2,
+        8
+      ],
+      "source_board": 1969,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        6
+      ],
+      "donor_board": 1784,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 1971,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        1,
+        6
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        4,
+        7,
+        8
+      ],
+      "donor_board": 1754,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        4,
+        7
+      ],
+      "source_board": 1974,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        1,
+        6
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        8
+      ],
+      "donor_board": 1784,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 1976,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        4
+      ],
+      "donor_board": 1829,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 1989,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        1,
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        5
+      ],
+      "donor_board": 1372,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 2001,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        1,
+        8
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        7
+      ],
+      "donor_board": 1394,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 2008,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        4
+      ],
+      "donor_board": 1441,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 2019,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        1
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        7
+      ],
+      "donor_board": 3904,
+      "donor_minimax_X": -1,
+      "occupancy_changes": [],
+      "source_board": 2035,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        5,
+        8
+      ],
+      "donor_board": 20,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        0,
+        8
+      ],
+      "source_board": 2053,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        4
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        8
+      ],
+      "donor_board": 3289,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        1,
+        8
+      ],
+      "source_board": 2067,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        8
+      ],
+      "donor_board": 2246,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        3,
+        8
+      ],
+      "source_board": 2073,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        2,
+        4,
+        8
+      ],
+      "donor_board": 4137,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        2,
+        4
+      ],
+      "source_board": 2082,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        2
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        4,
+        8
+      ],
+      "donor_board": 3286,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        1,
+        8
+      ],
+      "source_board": 2095,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        7
+      ],
+      "donor_board": 2044,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        4,
+        7
+      ],
+      "source_board": 2105,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        7
+      ],
+      "donor_board": 2077,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 2114,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        4
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        6
+      ],
+      "donor_board": 2206,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 2128,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        8
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        7
+      ],
+      "donor_board": 2048,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        3,
+        7
+      ],
+      "source_board": 2132,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        7,
+        8
+      ],
+      "donor_board": 2135,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 2133,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        8
+      ],
+      "donor_board": 2609,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        2,
+        8
+      ],
+      "source_board": 2143,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        6
+      ],
+      "donor_board": 2229,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 2145,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        7,
+        8
+      ],
+      "donor_board": 147,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        0,
+        7
+      ],
+      "source_board": 2147,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        2
+      ],
+      "donor_board": 401,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        0,
+        2
+      ],
+      "source_board": 2159,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        4,
+        5
+      ],
+      "donor_board": 152,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        0,
+        5
+      ],
+      "source_board": 2164,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        4,
+        6,
+        7
+      ],
+      "donor_board": 2229,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 2165,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        8
+      ],
+      "donor_board": 2123,
+      "donor_minimax_X": -1,
+      "occupancy_changes": [],
+      "source_board": 2198,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        7
+      ],
+      "donor_board": 2135,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 2216,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        5,
+        8
+      ],
+      "donor_board": 2206,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 2218,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        6,
+        7
+      ],
+      "donor_board": 2199,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        4,
+        6
+      ],
+      "source_board": 2226,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        5,
+        8
+      ],
+      "donor_board": 2272,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        5,
+        8
+      ],
+      "source_board": 2230,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        4,
+        5
+      ],
+      "donor_board": 2667,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        2,
+        4
+      ],
+      "source_board": 2247,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        2
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        5,
+        7,
+        8
+      ],
+      "donor_board": 4093,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 2250,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "donor_board": 2272,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 2253,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        2,
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        6,
+        8
+      ],
+      "donor_board": 2272,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        6,
+        8
+      ],
+      "source_board": 2268,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        4
+      ],
+      "donor_board": 4093,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 2273,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        2
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        7,
+        8
+      ],
+      "donor_board": 290,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        0,
+        8
+      ],
+      "source_board": 2296,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        2
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        5
+      ],
+      "donor_board": 2311,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 2333,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        2
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        4,
+        7
+      ],
+      "donor_board": 4137,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        4,
+        7
+      ],
+      "source_board": 2351,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        2
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        4,
+        8
+      ],
+      "donor_board": 4137,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        4,
+        8
+      ],
+      "source_board": 2352,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        2
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        4
+      ],
+      "donor_board": 2432,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 2372,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        2
+      ]
+    },
+    {
+      "changed_squares": [
+        5,
+        7
+      ],
+      "donor_board": 2386,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 2380,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        2,
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        7
+      ],
+      "donor_board": 2478,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 2382,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        2,
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        3,
+        6
+      ],
+      "donor_board": 366,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        0,
+        6
+      ],
+      "source_board": 2399,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        2
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        3
+      ],
+      "donor_board": 4216,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 2419,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        5
+      ],
+      "donor_board": 2667,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 2421,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        2
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        5
+      ],
+      "donor_board": 2669,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 2423,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        5,
+        7
+      ],
+      "donor_board": 2661,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        5,
+        7
+      ],
+      "source_board": 2424,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        2,
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        1,
+        3,
+        6
+      ],
+      "donor_board": 1077,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        0,
+        1
+      ],
+      "source_board": 2427,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        3,
+        7
+      ],
+      "donor_board": 4137,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        3,
+        7
+      ],
+      "source_board": 2428,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        2,
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        3
+      ],
+      "donor_board": 4226,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 2429,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        2
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        4,
+        6
+      ],
+      "donor_board": 2661,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        4,
+        6
+      ],
+      "source_board": 2458,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        2
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        4,
+        7
+      ],
+      "donor_board": 2661,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        4,
+        7
+      ],
+      "source_board": 2461,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        2
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        6
+      ],
+      "donor_board": 4352,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 2511,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        5
+      ],
+      "donor_board": 4345,
+      "donor_minimax_X": -1,
+      "occupancy_changes": [],
+      "source_board": 2512,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        2
+      ],
+      "donor_board": 4137,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 2520,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        4,
+        6,
+        8
+      ],
+      "donor_board": 4352,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        4,
+        6
+      ],
+      "source_board": 2535,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        4
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        1,
+        4,
+        6
+      ],
+      "donor_board": 4966,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        1,
+        4
+      ],
+      "source_board": 2540,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        4,
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "donor_board": 4226,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        3,
+        4
+      ],
+      "source_board": 2550,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        2,
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        5
+      ],
+      "donor_board": 2514,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        4,
+        5
+      ],
+      "source_board": 2554,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        4,
+        5
+      ],
+      "donor_board": 4352,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        4,
+        5
+      ],
+      "source_board": 2559,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        4
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        4,
+        8
+      ],
+      "donor_board": 2692,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        3,
+        8
+      ],
+      "source_board": 2562,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        4,
+        8
+      ],
+      "donor_board": 4352,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        4,
+        8
+      ],
+      "source_board": 2569,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        4
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        3
+      ],
+      "donor_board": 3009,
+      "donor_minimax_X": -1,
+      "occupancy_changes": [
+        1,
+        3
+      ],
+      "source_board": 2578,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        6
+      ],
+      "donor_board": 2660,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 2586,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        6
+      ],
+      "donor_board": 2669,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 2593,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        2,
+        5,
+        7
+      ],
+      "donor_board": 4226,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 2596,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        4
+      ],
+      "donor_board": 2179,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        2,
+        4
+      ],
+      "source_board": 2600,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        2,
+        4
+      ],
+      "donor_board": 3577,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        1,
+        4
+      ],
+      "source_board": 2613,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        6
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        2
+      ],
+      "donor_board": 4249,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 2627,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        4
+      ],
+      "donor_board": 3790,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        1,
+        4
+      ],
+      "source_board": 2630,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        7
+      ],
+      "donor_board": 2609,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 2631,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        4,
+        7,
+        8
+      ],
+      "donor_board": 2694,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 2643,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        2,
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        5,
+        8
+      ],
+      "donor_board": 3160,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        1,
+        5
+      ],
+      "source_board": 2678,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        5,
+        8
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        6
+      ],
+      "donor_board": 2661,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        4,
+        6
+      ],
+      "source_board": 2684,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        2
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        4,
+        8
+      ],
+      "donor_board": 3160,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        1,
+        4
+      ],
+      "source_board": 2711,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        8
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        6
+      ],
+      "donor_board": 3218,
+      "donor_minimax_X": -1,
+      "occupancy_changes": [
+        1,
+        6
+      ],
+      "source_board": 2712,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        8
+      ],
+      "donor_board": 2694,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 2716,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        5
+      ],
+      "donor_board": 2038,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        1,
+        5
+      ],
+      "source_board": 2725,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        3
+      ],
+      "donor_board": 2123,
+      "donor_minimax_X": -1,
+      "occupancy_changes": [
+        1,
+        3
+      ],
+      "source_board": 2728,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        5,
+        8
+      ],
+      "donor_board": 2740,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 2732,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        6
+      ],
+      "donor_board": 2776,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        4,
+        6
+      ],
+      "source_board": 2734,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        5,
+        8
+      ],
+      "donor_board": 782,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        0,
+        5
+      ],
+      "source_board": 2749,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        6,
+        8
+      ],
+      "donor_board": 2757,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        6,
+        8
+      ],
+      "source_board": 2753,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        4
+      ],
+      "donor_board": 2848,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        3,
+        4
+      ],
+      "source_board": 2771,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        5
+      ],
+      "donor_board": 2757,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 2779,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        6
+      ],
+      "donor_board": 819,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        0,
+        6
+      ],
+      "source_board": 2784,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        6
+      ],
+      "donor_board": 2757,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 2789,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        4
+      ]
+    },
+    {
+      "changed_squares": [
+        5,
+        7
+      ],
+      "donor_board": 2778,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 2791,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        3,
+        4
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        4,
+        5,
+        8
+      ],
+      "donor_board": 3294,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 2796,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        3,
+        4
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        8
+      ],
+      "donor_board": 4587,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 2803,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        3,
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        8
+      ],
+      "donor_board": 2831,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 2810,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        3,
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        8
+      ],
+      "donor_board": 4617,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 2811,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        3,
+        8
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        4,
+        6,
+        7
+      ],
+      "donor_board": 2877,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 2820,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        4,
+        5,
+        8
+      ],
+      "donor_board": 4617,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 2824,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        3,
+        8
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        3,
+        4,
+        5
+      ],
+      "donor_board": 4690,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 2830,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        3,
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        4
+      ],
+      "donor_board": 4617,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 2835,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        8
+      ],
+      "donor_board": 4652,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 2840,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        4,
+        8
+      ],
+      "donor_board": 973,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        0,
+        4
+      ],
+      "source_board": 2846,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        7
+      ],
+      "donor_board": 3426,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 2854,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        5
+      ],
+      "donor_board": 3423,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 2861,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        5
+      ],
+      "donor_board": 3424,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 2862,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        5,
+        8
+      ],
+      "donor_board": 2855,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 2870,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        7
+      ],
+      "donor_board": 2913,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 2883,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        6
+      ],
+      "donor_board": 973,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        0,
+        6
+      ],
+      "source_board": 2902,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        7
+      ],
+      "donor_board": 972,
+      "donor_minimax_X": -1,
+      "occupancy_changes": [
+        0,
+        7
+      ],
+      "source_board": 2904,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        8
+      ],
+      "donor_board": 2877,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 2907,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        6
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        2
+      ],
+      "donor_board": 3484,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 3010,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        6
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        2
+      ],
+      "donor_board": 3492,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 3018,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        2
+      ],
+      "donor_board": 3499,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 3025,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        5,
+        6,
+        7
+      ],
+      "donor_board": 4966,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 3040,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        4,
+        6
+      ],
+      "donor_board": 3160,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        3,
+        4
+      ],
+      "source_board": 3047,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        8
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        6
+      ],
+      "donor_board": 4992,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 3053,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        2
+      ],
+      "donor_board": 3530,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 3055,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        4,
+        7
+      ],
+      "donor_board": 1237,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        0,
+        7
+      ],
+      "source_board": 3065,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "donor_board": 3530,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 3076,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        5
+      ],
+      "donor_board": 3785,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 3092,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        4,
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        6
+      ],
+      "donor_board": 5036,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 3107,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5,
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        2
+      ],
+      "donor_board": 4829,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 3116,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5,
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        8
+      ],
+      "donor_board": 5056,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 3119,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        6,
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        4,
+        7,
+        8
+      ],
+      "donor_board": 5056,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 3131,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        6,
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        4
+      ],
+      "donor_board": 5056,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 3133,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "donor_board": 3601,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 3139,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        3,
+        7,
+        8
+      ],
+      "donor_board": 5021,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 3157,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        6,
+        8
+      ],
+      "donor_board": 3160,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 3164,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        2
+      ],
+      "donor_board": 3659,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 3177,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "donor_board": 3476,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        2,
+        6
+      ],
+      "source_board": 3209,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        8,
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        2,
+        5,
+        6
+      ],
+      "donor_board": 3685,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 3212,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        3,
+        4,
+        7
+      ],
+      "donor_board": 5056,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 3219,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        6,
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        1
+      ],
+      "donor_board": 4478,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 3250,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        5
+      ],
+      "donor_board": 2740,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 3258,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        6,
+        7
+      ],
+      "donor_board": 3265,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 3261,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        4
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        1,
+        2
+      ],
+      "donor_board": 1227,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        0,
+        2
+      ],
+      "source_board": 3270,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        4
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        6,
+        7
+      ],
+      "donor_board": 3265,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        4,
+        6
+      ],
+      "source_board": 3290,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        4
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        7
+      ],
+      "donor_board": 3265,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        4,
+        7
+      ],
+      "source_board": 3293,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        4
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        4,
+        5
+      ],
+      "donor_board": 3423,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        3,
+        4
+      ],
+      "source_board": 3297,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        6,
+        7
+      ],
+      "donor_board": 3265,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        4,
+        7
+      ],
+      "source_board": 3323,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        4
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        8
+      ],
+      "donor_board": 3294,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 3328,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        8
+      ],
+      "donor_board": 3564,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        2,
+        8
+      ],
+      "source_board": 3329,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        8
+      ],
+      "donor_board": 5182,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 3334,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        7
+      ],
+      "donor_board": 3415,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 3336,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        7
+      ],
+      "donor_board": 3416,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 3337,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        1,
+        5,
+        8
+      ],
+      "donor_board": 4593,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 3350,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        5
+      ],
+      "donor_board": 3426,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 3357,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "donor_board": 3700,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        2,
+        6
+      ],
+      "source_board": 3372,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        6,
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        5
+      ],
+      "donor_board": 3400,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 3379,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "donor_board": 4617,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 3404,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        3,
+        8
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        2
+      ],
+      "donor_board": 1824,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        0,
+        2
+      ],
+      "source_board": 3408,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        8
+      ],
+      "donor_board": 2855,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 3432,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        7,
+        8
+      ],
+      "donor_board": 3484,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 3486,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        6,
+        7
+      ],
+      "donor_board": 3492,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 3488,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        5,
+        6,
+        7
+      ],
+      "donor_board": 3500,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        5,
+        7
+      ],
+      "source_board": 3489,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        4,
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        7,
+        8
+      ],
+      "donor_board": 3577,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        3,
+        7
+      ],
+      "source_board": 3494,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        5,
+        6
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        1,
+        3,
+        6
+      ],
+      "donor_board": 1077,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        0,
+        3
+      ],
+      "source_board": 3513,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        5,
+        7,
+        8
+      ],
+      "donor_board": 5315,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 3526,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        7,
+        8
+      ],
+      "donor_board": 3564,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        7,
+        8
+      ],
+      "source_board": 3531,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        5,
+        6
+      ],
+      "donor_board": 3500,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        4,
+        5
+      ],
+      "source_board": 3547,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        4
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        4,
+        8
+      ],
+      "donor_board": 3577,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        3,
+        4
+      ],
+      "source_board": 3550,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        6
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        3
+      ],
+      "donor_board": 3403,
+      "donor_minimax_X": -1,
+      "occupancy_changes": [
+        2,
+        3
+      ],
+      "source_board": 3559,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        4
+      ],
+      "donor_board": 5315,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 3565,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        4
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        4,
+        8
+      ],
+      "donor_board": 1824,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        0,
+        4
+      ],
+      "source_board": 3586,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        7,
+        8
+      ],
+      "donor_board": 3587,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 3589,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        3,
+        6,
+        7
+      ],
+      "donor_board": 3877,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 3599,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        5
+      ],
+      "donor_board": 1815,
+      "donor_minimax_X": -1,
+      "occupancy_changes": [
+        0,
+        5
+      ],
+      "source_board": 3611,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        8
+      ],
+      "donor_board": 3601,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 3627,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        8
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        5,
+        7,
+        8
+      ],
+      "donor_board": 1848,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        0,
+        5
+      ],
+      "source_board": 3645,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        6,
+        7
+      ],
+      "donor_board": 3659,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 3655,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        4,
+        6
+      ],
+      "donor_board": 3476,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        2,
+        4
+      ],
+      "source_board": 3657,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        8
+      ],
+      "donor_board": 3587,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 3663,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        5,
+        7,
+        8
+      ],
+      "donor_board": 1848,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        0,
+        7
+      ],
+      "source_board": 3665,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        5,
+        6
+      ],
+      "donor_board": 3659,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 3666,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        6,
+        7
+      ],
+      "donor_board": 3700,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        6,
+        7
+      ],
+      "source_board": 3677,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        4
+      ],
+      "donor_board": 3877,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 3704,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        6
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        6
+      ],
+      "donor_board": 3685,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 3712,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        8
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        8
+      ],
+      "donor_board": 3009,
+      "donor_minimax_X": -1,
+      "occupancy_changes": [],
+      "source_board": 3721,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        1,
+        5
+      ],
+      "donor_board": 4352,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        1,
+        5
+      ],
+      "source_board": 3728,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        4,
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        1
+      ],
+      "donor_board": 4966,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 3738,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        4
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        4,
+        5,
+        7
+      ],
+      "donor_board": 3564,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 3761,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        4,
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        8
+      ],
+      "donor_board": 3577,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 3797,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        3
+      ],
+      "donor_board": 3659,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 3809,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        4,
+        6
+      ],
+      "donor_board": 3700,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        4,
+        6
+      ],
+      "source_board": 3862,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        4,
+        5
+      ],
+      "donor_board": 3476,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        2,
+        5
+      ],
+      "source_board": 3875,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        4,
+        6,
+        7
+      ],
+      "donor_board": 3234,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 3888,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        8
+      ],
+      "donor_board": 2038,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 3909,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        7,
+        8
+      ],
+      "donor_board": 3914,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 3912,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        5,
+        7
+      ],
+      "donor_board": 3904,
+      "donor_minimax_X": -1,
+      "occupancy_changes": [
+        5,
+        7
+      ],
+      "source_board": 3915,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        8
+      ],
+      "donor_board": 2048,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 3918,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        4,
+        5,
+        8
+      ],
+      "donor_board": 2093,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        5,
+        8
+      ],
+      "source_board": 3943,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        4
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        5
+      ],
+      "donor_board": 3953,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 3966,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        8
+      ],
+      "donor_board": 4053,
+      "donor_minimax_X": -1,
+      "occupancy_changes": [
+        3,
+        8
+      ],
+      "source_board": 3968,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        3
+      ],
+      "donor_board": 2206,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 3988,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        3,
+        5,
+        6
+      ],
+      "donor_board": 2217,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 3991,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        4,
+        6,
+        7
+      ],
+      "donor_board": 4093,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 4057,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        5
+      ],
+      "donor_board": 4652,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        1,
+        5
+      ],
+      "source_board": 4066,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        4,
+        8
+      ],
+      "donor_board": 2272,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        4,
+        8
+      ],
+      "source_board": 4073,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        2
+      ],
+      "donor_board": 702,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        0,
+        2
+      ],
+      "source_board": 4077,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        1,
+        4
+      ],
+      "donor_board": 973,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        0,
+        1
+      ],
+      "source_board": 4082,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        1,
+        8
+      ],
+      "donor_board": 946,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        0,
+        1
+      ],
+      "source_board": 4085,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        4
+      ],
+      "donor_board": 2266,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 4086,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        5,
+        8
+      ],
+      "donor_board": 4131,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 4119,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        5
+      ],
+      "donor_board": 4724,
+      "donor_minimax_X": -1,
+      "occupancy_changes": [
+        1,
+        5
+      ],
+      "source_board": 4125,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        1,
+        4
+      ],
+      "donor_board": 3500,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        1,
+        4
+      ],
+      "source_board": 4155,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        4
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        8
+      ],
+      "donor_board": 4137,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        4,
+        8
+      ],
+      "source_board": 4168,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        2
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        4
+      ],
+      "donor_board": 4288,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        3,
+        4
+      ],
+      "source_board": 4175,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        3,
+        4
+      ],
+      "donor_board": 4391,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        3,
+        4
+      ],
+      "source_board": 4177,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        6
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        7
+      ],
+      "donor_board": 4151,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 4181,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        4
+      ],
+      "donor_board": 5280,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        1,
+        4
+      ],
+      "source_board": 4183,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        8
+      ],
+      "donor_board": 4798,
+      "donor_minimax_X": -1,
+      "occupancy_changes": [
+        1,
+        8
+      ],
+      "source_board": 4189,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        4,
+        6
+      ],
+      "donor_board": 4748,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        1,
+        4
+      ],
+      "source_board": 4190,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        8
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        8
+      ],
+      "donor_board": 4391,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 4200,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        5,
+        8
+      ],
+      "donor_board": 4216,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 4206,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        2,
+        3,
+        7
+      ],
+      "donor_board": 2667,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 4208,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "donor_board": 5021,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        1,
+        4
+      ],
+      "source_board": 4230,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        6,
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        4,
+        6,
+        8
+      ],
+      "donor_board": 4391,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        4,
+        8
+      ],
+      "source_board": 4235,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        6
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        4,
+        6
+      ],
+      "donor_board": 4391,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        4,
+        6
+      ],
+      "source_board": 4256,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        6
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        5,
+        6
+      ],
+      "donor_board": 4240,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        5,
+        6
+      ],
+      "source_board": 4257,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "donor_board": 4249,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 4268,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        2,
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        6
+      ],
+      "donor_board": 4249,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 4279,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        3
+      ],
+      "donor_board": 4387,
+      "donor_minimax_X": -1,
+      "occupancy_changes": [],
+      "source_board": 4286,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        2
+      ],
+      "donor_board": 2661,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 4289,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        4
+      ],
+      "donor_board": 510,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        0,
+        4
+      ],
+      "source_board": 4294,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        3,
+        6
+      ],
+      "donor_board": 4748,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        1,
+        3
+      ],
+      "source_board": 4303,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        5,
+        8
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        2,
+        4,
+        5
+      ],
+      "donor_board": 2667,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        4,
+        5
+      ],
+      "source_board": 4309,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        2,
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        2
+      ],
+      "donor_board": 2694,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 4318,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        5,
+        7
+      ],
+      "donor_board": 4345,
+      "donor_minimax_X": -1,
+      "occupancy_changes": [
+        5,
+        7
+      ],
+      "source_board": 4341,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        7
+      ],
+      "donor_board": 4387,
+      "donor_minimax_X": -1,
+      "occupancy_changes": [
+        3,
+        7
+      ],
+      "source_board": 4343,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        4,
+        7,
+        8
+      ],
+      "donor_board": 2552,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        7,
+        8
+      ],
+      "source_board": 4355,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        2
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        3,
+        4
+      ],
+      "donor_board": 2661,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        3,
+        4
+      ],
+      "source_board": 4360,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        2
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        4,
+        5
+      ],
+      "donor_board": 4137,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        4,
+        5
+      ],
+      "source_board": 4362,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        2
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        8
+      ],
+      "donor_board": 4352,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        4,
+        8
+      ],
+      "source_board": 4371,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        4
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        6,
+        7
+      ],
+      "donor_board": 4352,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        4,
+        7
+      ],
+      "source_board": 4373,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        4
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        5
+      ],
+      "donor_board": 4216,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 4394,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        2
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        3,
+        7,
+        8
+      ],
+      "donor_board": 2667,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 4397,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        3
+      ],
+      "donor_board": 2669,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 4398,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        2
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        5,
+        6,
+        7
+      ],
+      "donor_board": 4226,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 4401,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        6
+      ],
+      "donor_board": 4391,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        4,
+        6
+      ],
+      "source_board": 4414,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        6
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        7,
+        8
+      ],
+      "donor_board": 4391,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        4,
+        7
+      ],
+      "source_board": 4416,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        6
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        6
+      ],
+      "donor_board": 4249,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 4435,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        2,
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        3,
+        4,
+        8
+      ],
+      "donor_board": 2694,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 4445,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        2,
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        4,
+        5,
+        6
+      ],
+      "donor_board": 4249,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 4448,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        2,
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        8
+      ],
+      "donor_board": 2694,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 4462,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        2,
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        7,
+        8
+      ],
+      "donor_board": 4478,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 4476,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        6,
+        7
+      ],
+      "donor_board": 4478,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 4481,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        4
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        1,
+        5,
+        6
+      ],
+      "donor_board": 3265,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 4501,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        1,
+        5,
+        8
+      ],
+      "donor_board": 3265,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 4503,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        4,
+        6,
+        8
+      ],
+      "donor_board": 4593,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        3,
+        4
+      ],
+      "source_board": 4530,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        3,
+        8
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        4
+      ],
+      "donor_board": 4593,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        3,
+        4
+      ],
+      "source_board": 4534,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        8
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        1,
+        4,
+        8
+      ],
+      "donor_board": 3294,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 4556,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        3,
+        4
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        4,
+        6
+      ],
+      "donor_board": 4593,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        3,
+        4
+      ],
+      "source_board": 4558,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        8
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        3
+      ],
+      "donor_board": 2844,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 4566,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        3
+      ],
+      "donor_board": 2855,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 4577,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        5,
+        6,
+        8
+      ],
+      "donor_board": 4587,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        6,
+        8
+      ],
+      "source_board": 4581,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        6,
+        8
+      ],
+      "donor_board": 4595,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 4590,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        3,
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        3,
+        4,
+        6,
+        8
+      ],
+      "donor_board": 973,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        0,
+        8
+      ],
+      "source_board": 4603,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        6
+      ]
+    },
+    {
+      "changed_squares": [
+        6,
+        8
+      ],
+      "donor_board": 4617,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 4613,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        3,
+        4,
+        6
+      ],
+      "donor_board": 2878,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 4625,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        1
+      ],
+      "donor_board": 3424,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 4662,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        5
+      ],
+      "donor_board": 4587,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 4665,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        7
+      ],
+      "donor_board": 2855,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 4668,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        6
+      ],
+      "donor_board": 4593,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 4674,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        8
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        5
+      ],
+      "donor_board": 956,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        0,
+        5
+      ],
+      "source_board": 4678,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        4
+      ],
+      "donor_board": 4635,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 4691,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        1,
+        4,
+        7
+      ],
+      "donor_board": 3479,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 4694,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        4,
+        6
+      ],
+      "donor_board": 4593,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        4,
+        6
+      ],
+      "source_board": 4697,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        8
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "donor_board": 3476,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 4699,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        3,
+        8
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        1
+      ],
+      "donor_board": 3484,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 4718,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        1
+      ],
+      "donor_board": 3492,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 4726,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        4
+      ]
+    },
+    {
+      "changed_squares": [
+        6,
+        8
+      ],
+      "donor_board": 4748,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 4744,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        5,
+        6,
+        7
+      ],
+      "donor_board": 4966,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 4749,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        4,
+        5,
+        8
+      ],
+      "donor_board": 4748,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        4,
+        5
+      ],
+      "source_board": 4756,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        8
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        6
+      ],
+      "donor_board": 4992,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 4762,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        4,
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        4,
+        7
+      ],
+      "donor_board": 4510,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        2,
+        7
+      ],
+      "source_board": 4780,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        4
+      ],
+      "donor_board": 4992,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 4791,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        4,
+        6,
+        7
+      ],
+      "donor_board": 4992,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 4795,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        4,
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        4,
+        5,
+        7
+      ],
+      "donor_board": 4992,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 4802,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        4,
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        1
+      ],
+      "donor_board": 3572,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 4806,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        8
+      ],
+      "donor_board": 5034,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 4815,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5,
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        1
+      ],
+      "donor_board": 3587,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 4821,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        8
+      ],
+      "donor_board": 5056,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 4832,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "donor_board": 3670,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 4845,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "donor_board": 3685,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 4858,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        3,
+        7,
+        8
+      ],
+      "donor_board": 5021,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 4877,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        2
+      ],
+      "donor_board": 3169,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 4888,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5,
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        1
+      ],
+      "donor_board": 3670,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 4905,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        1,
+        3,
+        4,
+        8
+      ],
+      "donor_board": 1824,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        0,
+        8
+      ],
+      "source_board": 4920,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        7,
+        8
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        1,
+        3,
+        8
+      ],
+      "donor_board": 3601,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 4921,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        3
+      ],
+      "donor_board": 5394,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 4930,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        6,
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        1,
+        2,
+        7
+      ],
+      "donor_board": 3485,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 4950,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        2,
+        4,
+        6,
+        8
+      ],
+      "donor_board": 4748,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        4,
+        8
+      ],
+      "source_board": 5000,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        8
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "donor_board": 5315,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 5010,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        2,
+        6
+      ],
+      "donor_board": 4226,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        1,
+        6
+      ],
+      "source_board": 5044,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        1,
+        2,
+        4,
+        8
+      ],
+      "donor_board": 1824,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        0,
+        8
+      ],
+      "source_board": 5070,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        8
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "donor_board": 3877,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 5085,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        9
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        6,
+        7
+      ],
+      "donor_board": 1394,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        0,
+        6
+      ],
+      "source_board": 5109,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        4,
+        6,
+        8
+      ],
+      "donor_board": 3160,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        4,
+        6
+      ],
+      "source_board": 5117,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        8
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        1,
+        2,
+        4,
+        6
+      ],
+      "donor_board": 3476,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        2,
+        6
+      ],
+      "source_board": 5123,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        8
+      ]
+    },
+    {
+      "changed_squares": [
+        3,
+        7
+      ],
+      "donor_board": 5182,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        3,
+        7
+      ],
+      "source_board": 5139,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        4
+      ],
+      "donor_board": 1515,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        0,
+        4
+      ],
+      "source_board": 5148,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        3,
+        8
+      ],
+      "donor_board": 1556,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        0,
+        3
+      ],
+      "source_board": 5154,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        6
+      ],
+      "donor_board": 1493,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        0,
+        6
+      ],
+      "source_board": 5162,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        4
+      ],
+      "donor_board": 3319,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 5163,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        4,
+        6,
+        7
+      ],
+      "donor_board": 3265,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        4,
+        7
+      ],
+      "source_board": 5167,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        3,
+        4
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        6
+      ],
+      "donor_board": 3294,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 5168,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        8
+      ],
+      "donor_board": 3294,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 5173,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        3,
+        4
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        3
+      ],
+      "donor_board": 3416,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 5184,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        5,
+        6,
+        8
+      ],
+      "donor_board": 4593,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 5197,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        6
+      ],
+      "donor_board": 3351,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 5198,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        3,
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        2,
+        5
+      ],
+      "donor_board": 1776,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        0,
+        2
+      ],
+      "source_board": 5202,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        7
+      ],
+      "donor_board": 4587,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 5204,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        7
+      ],
+      "donor_board": 1558,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [
+        0,
+        7
+      ],
+      "source_board": 5209,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        2,
+        4
+      ],
+      "donor_board": 5021,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        2,
+        4
+      ],
+      "source_board": 5212,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        6
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        3
+      ],
+      "donor_board": 3444,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 5213,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        1,
+        3,
+        4,
+        8
+      ],
+      "donor_board": 973,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        0,
+        8
+      ],
+      "source_board": 5216,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        3,
+        6
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        1,
+        3,
+        8
+      ],
+      "donor_board": 2877,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 5217,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        2,
+        4,
+        8
+      ],
+      "donor_board": 3577,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        2,
+        4
+      ],
+      "source_board": 5218,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        6
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        2,
+        3,
+        4,
+        6
+      ],
+      "donor_board": 3700,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        2,
+        6
+      ],
+      "source_board": 5219,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        6
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        4
+      ],
+      "donor_board": 4645,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 5230,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        3
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        3
+      ],
+      "donor_board": 4711,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 5245,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        3,
+        8
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        8
+      ],
+      "donor_board": 3426,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 5250,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        3,
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        4
+      ],
+      "donor_board": 3475,
+      "donor_minimax_X": 1,
+      "occupancy_changes": [],
+      "source_board": 5260,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        3,
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        6
+      ],
+      "donor_board": 4724,
+      "donor_minimax_X": -1,
+      "occupancy_changes": [],
+      "source_board": 5270,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        2,
+        3
+      ],
+      "donor_board": 4391,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        1,
+        3
+      ],
+      "source_board": 5274,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        5,
+        6
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        6
+      ],
+      "donor_board": 3500,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 5281,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        4,
+        8
+      ],
+      "donor_board": 3564,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        4,
+        8
+      ],
+      "source_board": 5287,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        3,
+        4
+      ],
+      "donor_board": 1824,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [
+        0,
+        3
+      ],
+      "source_board": 5313,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        1,
+        2
+      ],
+      "donor_board": 5021,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 5333,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        6
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        5
+      ],
+      "donor_board": 3587,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 5344,
+      "source_minimax_X": -1,
+      "source_winning_tokens": [
+        5
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        3,
+        4,
+        7
+      ],
+      "donor_board": 3700,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 5366,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        6,
+        7
+      ]
+    },
+    {
+      "changed_squares": [
+        0,
+        3,
+        4,
+        5
+      ],
+      "donor_board": 3711,
+      "donor_minimax_X": 0,
+      "occupancy_changes": [],
+      "source_board": 5384,
+      "source_minimax_X": 1,
+      "source_winning_tokens": [
+        7
+      ]
+    }
+  ],
+  "eligible_boards": 528,
+  "matched_boards": 500,
+  "max_histories_per_board": 8,
+  "pair_count": 3712,
+  "partition": 2,
+  "unmatched_board_ids": [
+    3178,
+    3179,
+    3187,
+    3205,
+    3596,
+    3656,
+    3667,
+    3669,
+    3810,
+    3817,
+    3828,
+    3871,
+    4438,
+    4466,
+    4826,
+    4830,
+    4841,
+    4903,
+    4997,
+    5037,
+    5042,
+    5051,
+    5059,
+    5114,
+    5312,
+    5353,
+    5361,
+    5423
+  ]
+}

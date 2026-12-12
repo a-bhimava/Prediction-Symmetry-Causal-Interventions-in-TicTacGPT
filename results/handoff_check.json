@@ -1,0 +1,41 @@
+{
+  "artifacts": {
+    "docs/FINAL_HANDOFF.md": "9cbbd85232c4299e05c71109608ffd5e780a4aae315a80d9de86f9de9321db39",
+    "paper/ieee_6page/editable_source.zip": "39449e8b2197f893274d9ff5085a7eb28def30514f64fd274148bdf1ac08db25",
+    "paper/ieee_6page/fair_copy.pdf": "7a54bca38429c33120d70cebb8ad269a13c8d3130d381cb0e17d947874078bee",
+    "paper/ieee_6page/fair_copy.tex": "7af420c7c721be7ec248007a3fb9132cbdc081d50a2d90b6b9d51fc35cc2a0ec",
+    "paper/ieee_6page/fair_copy.txt": "a07ef79ddbe0a8b3ac5cbeb4c9d46e37ffc661f9282676ea987728354eaf91fe",
+    "paper/ieee_6page/generated/fair_copy_validation.json": "6c4fa1b6542039ff330101ce9473b012e42cc8b2bf3aa393aa4246330c853c49",
+    "paper/ieee_6page/pdf_validation.json": "0cc5f9b7ce62bb7bd0a887f7a04dfbe62ff8c4d416d6a48228526f78ed1d4638",
+    "paper/ieee_6page/visual_review.json": "32483c5c0a7dca30eda7cb4591ae2b3b6163bdcb55d97349047b8fd87be7958c",
+    "paper/manuscript.md": "106806c4cb70de577486fb5896bc9309aae6d7c39810ea84a6db1af1d742a583"
+  },
+  "checkpoint_hashes": {
+    "runs/seed_0/final.pt": "2adbe56f08c39f46fbc3271808390a1634850d42bbd67bb9bab9954f88ddc224",
+    "runs/seed_1/final.pt": "f231bb2941addc9b5903a2eac282dde8eca644864cac0338fc3583427ee8f29e",
+    "runs/seed_2/final.pt": "501f257479a547b24729c2333fa62af36ae1009879cbd5e081aa469c7090cf27"
+  },
+  "completed_at": "2026-12-11T05:50:41.940313+00:00",
+  "completed_stages": 34,
+  "embedded_fonts": 20,
+  "final_policy_comparisons": 72,
+  "ieee_fair_copy_complete": true,
+  "pdf_pages": 6,
+  "primary_seeds": [
+    0,
+    1,
+    2
+  ],
+  "raw_verification_records": 81,
+  "research_complete": true,
+  "resume_verified": true,
+  "source_hash": "b61b629977bce9ee4ab0ad556dcf7f85c5ebdfab5e235974bfdfef0bd37e15e8",
+  "tests_passed": 19,
+  "unresolved_blockers": [],
+  "updates_per_seed": 40000,
+  "paper_revised_at": "2026-12-12T14:01:37.041779+00:00",
+  "paper_title": "Prediction, Symmetry, and Causal Interventions in a Tic-Tac-Toe Transformer",
+  "prior_paper_reference_number": 7,
+  "release_manifest": "release/manifest.json",
+  "citation_count": 15
+}
